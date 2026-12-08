@@ -1141,7 +1141,7 @@
       };
 
       // Lampa moves focus geometrically, so "down" from a right-hand tab finds nothing when
-      // the sessions below are left-aligned. Jump from the tab bar to the preferred session.
+      // the sessions below are left-aligned. Jump from the tab bar to the first session.
       function patchModalController(e) {
         if (!e || e.active !== modalParams) return;
         var enabled = Lampa.Controller.enabled();
@@ -1251,11 +1251,8 @@
             });
             timesBox.append(btn);
 
-            // Focus the first session of the date picked on the main screen, else the first one.
-            if (!focusTarget || (slot.date === state.date && !focusTarget.vcPreferred)) {
-              focusTarget = btn[0];
-              if (slot.date === state.date) focusTarget.vcPreferred = true;
-            }
+            // "Down" from the tabs lands on the first session in the list.
+            if (!focusTarget) focusTarget = btn[0];
           })(slots[s]);
         }
       }
