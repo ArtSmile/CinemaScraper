@@ -11,6 +11,7 @@ on:
     paths:
       - 'src/**'
       - 'public/index.html'
+      - 'public/*.js'
       - 'package.json'
       - '.github/workflows/update-showtimes.yml'
 
