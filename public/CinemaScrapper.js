@@ -7,6 +7,8 @@
   var DATA_URL = 'https://artsmile.github.io/CinemaScraper/vilnius-movies.json';
   var COMPONENT_NAME = 'vilnius_cinema';
   var TMDB_CACHE_KEY = 'vilnius_cinema_tmdb_cache_v1';
+  var GRID_TWO_COLUMNS_MIN_EM = 66;
+  var MAX_COUNTRIES_SHOWN = 2;
 
   var LANG_NAMES_RU = {
     EN: 'Английский',
@@ -133,6 +135,7 @@
 
   var tmdbCache = null;
   var tmdbInFlight = {};
+  var tmdbDetailsFailed = {};
 
   function getCache() {
     if (!tmdbCache) tmdbCache = loadTmdbCache();
@@ -231,11 +234,57 @@
     );
   }
 
+  function getMovieCacheKey(movie) {
+    return movie.id || normalizeCompareTitle(movie.original_title || movie.title);
+  }
+
+  // A resolved entry is complete once TMDB details (countries, runtime) are attached.
+  function isTmdbEntryComplete(entry) {
+    return entry === null || (entry !== undefined && entry.countries !== undefined);
+  }
+
+  function fetchTmdbDetails(network, match, callback) {
+    if (!match || !match.id || !Lampa.TMDB || !Lampa.TMDB.api || !Lampa.TMDB.key) {
+      callback(false);
+      return;
+    }
+    var apiUrl = Lampa.TMDB.api(
+      (match.media_type === 'tv' ? 'tv/' : 'movie/') +
+        match.id +
+        '?language=ru&api_key=' +
+        Lampa.TMDB.key()
+    );
+    network.silent(
+      apiUrl,
+      function (json) {
+        var list = (json && json.production_countries) || [];
+        var countries = [];
+        for (var i = 0; i < list.length; i++) {
+          if (list[i] && list[i].iso_3166_1) {
+            countries.push({ code: list[i].iso_3166_1, name: list[i].name || '' });
+          }
+        }
+        if (!countries.length && json && Array.isArray(json.origin_country)) {
+          for (var j = 0; j < json.origin_country.length; j++) {
+            countries.push({ code: json.origin_country[j], name: '' });
+          }
+        }
+        match.countries = countries;
+        var runtime = json && (json.runtime || (json.episode_run_time && json.episode_run_time[0]));
+        if (runtime) match.runtime = Number(runtime) || 0;
+        callback(true);
+      },
+      function () {
+        callback(false);
+      }
+    );
+  }
+
   function resolveMovieTmdb(network, movie, done) {
     var cache = getCache();
-    var cacheKey = movie.id || normalizeCompareTitle(movie.original_title || movie.title);
+    var cacheKey = getMovieCacheKey(movie);
 
-    if (cache[cacheKey] !== undefined) {
+    if (isTmdbEntryComplete(cache[cacheKey]) || tmdbDetailsFailed[cacheKey]) {
       done(cache[cacheKey]);
       return;
     }
@@ -247,9 +296,7 @@
 
     tmdbInFlight[cacheKey] = [done];
 
-    function finish(result) {
-      cache[cacheKey] = result;
-      saveTmdbCache(cache);
+    function notify(result) {
       var waiters = tmdbInFlight[cacheKey] || [];
       delete tmdbInFlight[cacheKey];
       for (var i = 0; i < waiters.length; i++) {
@@ -257,6 +304,26 @@
           waiters[i](result);
         } catch (e) {}
       }
+    }
+
+    function finish(result) {
+      cache[cacheKey] = result;
+      if (!result) {
+        saveTmdbCache(cache);
+        notify(result);
+        return;
+      }
+      // Keep the match even if details fail: the next session will retry them.
+      fetchTmdbDetails(network, result, function (ok) {
+        if (!ok) tmdbDetailsFailed[cacheKey] = true;
+        saveTmdbCache(cache);
+        notify(result);
+      });
+    }
+
+    if (cache[cacheKey]) {
+      finish(cache[cacheKey]);
+      return;
     }
 
     var primaryQuery = cleanSearchQuery(movie.original_title || movie.title);
@@ -277,6 +344,55 @@
         finish(null);
       }
     });
+  }
+
+  function translateCountry(country) {
+    var key = 'country_' + String(country.code || '').toLowerCase();
+    var translated = '';
+    try {
+      translated = Lampa.Lang.translate(key);
+    } catch (e) {}
+    if (translated && translated !== key) return translated;
+    return country.name || country.code || '';
+  }
+
+  function formatCountries(tmdbInfo) {
+    if (!tmdbInfo || !tmdbInfo.countries || !tmdbInfo.countries.length) return '';
+    var names = [];
+    for (var i = 0; i < tmdbInfo.countries.length && names.length < MAX_COUNTRIES_SHOWN; i++) {
+      var name = translateCountry(tmdbInfo.countries[i]);
+      if (name) names.push(name);
+    }
+    return names.join(', ');
+  }
+
+  // Mirrors Lampa's own account-login opener: TVs and Electron have no browser to open.
+  function openExternalLink(url) {
+    var platform = Lampa.Platform;
+    try {
+      if (platform && (platform.tv() || platform.is('philips') || platform.is('electron'))) {
+        return false;
+      }
+      if (platform && platform.is('android')) {
+        if (typeof AndroidJS !== 'undefined' && typeof AndroidJS.openBrowser === 'function') {
+          Lampa.Android.openBrowser(url);
+          return true;
+        }
+        return false;
+      }
+      if (platform && platform.is('nw')) {
+        if (typeof nw !== 'undefined' && nw.Shell && nw.Shell.openExternal) {
+          nw.Shell.openExternal(url);
+          return true;
+        }
+        return false;
+      }
+      if (typeof window.open === 'function') {
+        window.open(url, '_blank');
+        return true;
+      }
+    } catch (e) {}
+    return false;
   }
 
   function injectStyles() {
@@ -303,24 +419,56 @@
       '.vc-date-card.focus .vc-date-card__top { color: rgba(0,0,0,0.65) !important; }',
       '.vc-date-card.focus .vc-date-card__main { color: #000 !important; }',
 
-      '.vc-movies-list { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-box-orient: vertical; -webkit-box-direction: normal; -webkit-flex-direction: column; flex-direction: column; }',
-      '.vc-card { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-box-align: stretch; -webkit-align-items: stretch; align-items: stretch; width: 100%; background: rgba(255,255,255,0.05); border: 0.14em solid rgba(255,255,255,0.08); border-radius: 0.85em; padding: 0.95em; margin-bottom: 0.95em; cursor: pointer; -webkit-transition: background 0.16s, border-color 0.16s, -webkit-transform 0.16s; transition: background 0.16s, border-color 0.16s, transform 0.16s; box-sizing: border-box; }',
+      '.vc-movies-list { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; -webkit-box-align: stretch; -webkit-align-items: stretch; align-items: stretch; }',
+      '.vc-card { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-box-align: stretch; -webkit-align-items: stretch; align-items: stretch; width: 100%; background: rgba(255,255,255,0.05); border: 0.14em solid rgba(255,255,255,0.08); border-radius: 0.85em; padding: 0; overflow: hidden; margin-bottom: 0.95em; cursor: pointer; -webkit-transition: background 0.16s, border-color 0.16s, -webkit-transform 0.16s; transition: background 0.16s, border-color 0.16s, transform 0.16s; box-sizing: border-box; }',
+      '.vc-movies-list.is-grid .vc-card { width: calc(50% - 0.55em); margin-right: 1.1em; margin-bottom: 1.1em; }',
+      '.vc-movies-list.is-grid .vc-card:nth-child(2n) { margin-right: 0; }',
       '.vc-card.focus { background: rgba(255,255,255,0.13); border-color: #fff; -webkit-transform: scale(1.01); transform: scale(1.01); box-shadow: 0 0.6em 1.8em rgba(0,0,0,0.45); }',
-      '.vc-card__poster-box { width: 7.4em; min-width: 7.4em; height: 11.1em; border-radius: 0.55em; overflow: hidden; background: rgba(255,255,255,0.08); position: relative; -webkit-flex-shrink: 0; flex-shrink: 0; margin-right: 1.3em; }',
-      '.vc-card__poster { width: 100%; height: 100%; object-fit: cover; display: block; }',
-      '.vc-card__poster-fallback { width: 100%; height: 100%; display: -webkit-box; display: -webkit-flex; display: flex; -webkit-box-align: center; -webkit-align-items: center; align-items: center; -webkit-box-pack: center; -webkit-justify-content: center; justify-content: center; color: rgba(255,255,255,0.35); font-size: 0.85em; padding: 0.5em; text-align: center; box-sizing: border-box; }',
-      '.vc-card__details { -webkit-box-flex: 1; -webkit-flex: 1; flex: 1; min-width: 0; display: -webkit-box; display: -webkit-flex; display: flex; -webkit-box-orient: vertical; -webkit-box-direction: normal; -webkit-flex-direction: column; flex-direction: column; -webkit-box-pack: center; -webkit-justify-content: center; justify-content: center; }',
-      '.vc-card__title-ru { font-size: 1.45em; font-weight: 700; color: #fff; line-height: 1.22; margin-bottom: 0.22em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }',
+      '.vc-card__poster-box { width: 10.4em; min-width: 10.4em; min-height: 15.6em; overflow: hidden; background: rgba(255,255,255,0.08); position: relative; -webkit-flex-shrink: 0; flex-shrink: 0; -webkit-align-self: stretch; align-self: stretch; }',
+      '.vc-card__poster { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block; }',
+      '.vc-card__poster-fallback { position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: -webkit-box; display: -webkit-flex; display: flex; -webkit-box-align: center; -webkit-align-items: center; align-items: center; -webkit-box-pack: center; -webkit-justify-content: center; justify-content: center; color: rgba(255,255,255,0.35); font-size: 0.85em; padding: 0.5em; text-align: center; box-sizing: border-box; }',
+      '.vc-card__details { -webkit-box-flex: 1; -webkit-flex: 1; flex: 1; min-width: 0; padding: 1.1em 1.3em; display: -webkit-box; display: -webkit-flex; display: flex; -webkit-box-orient: vertical; -webkit-box-direction: normal; -webkit-flex-direction: column; flex-direction: column; -webkit-box-pack: center; -webkit-justify-content: center; justify-content: center; }',
+      '.vc-card__title-ru { font-size: 1.45em; font-weight: 700; color: #fff; line-height: 1.22; margin-bottom: 0.22em; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }',
       '.vc-card__title-orig { font-size: 1.02em; color: rgba(255,255,255,0.58); line-height: 1.25; margin-bottom: 0.55em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }',
-      '.vc-card__meta { font-size: 1.02em; font-weight: 600; color: rgba(255,255,255,0.86); margin-bottom: 0.75em; }',
+      '.vc-card__meta { font-size: 1.02em; font-weight: 600; color: rgba(255,255,255,0.86); line-height: 1.35; margin-bottom: 0.75em; }',
       '.vc-card__times { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: -0.22em; }',
       '.vc-time-tag { display: inline-block; margin: 0.22em; padding: 0.34em 0.68em; border-radius: 0.45em; background: rgba(255,255,255,0.11); border: 0.08em solid rgba(255,255,255,0.2); color: #fff; font-size: 0.98em; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }',
       '.vc-card.focus .vc-time-tag { background: rgba(255,255,255,0.2); border-color: rgba(255,255,255,0.42); }',
-      '.vc-empty { padding: 3em 1em; text-align: center; color: rgba(255,255,255,0.6); font-size: 1.2em; }',
+      '.vc-empty { width: 100%; padding: 3em 1em; text-align: center; color: rgba(255,255,255,0.6); font-size: 1.2em; }',
+
+      // No modal title, so drop the scroll's top inset: the poster gets the same gap from the top as from the left.
+      '.vc-showtimes-modal .scroll__content { padding-top: 0; }',
+      '.vc-modal__head.vc-card { cursor: default; margin: 0 0 1.5em 0; background: none; border: 0; border-radius: 0; overflow: visible; }',
+      '.vc-modal__head .vc-card__poster-box { width: 9em; min-width: 9em; min-height: 13.5em; border-radius: 0.7em; }',
+      '.vc-modal__head .vc-card__details { padding: 0.4em 0 0.4em 1.5em; }',
+      '.vc-modal__head .vc-card__title-ru { font-size: 2.1em; line-height: 1.15; margin-bottom: 0.3em; }',
+      '.vc-modal__head .vc-card__title-orig { font-size: 1.15em; margin-bottom: 0.7em; }',
+      '.vc-modal__head .vc-card__meta { font-size: 1.05em; margin-bottom: 0; }',
+      '.vc-modal .navigation-tabs { -webkit-flex-wrap: wrap; flex-wrap: wrap; margin-bottom: 1.5em; }',
+      '.vc-modal .navigation-tabs__button { white-space: nowrap; }',
+      '.vc-modal__day + .vc-modal__day { margin-top: 1.4em; }',
+      '.vc-modal__day-title { font-size: 1.1em; font-weight: 600; color: rgba(255,255,255,0.62); margin-bottom: 0.6em; }',
+      '.vc-modal__day-title b { color: #fff; font-weight: 700; }',
+      '.vc-modal__times { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: -0.3em; }',
+      '.vc-session { margin: 0.3em; min-width: 5.6em; padding: 0.55em 0.9em; border-radius: 0.55em; background: rgba(255,255,255,0.1); border: 0.1em solid rgba(255,255,255,0.18); text-align: center; cursor: pointer; box-sizing: border-box; -webkit-transition: background 0.15s, -webkit-transform 0.15s; transition: background 0.15s, transform 0.15s; }',
+      '.vc-session__time { font-size: 1.3em; font-weight: 700; color: #fff; font-variant-numeric: tabular-nums; }',
+      '.vc-session__info { font-size: 0.82em; color: rgba(255,255,255,0.6); margin-top: 0.2em; white-space: nowrap; }',
+      '.vc-session.focus { background: #fff; border-color: #fff; -webkit-transform: scale(1.06); transform: scale(1.06); }',
+      '.vc-session.focus .vc-session__time { color: #000; }',
+      '.vc-session.focus .vc-session__info { color: rgba(0,0,0,0.6); }',
+      '.vc-modal__empty { padding: 1.5em 0; color: rgba(255,255,255,0.6); font-size: 1.1em; }',
+
+      '.vc-qr { text-align: center; padding-bottom: 1em; }',
+      '.vc-qr__code { display: inline-block; width: 15em; height: 15em; background: #fff; border-radius: 0.6em; overflow: hidden; }',
+      '.vc-qr__code svg { width: 100%; height: 100%; display: block; }',
+      '.vc-qr__text { margin-top: 1em; font-size: 1.1em; color: rgba(255,255,255,0.75); }',
+      '.vc-qr__url { margin-top: 0.5em; font-size: 0.9em; color: rgba(255,255,255,0.45); word-break: break-all; }',
+
       '@media (max-width: 600px) {',
       '  .vc-wrap { padding: 0.5em 0.8em 2.5em 0.8em; }',
-      '  .vc-card__poster-box { width: 5.6em; min-width: 5.6em; height: 8.4em; margin-right: 0.9em; }',
-      '  .vc-card__title-ru { font-size: 1.2em; white-space: normal; }',
+      '  .vc-card__poster-box { width: 7.6em; min-width: 7.6em; min-height: 11.4em; }',
+      '  .vc-card__details { padding: 0.8em 0.9em; }',
+      '  .vc-card__title-ru { font-size: 1.2em; }',
       '}'
     ].join('\n');
 
@@ -359,6 +507,25 @@
     var dateIdx = 0;
     var movieIdx = 0;
     var destroyed = false;
+    var gridCols = 1;
+    var enrichmentToken = 0;
+    var lastLongPressAt = 0;
+
+    var resizeTimer = 0;
+
+    // Debounced: Lampa rescales its root font size on resize, so measure after it settles.
+    function onWindowResize() {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () {
+        if (destroyed) return;
+        var before = gridCols;
+        updateGridLayout();
+        var enabled = Lampa.Controller.enabled && Lampa.Controller.enabled();
+        if (before !== gridCols && zone === 'movies' && enabled && enabled.name === 'content') {
+          applyFocus();
+        }
+      }, 200);
+    }
 
     function getCurrentFocusEl() {
       if (zone === 'filters' && filterEls[filterIdx]) return filterEls[filterIdx];
@@ -418,8 +585,12 @@
       var year = movie.year || (tmdbInfo && tmdbInfo.year) || null;
       if (year) parts.push(String(year));
 
-      if (movie.duration_minutes) {
-        parts.push(movie.duration_minutes + ' мин');
+      var countries = formatCountries(tmdbInfo);
+      if (countries) parts.push(countries);
+
+      var duration = movie.duration_minutes || (tmdbInfo && tmdbInfo.runtime) || 0;
+      if (duration) {
+        parts.push(duration + ' мин');
       }
 
       var langs = [];
@@ -443,6 +614,110 @@
 
       parts.push('[' + (langs.length ? langs.join(', ') : '—') + ']');
       return parts.join(' · ');
+    }
+
+    function getPosterUrl(movie, tmdbInfo) {
+      if (movie.poster_url) return movie.poster_url;
+      if (tmdbInfo && tmdbInfo.poster_path && Lampa.TMDB) {
+        return Lampa.TMDB.image('t/p/w342' + tmdbInfo.poster_path);
+      }
+      return '';
+    }
+
+    function renderPoster(posterBox, movie, tmdbInfo) {
+      function showFallback() {
+        posterBox
+          .empty()
+          .append($('<div class="vc-card__poster-fallback"></div>').text(movie.title || 'В кино'));
+      }
+
+      var url = getPosterUrl(movie, tmdbInfo);
+      if (!url) {
+        showFallback();
+        return;
+      }
+
+      var img = $('<img class="vc-card__poster" alt="" />');
+      img.on('error', function () {
+        var src = img.attr('src') || '';
+        if (tmdbInfo && tmdbInfo.poster_path && Lampa.TMDB && src.indexOf('tmdb.org') === -1) {
+          img.attr('src', Lampa.TMDB.image('t/p/w342' + tmdbInfo.poster_path));
+        } else {
+          showFallback();
+        }
+      });
+      img.attr('src', url);
+      posterBox.empty().append(img);
+    }
+
+    // Builds the movie card markup shared by the list and the showtimes modal.
+    // `slots` drive the language list in the meta line; `timeSlots` (optional) render time tags.
+    function createMovieCard(movie, slots, tmdbInfo, options) {
+      options = options || {};
+      var card = $(
+        '<div class="vc-card">' +
+          '<div class="vc-card__poster-box"></div>' +
+          '<div class="vc-card__details">' +
+            '<div class="vc-card__title-ru"></div>' +
+            '<div class="vc-card__title-orig"></div>' +
+            '<div class="vc-card__meta"></div>' +
+            '<div class="vc-card__times"></div>' +
+          '</div>' +
+        '</div>'
+      );
+      if (options.className) card.addClass(options.className);
+
+      var posterBox = card.find('.vc-card__poster-box');
+      var titleRuEl = card.find('.vc-card__title-ru');
+      var titleOrigEl = card.find('.vc-card__title-orig');
+      var metaEl = card.find('.vc-card__meta');
+      var timesEl = card.find('.vc-card__times');
+
+      function apply(info) {
+        var ruTitle = (info && info.title_ru) || movie.title || movie.original_title || '';
+        var origTitle =
+          (info && info.original_title) || movie.original_title || movie.title || '';
+        titleRuEl.text(ruTitle);
+        titleOrigEl.text(origTitle).toggle(Boolean(origTitle) && origTitle !== ruTitle);
+        metaEl.text(buildMetaLine(movie, slots, info));
+      }
+
+      apply(tmdbInfo);
+      renderPoster(posterBox, movie, tmdbInfo);
+
+      if (options.timeSlots && options.timeSlots.length) {
+        // Deduplicate identical hh:mm times while preserving chronological order
+        var seenTimes = {};
+        for (var s = 0; s < options.timeSlots.length; s++) {
+          var tStr = String(options.timeSlots[s].time || '').slice(0, 5);
+          if (!tStr || seenTimes[tStr]) continue;
+          seenTimes[tStr] = true;
+          timesEl.append($('<span class="vc-time-tag"></span>').text(tStr));
+        }
+      } else {
+        timesEl.remove();
+      }
+
+      return {
+        card: card,
+        update: function (info) {
+          apply(info);
+          if (!movie.poster_url && info && info.poster_path) renderPoster(posterBox, movie, info);
+        }
+      };
+    }
+
+    function updateGridLayout() {
+      var node = moviesBox[0];
+      if (!node) return;
+      var width = node.clientWidth;
+      var fontSize = parseFloat(window.getComputedStyle(node).fontSize) || 16;
+      // Two cards per row once each card gets at least ~33em (poster + readable details).
+      var cols = width && width / fontSize >= GRID_TWO_COLUMNS_MIN_EM ? 2 : 1;
+      if (cols !== gridCols) {
+        gridCols = cols;
+        moviesBox.toggleClass('is-grid', cols > 1);
+      }
     }
 
     function matchesFilterSlot(slot) {
@@ -681,6 +956,7 @@
       moviesBox.empty();
       movieEls = [];
       movieIdx = 0;
+      enrichmentToken++;
 
       var list = (payload && payload.movies) || [];
       var matchedItems = [];
@@ -725,85 +1001,11 @@
         (function (cardIndex, item) {
           var movie = item.movie;
           var slots = item.slots;
-          var cacheKey =
-            movie.id || normalizeCompareTitle(movie.original_title || movie.title);
-          var cachedTmdb = cache[cacheKey] || null;
-
-          var card = $(
-            '<div class="vc-card selector">' +
-              '<div class="vc-card__poster-box"></div>' +
-              '<div class="vc-card__details">' +
-                '<div class="vc-card__title-ru"></div>' +
-                '<div class="vc-card__title-orig"></div>' +
-                '<div class="vc-card__meta"></div>' +
-                '<div class="vc-card__times"></div>' +
-              '</div>' +
-            '</div>'
-          );
-
-          var posterBox = card.find('.vc-card__poster-box');
-          var titleRuEl = card.find('.vc-card__title-ru');
-          var titleOrigEl = card.find('.vc-card__title-orig');
-          var metaEl = card.find('.vc-card__meta');
-          var timesEl = card.find('.vc-card__times');
-
-          var initialPoster = movie.poster_url || '';
-          if (!initialPoster && cachedTmdb && cachedTmdb.poster_path && Lampa.TMDB) {
-            initialPoster = Lampa.TMDB.image('t/p/w300' + cachedTmdb.poster_path);
-          }
-
-          function showPosterFallback() {
-            posterBox
-              .empty()
-              .append(
-                $('<div class="vc-card__poster-fallback"></div>').text(movie.title || 'В кино')
-              );
-          }
-
-          if (initialPoster) {
-            var img = $('<img class="vc-card__poster" alt="" />');
-            img.on('error', function () {
-              if (
-                cachedTmdb &&
-                cachedTmdb.poster_path &&
-                Lampa.TMDB &&
-                img.attr('src').indexOf('tmdb.org') === -1
-              ) {
-                img.attr('src', Lampa.TMDB.image('t/p/w300' + cachedTmdb.poster_path));
-              } else {
-                showPosterFallback();
-              }
-            });
-            img.attr('src', initialPoster);
-            posterBox.append(img);
-          } else {
-            showPosterFallback();
-          }
-
-          var ruTitle =
-            (cachedTmdb && cachedTmdb.title_ru) || movie.title || movie.original_title || '';
-          var origTitle =
-            (cachedTmdb && cachedTmdb.original_title) ||
-            movie.original_title ||
-            movie.title ||
-            '';
-
-          titleRuEl.text(ruTitle);
-          titleOrigEl.text(origTitle);
-          metaEl.text(buildMetaLine(movie, slots, cachedTmdb));
-
-          // Deduplicate identical hh:mm times while preserving chronological order
-          var seenTimes = {};
-          for (var s = 0; s < slots.length; s++) {
-            var tStr = String(slots[s].time || '').slice(0, 5);
-            if (!tStr) continue;
-            var timeKey = tStr;
-            if (seenTimes[timeKey]) continue;
-            seenTimes[timeKey] = true;
-
-            var tag = $('<span class="vc-time-tag"></span>').text(tStr);
-            timesEl.append(tag);
-          }
+          var cacheKey = getMovieCacheKey(movie);
+          var view = createMovieCard(movie, slots, cache[cacheKey] || null, {
+            timeSlots: slots
+          });
+          var card = view.card.addClass('selector');
 
           card
             .on('hover:focus hover:hover', function () {
@@ -812,26 +1014,26 @@
               scroll.update(card, false);
             })
             .on('hover:enter', function () {
+              if (Date.now() - lastLongPressAt < 600) return;
               openStandardLampaCard(movie);
+            })
+            .on('hover:long', function () {
+              lastLongPressAt = Date.now();
+              zone = 'movies';
+              movieIdx = cardIndex;
+              openShowtimesModal(movie);
             });
 
           movieEls.push(card);
           moviesBox.append(card);
 
-          if (cache[cacheKey] === undefined) {
-            toResolveQueue.push({
-              movie: movie,
-              slots: slots,
-              titleRuEl: titleRuEl,
-              titleOrigEl: titleOrigEl,
-              metaEl: metaEl,
-              posterBox: posterBox,
-              hasOwnPoster: Boolean(movie.poster_url)
-            });
+          if (!isTmdbEntryComplete(cache[cacheKey])) {
+            toResolveQueue.push({ movie: movie, view: view });
           }
         })(m, matchedItems[m]);
       }
 
+      updateGridLayout();
       Lampa.Controller.collectionSet(scroll.render());
       runTmdbEnrichmentQueue(toResolveQueue);
     }
@@ -839,32 +1041,258 @@
     function runTmdbEnrichmentQueue(queue) {
       var cursor = 0;
       var concurrency = 3;
+      var token = enrichmentToken;
 
       function next() {
-        if (destroyed || cursor >= queue.length) return;
+        if (destroyed || token !== enrichmentToken || cursor >= queue.length) return;
         var task = queue[cursor++];
         resolveMovieTmdb(network, task.movie, function (tmdbInfo) {
-          if (destroyed) return;
-          if (tmdbInfo) {
-            if (tmdbInfo.title_ru) {
-              task.titleRuEl.text(tmdbInfo.title_ru);
-            }
-            if (tmdbInfo.original_title) {
-              task.titleOrigEl.text(tmdbInfo.original_title);
-            }
-            task.metaEl.text(buildMetaLine(task.movie, task.slots, tmdbInfo));
-            if (!task.hasOwnPoster && tmdbInfo.poster_path && Lampa.TMDB) {
-              var tmdbImg = $('<img class="vc-card__poster" alt="" />');
-              tmdbImg.attr('src', Lampa.TMDB.image('t/p/w300' + tmdbInfo.poster_path));
-              task.posterBox.empty().append(tmdbImg);
-            }
-          }
+          if (destroyed || token !== enrichmentToken) return;
+          if (tmdbInfo) task.view.update(tmdbInfo);
           next();
         });
       }
 
       for (var i = 0; i < concurrency && i < queue.length; i++) {
         next();
+      }
+    }
+
+    function formatSessionDayTitle(dStr, todayStr, tomorrowStr) {
+      var info = formatDateCardInfo(dStr, todayStr, tomorrowStr);
+      var parts = dStr.split('-');
+      var wd = WEEKDAYS_FULL_RU[new Date(Date.UTC(+parts[0], +parts[1] - 1, +parts[2])).getUTCDay()];
+      var lead = dStr === todayStr || dStr === tomorrowStr ? info.top : wd;
+      return '<b>' + lead + '</b>, ' + info.dayMonth + (lead !== wd ? ' · ' + wd : '');
+    }
+
+    function isSlotUpcoming(slot, todayStr, nowMs) {
+      if (!slot.date || slot.date < todayStr) return false;
+      if (slot.starts_at) {
+        var startMs = Date.parse(slot.starts_at);
+        if (!isNaN(startMs) && startMs < nowMs) return false;
+      }
+      return true;
+    }
+
+    // Long-press modal: poster + details, cinema tabs, sessions grouped by day.
+    function openShowtimesModal(movie) {
+      var todayStr = getVilniusTodayStr();
+      var tomorrowStr = addDaysStr(todayStr, 1);
+      var nowMs = Date.now();
+      var cacheKey = getMovieCacheKey(movie);
+
+      var byCinema = {};
+      var cinemas = [];
+      var showtimes = movie.showtimes || [];
+      for (var i = 0; i < showtimes.length; i++) {
+        var slot = showtimes[i];
+        if (!slot.cinema || !isSlotUpcoming(slot, todayStr, nowMs)) continue;
+        if (!byCinema[slot.cinema]) {
+          byCinema[slot.cinema] = [];
+          cinemas.push(slot.cinema);
+        }
+        byCinema[slot.cinema].push(slot);
+      }
+      cinemas.sort();
+      for (var c = 0; c < cinemas.length; c++) {
+        byCinema[cinemas[c]].sort(function (a, b) {
+          return (a.date + ' ' + a.time).localeCompare(b.date + ' ' + b.time);
+        });
+      }
+
+      var activeCinema = '';
+      if (state.cinema && byCinema[state.cinema]) {
+        activeCinema = state.cinema;
+      } else {
+        // Prefer the cinema with the earliest session on the selected date.
+        var bestTime = '';
+        for (var k = 0; k < cinemas.length; k++) {
+          var list = byCinema[cinemas[k]];
+          for (var n = 0; n < list.length; n++) {
+            if (list[n].date === state.date && (!bestTime || list[n].time < bestTime)) {
+              bestTime = list[n].time;
+              activeCinema = cinemas[k];
+            }
+          }
+        }
+        if (!activeCinema) activeCinema = cinemas[0] || '';
+      }
+
+      var head = null;
+      var focusTarget = null;
+
+      var modalParams = {
+        title: '',
+        size: 'medium',
+        html: null,
+        select: null,
+        onBack: function () {
+          Lampa.Modal.listener.remove('toggle', patchModalController);
+          Lampa.Modal.close();
+          Lampa.Controller.toggle('content');
+        }
+      };
+
+      // Lampa moves focus geometrically, so "down" from a right-hand tab finds nothing when
+      // the sessions below are left-aligned. Jump from the tab bar to the preferred session.
+      function patchModalController(e) {
+        if (!e || e.active !== modalParams) return;
+        var enabled = Lampa.Controller.enabled();
+        if (!enabled || enabled.name !== 'modal' || !enabled.controller) return;
+        var ctrl = enabled.controller;
+        if (ctrl.vcPatched) return;
+        var originalDown = ctrl.down;
+        ctrl.vcPatched = true;
+        ctrl.down = function () {
+          var onTab = Lampa.Modal.render().find('.vc-modal .navigation-tabs__button.focus').length;
+          if (onTab && focusTarget) {
+            Lampa.Controller.collectionFocus(focusTarget, Lampa.Modal.scroll().render());
+          } else if (originalDown) {
+            originalDown.apply(ctrl, arguments);
+          }
+        };
+      }
+
+      function renderTabs(tabsBox) {
+        for (var t = 0; t < cinemas.length; t++) {
+          (function (name, idx) {
+            var btn = $('<div class="navigation-tabs__button selector"></div>').text(name);
+            if (name === activeCinema) btn.addClass('active');
+            btn.on('hover:enter', function () {
+              if (activeCinema === name) return;
+              activeCinema = name;
+              // Modal.update() wipes the old DOM (and its handlers), so build a fresh tree.
+              var root = buildModalHtml();
+              modalParams.select = root.find('.navigation-tabs__button.active')[0] || focusTarget;
+              Lampa.Modal.update(root);
+            });
+            if (idx > 0) tabsBox.append('<div class="navigation-tabs__split">|</div>');
+            tabsBox.append(btn);
+          })(cinemas[t], t);
+        }
+      }
+
+      function renderSessions(sessionsBox) {
+        var slots = byCinema[activeCinema] || [];
+        if (!slots.length) {
+          sessionsBox.append('<div class="vc-modal__empty">Ближайших сеансов нет</div>');
+          return;
+        }
+
+        var timesBox = null;
+        var currentDate = '';
+
+        for (var s = 0; s < slots.length; s++) {
+          (function (slot) {
+            if (slot.date !== currentDate) {
+              currentDate = slot.date;
+              var dayBox = $('<div class="vc-modal__day"></div>');
+              dayBox.append(
+                $('<div class="vc-modal__day-title"></div>').html(
+                  formatSessionDayTitle(slot.date, todayStr, tomorrowStr)
+                )
+              );
+              timesBox = $('<div class="vc-modal__times"></div>');
+              dayBox.append(timesBox);
+              sessionsBox.append(dayBox);
+            }
+
+            var info = [];
+            if (slot.format) info.push(slot.format);
+            if (slot.language) info.push(slot.language);
+            var btn = $(
+              '<div class="vc-session selector">' +
+                '<div class="vc-session__time"></div>' +
+                '<div class="vc-session__info"></div>' +
+              '</div>'
+            );
+            btn.find('.vc-session__time').text(String(slot.time || '').slice(0, 5));
+            btn.find('.vc-session__info').text(info.join(' · ') || ' ');
+            btn.on('hover:enter', function () {
+              openBooking(slot, btn);
+            });
+            timesBox.append(btn);
+
+            // Focus the first session of the date picked on the main screen, else the first one.
+            if (!focusTarget || (slot.date === state.date && !focusTarget.vcPreferred)) {
+              focusTarget = btn[0];
+              if (slot.date === state.date) focusTarget.vcPreferred = true;
+            }
+          })(slots[s]);
+        }
+      }
+
+      function buildModalHtml() {
+        focusTarget = null;
+        var info = getCache()[cacheKey] || null;
+        head = createMovieCard(movie, showtimes, info, { className: 'vc-modal__head' });
+
+        var root = $('<div class="vc-modal"></div>');
+        var body = $('<div class="vc-modal__body"></div>');
+        root.append(head.card).append(body);
+        if (cinemas.length > 1) {
+          var tabsBox = $('<div class="navigation-tabs"></div>');
+          renderTabs(tabsBox);
+          body.append(tabsBox);
+        }
+        var sessionsBox = $('<div class="vc-modal__sessions"></div>');
+        renderSessions(sessionsBox);
+        body.append(sessionsBox);
+        return root;
+      }
+
+      function openBooking(slot, btn) {
+        var url = slot.booking_url || slot.movie_url;
+        if (!url) {
+          Lampa.Noty.show('Ссылка на покупку билета недоступна');
+          return;
+        }
+        if (openExternalLink(url)) return;
+
+        // No browser on this device (TV / set-top box): show a QR code instead.
+        var qr = $(
+          '<div class="vc-qr">' +
+            '<div class="vc-qr__code"></div>' +
+            '<div class="vc-qr__text">Отсканируйте QR-код телефоном, чтобы купить билет</div>' +
+            '<div class="vc-qr__url"></div>' +
+          '</div>'
+        );
+        qr.find('.vc-qr__url').text(url);
+        if (Lampa.Utils && Lampa.Utils.qrcode) {
+          Lampa.Utils.qrcode(url, qr.find('.vc-qr__code'), function () {
+            qr.find('.vc-qr__code').remove();
+          });
+        } else {
+          qr.find('.vc-qr__code').remove();
+        }
+        Lampa.Modal.open({
+          title: slot.cinema + ' · ' + String(slot.time || '').slice(0, 5),
+          size: 'small',
+          html: qr,
+          onBack: function () {
+            Lampa.Modal.close();
+            Lampa.Modal.toggle(btn[0]);
+          }
+        });
+      }
+
+      modalParams.html = buildModalHtml();
+      // Like Lampa's notifications: start on the active tab so the poster header stays in view.
+      modalParams.select =
+        modalParams.html.find('.navigation-tabs__button.active')[0] ||
+        focusTarget ||
+        modalParams.html.find('.selector')[0] ||
+        null;
+
+      Lampa.Modal.listener.follow('toggle', patchModalController);
+      Lampa.Modal.open(modalParams);
+      Lampa.Modal.render().addClass('vc-showtimes-modal');
+
+      if (!isTmdbEntryComplete(getCache()[cacheKey])) {
+        resolveMovieTmdb(network, movie, function (info) {
+          if (info) head.update(info);
+        });
       }
     }
 
@@ -938,6 +1366,7 @@
       renderFilters();
       renderDates();
       renderMoviesList();
+      window.addEventListener('resize', onWindowResize);
 
       zone = dateEls.length ? 'dates' : 'filters';
       this.activity.loader(false);
@@ -950,6 +1379,7 @@
       var self = this;
       Lampa.Controller.add('content', {
         toggle: function () {
+          updateGridLayout();
           applyFocus();
         },
         left: function () {
@@ -967,6 +1397,9 @@
             } else {
               Lampa.Controller.toggle('menu');
             }
+          } else if (zone === 'movies' && gridCols > 1 && movieIdx % gridCols > 0) {
+            movieIdx--;
+            applyFocus();
           } else {
             Lampa.Controller.toggle('menu');
           }
@@ -982,12 +1415,17 @@
               dateIdx++;
               applyFocus();
             }
+          } else if (zone === 'movies') {
+            if (movieIdx % gridCols < gridCols - 1 && movieIdx < movieEls.length - 1) {
+              movieIdx++;
+              applyFocus();
+            }
           }
         },
         up: function () {
           if (zone === 'movies') {
-            if (movieIdx > 0) {
-              movieIdx--;
+            if (movieIdx - gridCols >= 0) {
+              movieIdx -= gridCols;
               applyFocus();
             } else if (dateEls.length) {
               zone = 'dates';
@@ -1020,8 +1458,13 @@
               applyFocus();
             }
           } else if (zone === 'movies') {
-            if (movieIdx < movieEls.length - 1) {
-              movieIdx++;
+            var lastIdx = movieEls.length - 1;
+            if (movieIdx + gridCols <= lastIdx) {
+              movieIdx += gridCols;
+              applyFocus();
+            } else if (Math.floor(movieIdx / gridCols) < Math.floor(lastIdx / gridCols)) {
+              // Next row is shorter than this column: land on its last card.
+              movieIdx = lastIdx;
               applyFocus();
             }
           }
@@ -1047,6 +1490,8 @@
 
     this.destroy = function () {
       destroyed = true;
+      window.removeEventListener('resize', onWindowResize);
+      clearTimeout(resizeTimer);
       network.clear();
       scroll.destroy();
       html.remove();
@@ -1087,7 +1532,7 @@
     if (Lampa.Manifest) {
       Lampa.Manifest.plugins = {
         type: 'video',
-        version: '1.0.1',
+        version: '1.1.0',
         name: 'CinemaScrapper',
         description: 'Афиша кинотеатров Вильнюса (раздел «В кино»)',
         component: COMPONENT_NAME
