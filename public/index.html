@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Афиша кинотеатров Вильнюса — Vilnius Cinema Scraper</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --surface-subtle: #eef1f6;
+      --border: #d5dbe5;
+      --text: #141821;
+      --text-muted: #556070;
+      --accent: #1d5bbf;
+      --accent-soft: #e6effd;
+      --accent-text: #123e87;
+      --ok-bg: #e7f6ed;
+      --ok-text: #146c38;
+      --err-bg: #fdeaea;
+      --err-border: #f3b5b5;
+      --err-text: #9e1c1c;
+      --orig-bg: #e8f3ff;
+      --orig-text: #0f4c8a;
+      --dub-bg: #f3efe6;
+      --dub-text: #664d14;
+      --radius: 12px;
+      --radius-sm: 8px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1218;
+        --surface: #171c25;
+        --surface-subtle: #202734;
+        --border: #2c3547;
+        --text: #eef1f7;
+        --text-muted: #9aa5b8;
+        --accent: #6da5ff;
+        --accent-soft: #1d2d47;
+        --accent-text: #bcd6ff;
+        --ok-bg: #153222;
+        --ok-text: #7ee2a8;
+        --err-bg: #35181a;
+        --err-border: #6e2b2f;
+        --err-text: #ff9ea2;
+        --orig-bg: #182b44;
+        --orig-text: #9bc8ff;
+        --dub-bg: #302819;
+        --dub-text: #e7c98a;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .container {
+      max-inline-size: 1220px;
+      margin-inline: auto;
+      padding-inline: 1rem;
+      padding-block: 1.5rem 3rem;
+    }
+
+    .page-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: safe center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-block-end: 1.25rem;
+    }
+
+    .page-header h1 {
+      margin: 0;
+      font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+      letter-spacing: -0.01em;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-block-start: 0.25rem;
+    }
+
+    .json-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding-block: 0.55rem;
+      padding-inline: 0.9rem;
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .json-link:hover {
+      background: var(--accent-soft);
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .section-title {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-block: 0 0.75rem;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 0.75rem;
+      margin-block-end: 1.25rem;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.85rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .stat-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .status-pill {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding-block: 0.12rem;
+      padding-inline: 0.5rem;
+      border-radius: 999px;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+
+    .status-ok {
+      background: var(--ok-bg);
+      color: var(--ok-text);
+    }
+
+    .status-error {
+      background: var(--err-bg);
+      color: var(--err-text);
+    }
+
+    .stat-numbers {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .diagnostics-box {
+      border-radius: var(--radius);
+      padding: 0.85rem 1rem;
+      margin-block-end: 1.25rem;
+      font-size: 0.9rem;
+    }
+
+    .diagnostics-ok {
+      background: var(--ok-bg);
+      color: var(--ok-text);
+      border: 1px solid transparent;
+    }
+
+    .diagnostics-err {
+      background: var(--err-bg);
+      color: var(--err-text);
+      border: 1px solid var(--err-border);
+    }
+
+    .diagnostics-err ul {
+      margin: 0.5rem 0 0;
+      padding-inline-start: 1.25rem;
+    }
+
+    .filter-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem;
+      margin-block-end: 1.25rem;
+    }
+
+    .filter-form {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 0.85rem;
+      align-items: end;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      min-inline-size: 0;
+    }
+
+    .field label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .field input,
+    .field select {
+      font: inherit;
+      font-size: max(1rem, 0.95rem);
+      min-block-size: 44px;
+      padding-block: 0.45rem;
+      padding-inline: 0.7rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      inline-size: 100%;
+    }
+
+    .quick-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-block-start: 0.85rem;
+      padding-block-start: 0.85rem;
+      border-block-start: 1px solid var(--border);
+      align-items: center;
+    }
+
+    .quick-label {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-inline-end: 0.25rem;
+    }
+
+    .pill-btn {
+      font: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      min-block-size: 36px;
+      padding-block: 0.35rem;
+      padding-inline: 0.75rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .pill-btn[aria-pressed="true"] {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .results-summary {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-block-end: 1rem;
+    }
+
+    .movies-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr));
+      gap: 1rem;
+    }
+
+    article.movie-card {
+      container-type: inline-size;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem;
+      display: grid;
+      gap: 1rem;
+      align-content: start;
+    }
+
+    @container (inline-size > 430px) {
+      article.movie-card:has(> img.poster) {
+        grid-template-columns: 112px 1fr;
+      }
+      article.movie-card:has(> img.poster) > img.poster {
+        grid-row: 1 / span 2;
+      }
+    }
+
+    img.poster {
+      display: block;
+      inline-size: 112px;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      background: var(--surface-subtle);
+    }
+
+    .movie-header h2 {
+      margin: 0;
+      font-size: 1.12rem;
+      line-height: 1.3;
+    }
+
+    .orig-title {
+      margin: 0.15rem 0 0;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .movie-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-block-start: 0.5rem;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      padding-block: 0.12rem;
+      padding-inline: 0.45rem;
+      border-radius: 6px;
+      background: var(--surface-subtle);
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .movie-sessions {
+      grid-column: 1 / -1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      border-block-start: 1px solid var(--border);
+      padding-block-start: 0.75rem;
+    }
+
+    .day-group {
+      display: grid;
+      grid-template-columns: 98px 1fr;
+      gap: 0.5rem;
+      align-items: baseline;
+    }
+
+    @media (max-width: 520px) {
+      .day-group {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .day-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .slots-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .slot-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding-block: 0.3rem;
+      padding-inline: 0.55rem;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.8rem;
+      line-height: 1.2;
+    }
+
+    a.slot-chip:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .slot-time {
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .slot-cinema {
+      color: var(--text-muted);
+    }
+
+    .slot-lang {
+      font-weight: 700;
+      font-size: 0.72rem;
+      padding-block: 0.08rem;
+      padding-inline: 0.35rem;
+      border-radius: 4px;
+    }
+
+    .slot-lang-orig {
+      background: var(--orig-bg);
+      color: var(--orig-text);
+    }
+
+    .slot-lang-dub {
+      background: var(--dub-bg);
+      color: var(--dub-text);
+    }
+
+    .more-days-btn {
+      align-self: flex-start;
+      font: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: transparent;
+      border: none;
+      padding-block: 0.25rem;
+      padding-inline: 0;
+      cursor: pointer;
+    }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      text-align: center;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="page-header">
+      <div>
+        <h1>Афиша кинотеатров Вильнюса</h1>
+        <div class="meta-bar" id="meta-bar">
+          <span>Загрузка расписания…</span>
+        </div>
+      </div>
+      <a class="json-link" href="./vilnius-movies.json">Открыть vilnius-movies.json</a>
+    </header>
+
+    <section aria-labelledby="stats-heading">
+      <h2 class="section-title" id="stats-heading">Статистика по кинотеатрам</h2>
+      <div class="stats-grid" id="stats-grid"></div>
+    </section>
+
+    <section aria-labelledby="errors-heading">
+      <h2 class="section-title" id="errors-heading">Диагностика и ошибки сбора</h2>
+      <div id="errors-panel" role="status"></div>
+    </section>
+
+    <search class="filter-panel" aria-label="Фильтры расписания">
+      <form class="filter-form" id="filter-form" action="." method="GET">
+        <div class="field">
+          <label for="q">Поиск фильма</label>
+          <input
+            type="search"
+            id="q"
+            name="q"
+            placeholder="Название на литовском или оригинале"
+            autocorrect="off"
+            autocapitalize="none"
+            spellcheck="false"
+          >
+        </div>
+
+        <div class="field">
+          <label for="cinema-select">Кинотеатр</label>
+          <select id="cinema-select" name="cinema">
+            <option value="">Все кинотеатры</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="lang-select">Язык озвучки</label>
+          <select id="lang-select" name="lang">
+            <option value="">Любой язык</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="date-select">Дата сеанса</label>
+          <select id="date-select" name="date">
+            <option value="">Все даты</option>
+          </select>
+        </div>
+      </form>
+
+      <div class="quick-pills" id="quick-pills">
+        <span class="quick-label">Быстрый фильтр:</span>
+        <button type="button" class="pill-btn" data-quick="all" aria-pressed="true">Все сеансы</button>
+        <button type="button" class="pill-btn" data-quick="en" aria-pressed="false">Только EN</button>
+        <button type="button" class="pill-btn" data-quick="orig" aria-pressed="false">Язык оригинала (без дубляжа LT)</button>
+        <button type="button" class="pill-btn" data-quick="lt" aria-pressed="false">На литовском / дубляж LT</button>
+      </div>
+    </search>
+
+    <p class="results-summary" id="results-summary" role="status"></p>
+    <main class="movies-grid" id="movies-grid"></main>
+  </div>
+
+  <script type="module">
+    const SHORT_CINEMA_NAMES = {
+      'Forum Cinemas Vingis': 'Forum Vingis',
+      'Apollo Kinas Akropolis': 'Apollo Akropolis',
+      'Apollo Kinas Vilnius Outlet': 'Apollo Outlet',
+      'Vue Vilnius Ozas': 'Vue Ozas',
+      'Skalvija': 'Skalvija',
+      'Pasaka Senamiestis': 'Pasaka Senam.',
+      'Pasaka Paupys': 'Pasaka Paupys',
+    };
+
+    const dateFormatter = new Intl.DateTimeFormat('ru-RU', {
+      weekday: 'short',
+      day: 'numeric',
+      month: 'short',
+      timeZone: 'UTC',
+    });
+
+    const updatedFormatter = new Intl.DateTimeFormat('ru-RU', {
+      dateStyle: 'medium',
+      timeStyle: 'short',
+      timeZone: 'Europe/Vilnius',
+    });
+
+    function el(tag, attrs = {}, ...children) {
+      const node = document.createElement(tag);
+      for (const [k, v] of Object.entries(attrs)) {
+        if (v == null) continue;
+        if (k === 'className') node.className = v;
+        else node.setAttribute(k, String(v));
+      }
+      for (const child of children) {
+        if (child != null) node.append(child);
+      }
+      return node;
+    }
+
+    function formatDayLabel(yyyyMmDd) {
+      const [y, m, d] = yyyyMmDd.split('-').map(Number);
+      return dateFormatter.format(new Date(Date.UTC(y, m - 1, d)));
+    }
+
+    const state = {
+      data: null,
+      query: '',
+      cinema: '',
+      lang: '',
+      date: '',
+      quickMode: 'all', // 'all' | 'en' | 'orig' | 'lt'
+    };
+
+    const metaBar = document.getElementById('meta-bar');
+    const statsGrid = document.getElementById('stats-grid');
+    const errorsPanel = document.getElementById('errors-panel');
+    const filterForm = document.getElementById('filter-form');
+    const searchInput = document.getElementById('q');
+    const cinemaSelect = document.getElementById('cinema-select');
+    const langSelect = document.getElementById('lang-select');
+    const dateSelect = document.getElementById('date-select');
+    const quickPills = document.getElementById('quick-pills');
+    const resultsSummary = document.getElementById('results-summary');
+    const moviesGrid = document.getElementById('movies-grid');
+
+    function renderDiagnostics(data) {
+      const updatedDate = new Date(data.updated_at);
+      const formattedTime = Number.isNaN(updatedDate.getTime())
+        ? data.updated_at
+        : `${updatedFormatter.format(updatedDate)} (${data.timezone})`;
+
+      metaBar.replaceChildren(
+        el('span', {}, `Обновлено: ${formattedTime}`),
+        el('span', {}, `Горизонт: ${data.date_from} — ${data.date_to} (${data.horizon_days} дн.)`),
+        el('span', {}, `Всего: ${data.stats?.total_movies ?? 0} фильмов, ${data.stats?.total_showtimes ?? 0} сеансов`),
+      );
+
+      const statCards = Object.entries(data.stats?.cinemas || {}).map(([name, info]) => {
+        const isOk = info.status === 'ok';
+        return el(
+          'div',
+          { className: 'stat-card' },
+          el(
+            'div',
+            { className: 'stat-header' },
+            el('span', {}, name),
+            el(
+              'span',
+              { className: `status-pill ${isOk ? 'status-ok' : 'status-error'}` },
+              isOk ? 'OK' : info.status === 'error' ? 'Ошибка' : 'Пусто',
+            ),
+          ),
+          el('div', { className: 'stat-numbers' }, `${info.movies} фильмов · ${info.showtimes} сеансов`),
+        );
+      });
+      statsGrid.replaceChildren(...statCards);
+
+      const errs = Array.isArray(data.errors) ? data.errors : [];
+      if (errs.length === 0) {
+        errorsPanel.className = 'diagnostics-box diagnostics-ok';
+        errorsPanel.replaceChildren('Ошибок сбора нет (errors: 0). Все площадки Вильнюса обработаны штатно.');
+      } else {
+        errorsPanel.className = 'diagnostics-box diagnostics-err';
+        const list = el(
+          'ul',
+          {},
+          ...errs.map((err) =>
+            el('li', {}, `${err.cinema || err.source || 'Источник'}: ${err.message || String(err)}`),
+          ),
+        );
+        errorsPanel.replaceChildren(
+          el('strong', {}, `Обнаружены проблемы при сборе (${errs.length}):`),
+          list,
+        );
+      }
+    }
+
+    function populateFilters(data) {
+      const cinemas = Object.keys(data.stats?.cinemas || {});
+      for (const c of cinemas) {
+        cinemaSelect.append(el('option', { value: c }, c));
+      }
+
+      const langCounts = new Map();
+      const datesSet = new Set();
+      for (const m of data.movies || []) {
+        for (const s of m.showtimes || []) {
+          const code = s.language || 'UNKNOWN';
+          langCounts.set(code, (langCounts.get(code) || 0) + 1);
+          datesSet.add(s.date);
+        }
+      }
+
+      const sortedLangs = [...langCounts.entries()].sort((a, b) => b[1] - a[1]);
+      for (const [code, count] of sortedLangs) {
+        const label = code === 'UNKNOWN' ? `Не указан (${count})` : `${code} (${count})`;
+        langSelect.append(el('option', { value: code }, label));
+      }
+
+      for (const d of [...datesSet].sort()) {
+        dateSelect.append(el('option', { value: d }, `${formatDayLabel(d)} (${d})`));
+      }
+    }
+
+    function matchesShowtime(st) {
+      if (state.cinema && st.cinema !== state.cinema) return false;
+      if (state.date && st.date !== state.date) return false;
+      if (state.lang) {
+        const code = st.language || 'UNKNOWN';
+        if (code !== state.lang) return false;
+      }
+      if (state.quickMode === 'en' && st.language !== 'EN') return false;
+      if (state.quickMode === 'orig' && st.is_dubbed_lt) return false;
+      if (state.quickMode === 'lt' && !st.is_dubbed_lt && st.language !== 'LT') return false;
+      return true;
+    }
+
+    function formatSlotLangLabel(st) {
+      const lang = st.language || '—';
+      if (st.is_dubbed_lt) {
+        return { text: 'LT дубл./ориг.', cls: 'slot-lang slot-lang-dub' };
+      }
+      const subs = Array.isArray(st.subtitles) && st.subtitles.length > 0
+        ? ` · суб ${st.subtitles.join('/')}`
+        : '';
+      return { text: `${lang}${subs}`, cls: 'slot-lang slot-lang-orig' };
+    }
+
+    function createDayRow(date, slots) {
+      const chips = slots.map((st) => {
+        const langBadge = formatSlotLangLabel(st);
+        const shortCinema = SHORT_CINEMA_NAMES[st.cinema] || st.cinema;
+        const fmtSuffix = st.format && st.format !== '2D' ? ` · ${st.format}` : '';
+        const tag = st.booking_url ? 'a' : 'span';
+        const attrs = st.booking_url
+          ? {
+              className: 'slot-chip',
+              href: st.booking_url,
+              target: '_blank',
+              rel: 'noopener noreferrer',
+              title: `${st.cinema}${st.auditorium ? ` (${st.auditorium})` : ''} — ${st.date} ${st.time}`,
+            }
+          : { className: 'slot-chip' };
+
+        return el(
+          tag,
+          attrs,
+          el('span', { className: 'slot-time' }, st.time),
+          el('span', { className: 'slot-cinema' }, `${shortCinema}${fmtSuffix}`),
+          el('span', { className: langBadge.cls }, langBadge.text),
+        );
+      });
+
+      return el(
+        'div',
+        { className: 'day-group' },
+        el('div', { className: 'day-label' }, formatDayLabel(date)),
+        el('div', { className: 'slots-list' }, ...chips),
+      );
+    }
+
+    function renderMovies() {
+      if (!state.data) return;
+      const q = state.query.trim().toLowerCase();
+
+      const filteredMovies = [];
+      let matchingShowtimesCount = 0;
+
+      for (const movie of state.data.movies || []) {
+        if (q) {
+          const hay = `${movie.title || ''} ${movie.original_title || ''}`.toLowerCase();
+          if (!hay.includes(q)) continue;
+        }
+        const slots = (movie.showtimes || []).filter(matchesShowtime);
+        if (slots.length === 0) continue;
+        matchingShowtimesCount += slots.length;
+        filteredMovies.push({ movie, slots });
+      }
+
+      resultsSummary.textContent = `Найдено фильмов: ${filteredMovies.length} · сеансов: ${matchingShowtimesCount}`;
+
+      if (filteredMovies.length === 0) {
+        moviesGrid.replaceChildren(
+          el('div', { className: 'empty-state' }, 'По выбранным фильтрам сеансов не найдено.'),
+        );
+        return;
+      }
+
+      const cards = filteredMovies.map(({ movie, slots }) => {
+        const poster = movie.poster_url
+          ? el('img', {
+              className: 'poster',
+              src: movie.poster_url,
+              alt: movie.title,
+              loading: 'lazy',
+            })
+          : null;
+
+        const showOrig =
+          movie.original_title &&
+          movie.original_title.toLowerCase() !== movie.title.toLowerCase();
+
+        const badges = [];
+        if (movie.age_rating) badges.push(el('span', { className: 'badge' }, movie.age_rating));
+        if (movie.duration_minutes) {
+          badges.push(el('span', { className: 'badge' }, `${movie.duration_minutes} мин`));
+        }
+        if (movie.year) badges.push(el('span', { className: 'badge' }, String(movie.year)));
+        badges.push(
+          el('span', { className: 'badge' }, `Кинотеатров: ${new Set(slots.map((s) => s.cinema)).size}`),
+        );
+
+        const header = el(
+          'header',
+          { className: 'movie-header' },
+          el('h2', {}, movie.title),
+          showOrig ? el('p', { className: 'orig-title' }, movie.original_title) : null,
+          el('div', { className: 'movie-badges' }, ...badges),
+        );
+
+        // Group showtimes by date
+        const byDate = new Map();
+        for (const st of slots) {
+          if (!byDate.has(st.date)) byDate.set(st.date, []);
+          byDate.get(st.date).push(st);
+        }
+        const dateEntries = [...byDate.entries()];
+        const INITIAL_DAYS = state.date ? dateEntries.length : 4;
+        const sessionsBox = el('div', { className: 'movie-sessions' });
+
+        const visibleRows = dateEntries
+          .slice(0, INITIAL_DAYS)
+          .map(([d, daySlots]) => createDayRow(d, daySlots));
+        sessionsBox.append(...visibleRows);
+
+        if (dateEntries.length > INITIAL_DAYS) {
+          const remaining = dateEntries.slice(INITIAL_DAYS);
+          const moreBtn = el(
+            'button',
+            { type: 'button', className: 'more-days-btn', 'aria-expanded': 'false' },
+            `Показать ещё ${remaining.length} дн. (${remaining.reduce((s, [, x]) => s + x.length, 0)} сеансов)`,
+          );
+          let expanded = false;
+          let extraNodes = [];
+          moreBtn.addEventListener('click', () => {
+            if (!expanded) {
+              extraNodes = remaining.map(([d, daySlots]) => createDayRow(d, daySlots));
+              moreBtn.before(...extraNodes);
+              moreBtn.textContent = 'Свернуть дополнительные даты';
+              moreBtn.setAttribute('aria-expanded', 'true');
+              expanded = true;
+            } else {
+              for (const n of extraNodes) n.remove();
+              extraNodes = [];
+              moreBtn.textContent = `Показать ещё ${remaining.length} дн. (${remaining.reduce((s, [, x]) => s + x.length, 0)} сеансов)`;
+              moreBtn.setAttribute('aria-expanded', 'false');
+              expanded = false;
+            }
+          });
+          sessionsBox.append(moreBtn);
+        }
+
+        return el('article', { className: 'movie-card' }, poster, header, sessionsBox);
+      });
+
+      moviesGrid.replaceChildren(...cards);
+    }
+
+    filterForm.addEventListener('submit', (e) => e.preventDefault());
+    searchInput.addEventListener('input', () => {
+      state.query = searchInput.value;
+      renderMovies();
+    });
+    cinemaSelect.addEventListener('change', () => {
+      state.cinema = cinemaSelect.value;
+      renderMovies();
+    });
+    langSelect.addEventListener('change', () => {
+      state.lang = langSelect.value;
+      if (state.lang && state.quickMode === 'en' && state.lang !== 'EN') {
+        setQuickMode('all', false);
+      }
+      renderMovies();
+    });
+    dateSelect.addEventListener('change', () => {
+      state.date = dateSelect.value;
+      renderMovies();
+    });
+
+    function setQuickMode(mode, rerender = true) {
+      state.quickMode = mode;
+      for (const btn of quickPills.querySelectorAll('.pill-btn')) {
+        btn.setAttribute('aria-pressed', String(btn.dataset.quick === mode));
+      }
+      if (mode === 'en') {
+        langSelect.value = 'EN';
+        state.lang = 'EN';
+      } else if (langSelect.value === 'EN' && mode !== 'en') {
+        langSelect.value = '';
+        state.lang = '';
+      }
+      if (rerender) renderMovies();
+    }
+
+    quickPills.addEventListener('click', (e) => {
+      const btn = e.target.closest('.pill-btn');
+      if (!btn) return;
+      setQuickMode(btn.dataset.quick);
+    });
+
+    async function init() {
+      try {
+        const res = await fetch('./vilnius-movies.json', { cache: 'no-cache' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        state.data = data;
+        renderDiagnostics(data);
+        populateFilters(data);
+        renderMovies();
+      } catch (err) {
+        errorsPanel.className = 'diagnostics-box diagnostics-err';
+        errorsPanel.replaceChildren(`Не удалось загрузить ./vilnius-movies.json: ${err.message}`);
+        metaBar.replaceChildren('Ошибка загрузки данных');
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

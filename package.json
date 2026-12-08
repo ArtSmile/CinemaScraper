@@ -1,0 +1,15 @@
+{
+  "name": "vilnius-cinema-scraper",
+  "version": "1.0.0",
+  "description": "Автоматический сборщик расписания кинотеатров Вильнюса для GitHub Pages",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "scrape": "node src/index.js",
+    "test": "node --test"
+  }
+}

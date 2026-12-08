@@ -1,0 +1,96 @@
+name: Update Showtimes & Deploy Pages
+
+on:
+  schedule:
+    # Дважды в день: 05:00 и 17:00 UTC (утро и вечер по Вильнюсу)
+    - cron: '0 5,17 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'src/**'
+      - 'public/index.html'
+      - 'package.json'
+      - '.github/workflows/update-showtimes.yml'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-showtimes
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    name: Scrape Vilnius Cinemas
+    runs-on: ubuntu-latest
+    outputs:
+      pages_enabled: ${{ steps.check_pages.outputs.enabled }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Scrape Vilnius cinemas
+        env:
+          TZ: Europe/Vilnius
+        run: node src/index.js
+
+      - name: Commit updated vilnius-movies.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/vilnius-movies.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update Vilnius cinema showtimes [skip ci]"
+            git pull --rebase origin main || true
+            git push
+          fi
+
+      - name: Check if GitHub Pages is enabled
+        id: check_pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages")
+          if [ "$STATUS" = "200" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "### GitHub Pages ещё не включён" >> "$GITHUB_STEP_SUMMARY"
+            echo "Откройте **Settings → Pages → Build and deployment → Source** и выберите **GitHub Actions**." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload public artifact for GitHub Pages
+        if: steps.check_pages.outputs.enabled == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy-pages:
+    name: Deploy to GitHub Pages
+    needs: scrape
+    if: needs.scrape.outputs.pages_enabled == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
