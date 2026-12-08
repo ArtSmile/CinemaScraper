@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-08T23:05:43+02:00",
+  "updated_at": "2026-12-08T23:14:07+02:00",
   "timezone": "Europe/Vilnius",
   "date_from": "2026-12-08",
   "date_to": "2026-12-29",
   "horizon_days": 21,
   "stats": {
-    "total_movies": 49,
-    "total_showtimes": 700,
+    "total_movies": 59,
+    "total_showtimes": 807,
     "cinemas": {
       "Forum Cinemas Vingis": {
         "source": "forum",
@@ -40,15 +40,15 @@
       },
       "Pasaka Senamiestis": {
         "source": "pasaka",
-        "movies": 0,
-        "showtimes": 0,
-        "status": "error"
+        "movies": 20,
+        "showtimes": 58,
+        "status": "ok"
       },
       "Pasaka Paupys": {
         "source": "pasaka",
-        "movies": 0,
-        "showtimes": 0,
-        "status": "error"
+        "movies": 19,
+        "showtimes": 49,
+        "status": "ok"
       }
     }
   },
@@ -57,13 +57,7 @@
       "source": "apollo",
       "cinema": "Apollo Kinas (Akropolis & Vilnius Outlet)",
       "message": "Ошибка при сборе данных с Apollo Kinas (Akropolis & Vilnius Outlet): HTTP 403 Forbidden (https://cinema.lt/kino-teatru-repertuaras-vilniuje)",
-      "timestamp": "2026-12-08T23:05:43+02:00"
-    },
-    {
-      "source": "pasaka",
-      "cinema": "Pasaka (Senamiestis & Paupys)",
-      "message": "Ошибка при сборе данных с Pasaka (Senamiestis & Paupys): The operation was aborted due to timeout",
-      "timestamp": "2026-12-08T23:05:43+02:00"
+      "timestamp": "2026-12-08T23:14:07+02:00"
     }
   ],
   "movies": [
@@ -245,12 +239,16 @@
         "Šeimai",
         "Nuotykių",
         "Animacija",
-        "Animacinis"
+        "Animacinis",
+        "Fantastinis",
+        "Komedija"
       ],
       "poster_url": "https://medstore.forumcinemas.lt/Hexed1000x14811.jpg",
       "cinemas": [
         "Vue Vilnius Ozas",
         "Forum Cinemas Vingis",
+        "Pasaka Senamiestis",
+        "Pasaka Paupys",
         "Skalvija"
       ],
       "languages": [
@@ -538,6 +536,20 @@
           "movie_url": "https://forumcinemas.lt/lt/movie/hexed-dubbed-3d/"
         },
         {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "15:30",
+          "starts_at": "2026-12-11T15:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998333/",
+          "movie_url": "https://pasaka.lt/filmas/keru-karalyste-dubliuotas"
+        },
+        {
           "cinema": "Vue Vilnius Ozas",
           "cinema_group": "vue",
           "auditorium": "1 salė",
@@ -622,6 +634,20 @@
           "is_dubbed_lt": true,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=d93b3d48-eeaf-4dbc-8d36-ef6922c526a7&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/keru-karalyste-dubliuotas/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "13:00",
+          "starts_at": "2026-12-12T13:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998352/",
+          "movie_url": "https://pasaka.lt/filmas/keru-karalyste-dubliuotas"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -1345,7 +1371,8 @@
       "poster_url": "https://medstore.forumcinemas.lt/LesMiserablesLTFC1000x1481.jpg",
       "cinemas": [
         "Vue Vilnius Ozas",
-        "Forum Cinemas Vingis"
+        "Forum Cinemas Vingis",
+        "Pasaka Senamiestis"
       ],
       "languages": [
         "FR"
@@ -1414,6 +1441,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=b164e6a7-5323-4775-8946-0234ab25a8e0&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/les-miserables/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "20:30",
+          "starts_at": "2026-12-14T20:30:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998376/",
+          "movie_url": "https://pasaka.lt/filmas/vargdieniai"
         }
       ]
     },
@@ -1977,7 +2020,9 @@
       "poster_url": "https://medstore.forumcinemas.lt/IPlayRockyLTAltFC1000x1481.jpg",
       "cinemas": [
         "Vue Vilnius Ozas",
-        "Forum Cinemas Vingis"
+        "Forum Cinemas Vingis",
+        "Pasaka Senamiestis",
+        "Pasaka Paupys"
       ],
       "languages": [
         "EN"
@@ -2046,6 +2091,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4398/214437",
           "movie_url": "https://vuekinas.lt/filmai/as-busiu-rokis-i-play-rocky"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-09",
+          "time": "21:30",
+          "starts_at": "2026-12-09T21:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995617/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-as-busiu-rokis"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -2144,6 +2205,22 @@
           "movie_url": "https://vuekinas.lt/filmai/as-busiu-rokis-i-play-rocky"
         },
         {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-10",
+          "time": "21:15",
+          "starts_at": "2026-12-10T21:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995630/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-as-busiu-rokis"
+        },
+        {
           "cinema": "Forum Cinemas Vingis",
           "cinema_group": "forum",
           "auditorium": null,
@@ -2238,6 +2315,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4398/214536",
           "movie_url": "https://vuekinas.lt/filmai/as-busiu-rokis-i-play-rocky"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "13:20",
+          "starts_at": "2026-12-12T13:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998340/",
+          "movie_url": "https://pasaka.lt/filmas/as-busiu-rokis"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -2366,6 +2459,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4398/214599",
           "movie_url": "https://vuekinas.lt/filmai/as-busiu-rokis-i-play-rocky"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "21:00",
+          "starts_at": "2026-12-13T21:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998366/",
+          "movie_url": "https://pasaka.lt/filmas/as-busiu-rokis"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -2746,12 +2855,15 @@
       "age_rating": "N-13",
       "genres": [
         "Documentary",
-        "Dokumentinis"
+        "Dokumentinis",
+        "Dokumentika"
       ],
       "poster_url": "https://medstore.forumcinemas.lt/KPDYCSE1000x1481.jpg",
       "cinemas": [
         "Vue Vilnius Ozas",
         "Forum Cinemas Vingis",
+        "Pasaka Senamiestis",
+        "Pasaka Paupys",
         "Skalvija"
       ],
       "languages": [
@@ -2803,6 +2915,22 @@
           "movie_url": "https://vuekinas.lt/filmai/pamatysi-viska-you-can-see-everything"
         },
         {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-09",
+          "time": "14:50",
+          "starts_at": "2026-12-09T14:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998025/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-pamatysi-viska"
+        },
+        {
           "cinema": "Vue Vilnius Ozas",
           "cinema_group": "vue",
           "auditorium": "1 salė",
@@ -2815,6 +2943,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4452/214427",
           "movie_url": "https://vuekinas.lt/filmai/pamatysi-viska-you-can-see-everything"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-09",
+          "time": "20:15",
+          "starts_at": "2026-12-09T20:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995624/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -2831,6 +2975,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=87e6469e-53a8-467f-ab1e-1441110636e1&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/you-can-see-everything/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-09",
+          "time": "21:00",
+          "starts_at": "2026-12-09T21:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995616/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
         },
         {
           "cinema": "Vue Vilnius Ozas",
@@ -2923,6 +3083,38 @@
           "movie_url": "https://forumcinemas.lt/lt/movie/you-can-see-everything/"
         },
         {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-10",
+          "time": "20:40",
+          "starts_at": "2026-12-10T20:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995629/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-pamatysi-viska"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-10",
+          "time": "20:50",
+          "starts_at": "2026-12-10T20:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995621/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
+        },
+        {
           "cinema": "Vue Vilnius Ozas",
           "cinema_group": "vue",
           "auditorium": "2 salė",
@@ -2983,6 +3175,22 @@
           "movie_url": "https://forumcinemas.lt/lt/movie/you-can-see-everything/"
         },
         {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "17:00",
+          "starts_at": "2026-12-11T17:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998336/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
+        },
+        {
           "cinema": "Vue Vilnius Ozas",
           "cinema_group": "vue",
           "auditorium": "2 salė",
@@ -2995,6 +3203,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4452/214526",
           "movie_url": "https://vuekinas.lt/filmai/pamatysi-viska-you-can-see-everything"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "20:00",
+          "starts_at": "2026-12-11T20:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998335/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
         },
         {
           "cinema": "Vue Vilnius Ozas",
@@ -3027,6 +3251,22 @@
           "movie_url": "https://forumcinemas.lt/lt/movie/you-can-see-everything/"
         },
         {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "20:30",
+          "starts_at": "2026-12-11T20:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998343/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
+        },
+        {
           "cinema": "Vue Vilnius Ozas",
           "cinema_group": "vue",
           "auditorium": "2 salė",
@@ -3055,6 +3295,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=ffae6d8e-575d-4084-b02d-1e7c761c804d&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/you-can-see-everything/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "13:40",
+          "starts_at": "2026-12-12T13:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998357/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -3117,6 +3373,22 @@
           "movie_url": "https://vuekinas.lt/filmai/pamatysi-viska-you-can-see-everything"
         },
         {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "20:00",
+          "starts_at": "2026-12-12T20:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998339/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
+        },
+        {
           "cinema": "Vue Vilnius Ozas",
           "cinema_group": "vue",
           "auditorium": "3 salė",
@@ -3145,6 +3417,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=a470e5fe-dfeb-433e-8b6b-63dc0ea0868e&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/you-can-see-everything/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "20:40",
+          "starts_at": "2026-12-12T20:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998355/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -3179,6 +3467,22 @@
           "movie_url": "https://forumcinemas.lt/lt/movie/you-can-see-everything-screening-presented-by-basedcollective/"
         },
         {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "15:30",
+          "starts_at": "2026-12-13T15:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998373/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
+        },
+        {
           "cinema": "Forum Cinemas Vingis",
           "cinema_group": "forum",
           "auditorium": null,
@@ -3207,6 +3511,54 @@
           "is_dubbed_lt": false,
           "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4452/214590",
           "movie_url": "https://vuekinas.lt/filmai/pamatysi-viska-you-can-see-everything"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "18:40",
+          "starts_at": "2026-12-13T18:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998370/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "19:10",
+          "starts_at": "2026-12-13T19:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998374/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "20:00",
+          "starts_at": "2026-12-13T20:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998362/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
         },
         {
           "cinema": "Vue Vilnius Ozas",
@@ -3327,6 +3679,22 @@
           "movie_url": "https://skalvija.lt/filmas/you-can-see-everything/"
         },
         {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "20:00",
+          "starts_at": "2026-12-14T20:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998380/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
+        },
+        {
           "cinema": "Vue Vilnius Ozas",
           "cinema_group": "vue",
           "auditorium": "3 salė",
@@ -3385,6 +3753,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=39e0aeb1-bfb5-42ff-b03f-436a4026f435&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/you-can-see-everything/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "14:20",
+          "starts_at": "2026-12-15T14:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998385/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
         },
         {
           "cinema": "Vue Vilnius Ozas",
@@ -3609,6 +3993,22 @@
           "movie_url": "https://forumcinemas.lt/lt/movie/you-can-see-everything/"
         },
         {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "20:10",
+          "starts_at": "2026-12-17T20:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998401/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
+        },
+        {
           "cinema": "Forum Cinemas Vingis",
           "cinema_group": "forum",
           "auditorium": null,
@@ -3623,6 +4023,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=1858207d-c415-4a73-af15-b115b9a609ce&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/you-can-see-everything/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "20:30",
+          "starts_at": "2026-12-17T20:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998392/",
+          "movie_url": "https://pasaka.lt/filmas/pamatysi-viska"
         },
         {
           "cinema": "Skalvija",
@@ -3656,6 +4072,8 @@
       "cinemas": [
         "Vue Vilnius Ozas",
         "Forum Cinemas Vingis",
+        "Pasaka Senamiestis",
+        "Pasaka Paupys",
         "Skalvija"
       ],
       "languages": [
@@ -3693,6 +4111,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=cef8559c-6c9b-4116-a07f-51595367963d&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/behemoth/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-09",
+          "time": "20:45",
+          "starts_at": "2026-12-09T20:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995615/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-behemotas"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -3775,6 +4209,22 @@
           "movie_url": "https://forumcinemas.lt/lt/movie/behemoth/"
         },
         {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "16:10",
+          "starts_at": "2026-12-12T16:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998341/",
+          "movie_url": "https://pasaka.lt/filmas/behemotas"
+        },
+        {
           "cinema": "Forum Cinemas Vingis",
           "cinema_group": "forum",
           "auditorium": null,
@@ -3789,6 +4239,38 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=6b520881-8f1f-4858-892f-e47b266cdc0b&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/behemoth/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "12:40",
+          "starts_at": "2026-12-13T12:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998363/",
+          "movie_url": "https://pasaka.lt/filmas/behemotas"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "14:50",
+          "starts_at": "2026-12-13T14:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998371/",
+          "movie_url": "https://pasaka.lt/filmas/behemotas"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -3821,6 +4303,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=d0cc1806-f379-4c6d-b43f-71e4d8e361d1&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/behemoth/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "21:00",
+          "starts_at": "2026-12-14T21:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998378/",
+          "movie_url": "https://pasaka.lt/filmas/behemotas"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -3876,7 +4374,8 @@
       "poster_url": "https://medstore.forumcinemas.lt/Ebenezer1000x1481(Custom).jpg",
       "cinemas": [
         "Forum Cinemas Vingis",
-        "Vue Vilnius Ozas"
+        "Vue Vilnius Ozas",
+        "Pasaka Senamiestis"
       ],
       "languages": [
         "EN"
@@ -4025,6 +4524,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=ceb69dc6-991e-4ad2-8269-76acf11bd55a&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/ebenezer-a-christmas-carol/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "12:20",
+          "starts_at": "2026-12-13T12:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998360/",
+          "movie_url": "https://pasaka.lt/filmas/ponas-skrudzas-ir-kaledu-dvasios"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -6694,6 +7209,313 @@
       ]
     },
     {
+      "id": "club-kid",
+      "title": "Klubo vaikis",
+      "original_title": "Club Kid",
+      "year": 2026,
+      "duration_minutes": 122,
+      "age_rating": "N-16",
+      "genres": [
+        "Drama",
+        "Komedija"
+      ],
+      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/a5cf84d122043a1fceb051c37ed3f324.webp",
+      "cinemas": [
+        "Pasaka Senamiestis",
+        "Skalvija",
+        "Pasaka Paupys"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-09",
+          "time": "15:10",
+          "starts_at": "2026-12-09T15:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/997944/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-klubo-vaikis"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-09",
+          "time": "20:50",
+          "starts_at": "2026-12-09T20:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a34af55c-81eb-4ab5-9498-8f915d451573",
+          "movie_url": "https://skalvija.lt/filmas/klubo-vaikis/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-09",
+          "time": "21:10",
+          "starts_at": "2026-12-09T21:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995625/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-klubo-vaikis"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-10",
+          "time": "18:00",
+          "starts_at": "2026-12-10T18:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995628/",
+          "movie_url": "https://pasaka.lt/filmas/klubo-vaikis"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-10",
+          "time": "18:10",
+          "starts_at": "2026-12-10T18:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995620/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-klubo-vaikis"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "18:30",
+          "starts_at": "2026-12-11T18:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998345/",
+          "movie_url": "https://pasaka.lt/filmas/klubo-vaikis"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "20:30",
+          "starts_at": "2026-12-11T20:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998334/",
+          "movie_url": "https://pasaka.lt/filmas/klubo-vaikis"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "16:40",
+          "starts_at": "2026-12-12T16:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998350/",
+          "movie_url": "https://pasaka.lt/filmas/klubo-vaikis"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "17:10",
+          "starts_at": "2026-12-12T17:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998358/",
+          "movie_url": "https://pasaka.lt/filmas/klubo-vaikis"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "21:30",
+          "starts_at": "2026-12-12T21:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998347/",
+          "movie_url": "https://pasaka.lt/filmas/klubo-vaikis"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "18:10",
+          "starts_at": "2026-12-13T18:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998365/",
+          "movie_url": "https://pasaka.lt/filmas/klubo-vaikis"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "18:20",
+          "starts_at": "2026-12-14T18:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998377/",
+          "movie_url": "https://pasaka.lt/filmas/klubo-vaikis"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "17:40",
+          "starts_at": "2026-12-15T17:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998382/",
+          "movie_url": "https://pasaka.lt/filmas/klubo-vaikis"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "18:30",
+          "starts_at": "2026-12-15T18:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/993981/",
+          "movie_url": "https://pasaka.lt/filmas/filmai-virbalai-klubo-vaikis"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "21:10",
+          "starts_at": "2026-12-15T21:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998387/",
+          "movie_url": "https://pasaka.lt/filmas/klubo-vaikis"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "20:45",
+          "starts_at": "2026-12-17T20:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998393/",
+          "movie_url": "https://pasaka.lt/filmas/klubo-vaikis"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-20",
+          "time": "15:00",
+          "starts_at": "2026-12-20T15:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3679e32-984f-45d1-a035-3e3d183103b0",
+          "movie_url": "https://skalvija.lt/filmas/klubo-vaikis/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-28",
+          "time": "15:00",
+          "starts_at": "2026-12-28T15:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995069/",
+          "movie_url": "https://pasaka.lt/filmas/seansai-su-mazyliais-klubo-vaikis"
+        }
+      ]
+    },
+    {
       "id": "le-chant-des-forets",
       "title": "Miško šnabždesiai",
       "original_title": "Le Chant des forêts",
@@ -6701,11 +7523,14 @@
       "duration_minutes": 94,
       "age_rating": "V",
       "genres": [
-        "Dokumentinis"
+        "Dokumentinis",
+        "Dokumentika"
       ],
       "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/b1cf58b5176b59a395158e9fb2a37c57-467x700.webp",
       "cinemas": [
-        "Skalvija"
+        "Skalvija",
+        "Pasaka Paupys",
+        "Pasaka Senamiestis"
       ],
       "languages": [
         "FR"
@@ -6726,6 +7551,38 @@
           "movie_url": "https://skalvija.lt/filmas/misko-snabzdesiai/"
         },
         {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "11:30",
+          "starts_at": "2026-12-12T11:30:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998356/",
+          "movie_url": "https://pasaka.lt/filmas/misko-snabzdesiai"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "17:40",
+          "starts_at": "2026-12-14T17:40:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998379/",
+          "movie_url": "https://pasaka.lt/filmas/misko-snabzdesiai"
+        },
+        {
           "cinema": "Skalvija",
           "cinema_group": "skalvija",
           "auditorium": null,
@@ -6738,6 +7595,38 @@
           "is_dubbed_lt": false,
           "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a367a270-a7f3-4df6-aae0-3ebfb7a992e6",
           "movie_url": "https://skalvija.lt/filmas/misko-snabzdesiai/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "18:00",
+          "starts_at": "2026-12-17T18:00:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998398/",
+          "movie_url": "https://pasaka.lt/filmas/misko-snabzdesiai"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-21",
+          "time": "15:00",
+          "starts_at": "2026-12-21T15:00:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/994207/",
+          "movie_url": "https://pasaka.lt/filmas/seansai-su-mazyliais-misko-snabzdesiai"
         }
       ]
     },
@@ -6907,6 +7796,96 @@
       ]
     },
     {
+      "id": "dune",
+      "title": "Kopa. Pirma dalis",
+      "original_title": "Dune",
+      "year": 2026,
+      "duration_minutes": 166,
+      "age_rating": "N-13",
+      "genres": [
+        "Sci-fi",
+        "Action",
+        "Adventure",
+        "Nuotykių",
+        "Mokslinė fantastika",
+        "Veiksmo",
+        "Drama"
+      ],
+      "poster_url": "https://medstore.forumcinemas.lt/Dune1000x148108.jpg",
+      "cinemas": [
+        "Pasaka Senamiestis",
+        "Forum Cinemas Vingis",
+        "Skalvija"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-09",
+          "time": "18:00",
+          "starts_at": "2026-12-09T18:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/993344/",
+          "movie_url": "https://pasaka.lt/filmas/kopa-pirma-dalis-kartojimas"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-09",
+          "time": "20:10",
+          "starts_at": "2026-12-09T20:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=e3cad1a0-c1a9-46bf-b366-81acf17d12f4&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/pasiklyde-ekrane-pristato-dune-part-one/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-09",
+          "time": "20:30",
+          "starts_at": "2026-12-09T20:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=1124cf42-c16f-45de-9497-afb0c53ebe8b&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/pasiklyde-ekrane-pristato-dune-part-one/"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "20:30",
+          "starts_at": "2026-12-11T20:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3413c04-68f3-4f2e-9375-ad0de8dbc859",
+          "movie_url": "https://skalvija.lt/filmas/kopa-2/"
+        }
+      ]
+    },
+    {
       "id": "opera-26-samson-et-dalila",
       "title": "Opera'26: Samson et Dalila",
       "original_title": "Opera'26: Samson et Dalila",
@@ -6935,6 +7914,42 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=a2340053-0f31-4c84-ab8e-6f958c29779e&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/opera26-samson-et-dalila/"
+        }
+      ]
+    },
+    {
+      "id": "romanas-apie-romana",
+      "title": "Romanas apie Romaną",
+      "original_title": "Romanas apie Romaną",
+      "year": 2025,
+      "duration_minutes": 95,
+      "age_rating": "N-7",
+      "genres": [
+        "Dokumentika"
+      ],
+      "poster_url": "https://api.pasaka.lt/storage/7302/conversions/photo-2026-02-04-23-49-43-poster.jpg",
+      "cinemas": [
+        "Pasaka Paupys"
+      ],
+      "languages": [
+        "FR"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-09",
+          "time": "18:00",
+          "starts_at": "2026-12-09T18:00:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995622/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-romanas-apie-romana"
         }
       ]
     },
@@ -6976,6 +7991,42 @@
       ]
     },
     {
+      "id": "go3-isankstinis-seansas-amarga-navidad",
+      "title": "Go3 išankstinis seansas: Karčios šventės",
+      "original_title": "Go3 išankstinis seansas: Amarga Navidad",
+      "year": 2026,
+      "duration_minutes": 111,
+      "age_rating": "N-13",
+      "genres": [
+        "Tragikomedija"
+      ],
+      "poster_url": "https://api.pasaka.lt/storage/7298/conversions/kpd-bitter-christmas-700x1000-poster.jpg",
+      "cinemas": [
+        "Pasaka Paupys"
+      ],
+      "languages": [
+        "ES"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-09",
+          "time": "18:30",
+          "starts_at": "2026-12-09T18:30:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995623/",
+          "movie_url": "https://pasaka.lt/filmas/go3-isankstinis-seansas-karcios-sventes"
+        }
+      ]
+    },
+    {
       "id": "dune-part-two",
       "title": "Kopa. Antra dalis",
       "original_title": "Dune: Part Two",
@@ -6988,11 +8039,14 @@
         "Adventure",
         "Nuotykių",
         "Veiksmo",
-        "Fantastinis"
+        "Fantastinis",
+        "Mokslinė fantastika",
+        "Drama"
       ],
       "poster_url": "https://medstore.forumcinemas.lt/Dune1000x148109(Custom).jpg",
       "cinemas": [
         "Vue Vilnius Ozas",
+        "Pasaka Senamiestis",
         "Forum Cinemas Vingis",
         "Skalvija"
       ],
@@ -7015,6 +8069,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/3622/213763",
           "movie_url": "https://vuekinas.lt/filmai/kopa-antra-dalis-dune-part-ii"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-10",
+          "time": "20:00",
+          "starts_at": "2026-12-10T20:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/993345/",
+          "movie_url": "https://pasaka.lt/filmas/kopa-antra-dalis-kartojimas-1"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -7065,6 +8135,71 @@
       ]
     },
     {
+      "id": "lave-forventninger",
+      "title": "Žemi lūkesčiai",
+      "original_title": "Lave forventninger",
+      "year": 2026,
+      "duration_minutes": 105,
+      "age_rating": "N-13",
+      "genres": [
+        "Drama"
+      ],
+      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/3587380834be2f96e7cb73696aa394f7-467x700.webp",
+      "cinemas": [
+        "Pasaka Senamiestis",
+        "Skalvija"
+      ],
+      "languages": [
+        "NO"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-09",
+          "time": "18:30",
+          "starts_at": "2026-12-09T18:30:00+02:00",
+          "format": "2D",
+          "language": "NO",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998026/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-zemi-lukesciai"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "17:00",
+          "starts_at": "2026-12-17T17:00:00+02:00",
+          "format": "2D",
+          "language": null,
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a367a319-d445-4f81-8425-e559e1d74419",
+          "movie_url": "https://skalvija.lt/filmas/zemi-lukesciai/"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-19",
+          "time": "15:55",
+          "starts_at": "2026-12-19T15:55:00+02:00",
+          "format": "2D",
+          "language": null,
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3679de6-fa0d-4cd8-a628-9bd8b22436e4",
+          "movie_url": "https://skalvija.lt/filmas/zemi-lukesciai/"
+        }
+      ]
+    },
+    {
       "id": "wild-horse-nine",
       "title": "Wild Horse Nine",
       "original_title": "Wild Horse Nine",
@@ -7076,13 +8211,18 @@
         "Drama",
         "Thriller",
         "Komedija",
-        "Trileris"
+        "Trileris",
+        "Juodoji komedija",
+        "Veiksmo",
+        "Kriminalinis"
       ],
       "poster_url": "https://medstore.forumcinemas.lt/LaukinisArklysDevyni1000x1481(Custom).jpg",
       "cinemas": [
         "Vue Vilnius Ozas",
         "Forum Cinemas Vingis",
-        "Skalvija"
+        "Pasaka Paupys",
+        "Skalvija",
+        "Pasaka Senamiestis"
       ],
       "languages": [
         "EN"
@@ -7201,6 +8341,22 @@
           "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
         },
         {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "15:30",
+          "starts_at": "2026-12-12T15:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998353/",
+          "movie_url": "https://pasaka.lt/filmas/laukinis-arklys-devyni"
+        },
+        {
           "cinema": "Skalvija",
           "cinema_group": "skalvija",
           "auditorium": null,
@@ -7261,6 +8417,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214609",
           "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "15:30",
+          "starts_at": "2026-12-13T15:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998364/",
+          "movie_url": "https://pasaka.lt/filmas/laukinis-arklys-devyni"
         },
         {
           "cinema": "Vue Vilnius Ozas",
@@ -7471,124 +8643,6 @@
       ]
     },
     {
-      "id": "dune",
-      "title": "Kopa. Pirma dalis",
-      "original_title": "Dune",
-      "year": 2026,
-      "duration_minutes": 166,
-      "age_rating": "N-13",
-      "genres": [
-        "Sci-fi",
-        "Action",
-        "Adventure",
-        "Nuotykių"
-      ],
-      "poster_url": "https://medstore.forumcinemas.lt/Dune1000x148108.jpg",
-      "cinemas": [
-        "Forum Cinemas Vingis",
-        "Skalvija"
-      ],
-      "languages": [
-        "EN"
-      ],
-      "showtimes": [
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-09",
-          "time": "20:10",
-          "starts_at": "2026-12-09T20:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=e3cad1a0-c1a9-46bf-b366-81acf17d12f4&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/pasiklyde-ekrane-pristato-dune-part-one/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-09",
-          "time": "20:30",
-          "starts_at": "2026-12-09T20:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=1124cf42-c16f-45de-9497-afb0c53ebe8b&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/pasiklyde-ekrane-pristato-dune-part-one/"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-11",
-          "time": "20:30",
-          "starts_at": "2026-12-11T20:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3413c04-68f3-4f2e-9375-ad0de8dbc859",
-          "movie_url": "https://skalvija.lt/filmas/kopa-2/"
-        }
-      ]
-    },
-    {
-      "id": "club-kid",
-      "title": "Klubo vaikis",
-      "original_title": "Club Kid",
-      "year": 2026,
-      "duration_minutes": 122,
-      "age_rating": "N-16",
-      "genres": [
-        "Drama"
-      ],
-      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/a5cf84d122043a1fceb051c37ed3f324.webp",
-      "cinemas": [
-        "Skalvija"
-      ],
-      "languages": [
-        "EN"
-      ],
-      "showtimes": [
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-09",
-          "time": "20:50",
-          "starts_at": "2026-12-09T20:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a34af55c-81eb-4ab5-9498-8f915d451573",
-          "movie_url": "https://skalvija.lt/filmas/klubo-vaikis/"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-20",
-          "time": "15:00",
-          "starts_at": "2026-12-20T15:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3679e32-984f-45d1-a035-3e3d183103b0",
-          "movie_url": "https://skalvija.lt/filmas/klubo-vaikis/"
-        }
-      ]
-    },
-    {
       "id": "violent-night-2",
       "title": "Violent Night 2",
       "original_title": "Violent Night 2",
@@ -7694,6 +8748,43 @@
       ]
     },
     {
+      "id": "treasure-trekkers",
+      "title": "Lobių ieškotojai",
+      "original_title": "Treasure Trekkers",
+      "year": 2026,
+      "duration_minutes": 98,
+      "age_rating": "N-7",
+      "genres": [
+        "Animacija",
+        "Fantastinis",
+        "Nuotykių",
+        "Šeimai"
+      ],
+      "poster_url": "https://api.pasaka.lt/storage/7303/conversions/kpd-treasure-trekkers-700x1000-2-poster.jpg",
+      "cinemas": [
+        "Pasaka Paupys"
+      ],
+      "languages": [
+        "LT"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-10",
+          "time": "15:30",
+          "starts_at": "2026-12-10T15:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995627/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-lobiu-ieskotojai-dubliuotas"
+        }
+      ]
+    },
+    {
       "id": "the-devils",
       "title": "The Devils",
       "original_title": "The Devils",
@@ -7738,6 +8829,760 @@
           "is_dubbed_lt": false,
           "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a312e10e-6542-4f0a-a55f-d910889d0bfe",
           "movie_url": "https://skalvija.lt/filmas/the-devils/"
+        }
+      ]
+    },
+    {
+      "id": "amarga-navidad",
+      "title": "Karčios šventės",
+      "original_title": "Amarga Navidad",
+      "year": 2026,
+      "duration_minutes": 111,
+      "age_rating": "N-13",
+      "genres": [
+        "Comedy",
+        "Komedija",
+        "Tragikomedija"
+      ],
+      "poster_url": "https://medstore.forumcinemas.lt/bitterchristmasFC1000x1481(Custom).jpg",
+      "cinemas": [
+        "Pasaka Senamiestis",
+        "Forum Cinemas Vingis",
+        "Pasaka Paupys",
+        "Skalvija"
+      ],
+      "languages": [
+        "ES",
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-10",
+          "time": "20:15",
+          "starts_at": "2026-12-10T20:15:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995194/",
+          "movie_url": "https://pasaka.lt/filmas/bohemiski-vakarai-karcios-sventes"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "15:40",
+          "starts_at": "2026-12-11T15:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=0228e6c7-44eb-4aa3-a2c0-c972c369bb4e&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "18:00",
+          "starts_at": "2026-12-11T18:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/997942/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "18:00",
+          "starts_at": "2026-12-11T18:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/983263/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "18:15",
+          "starts_at": "2026-12-11T18:15:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a34af599-2a06-49b5-a44e-034697089d0f",
+          "movie_url": "https://skalvija.lt/filmas/karcios-sventes/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "18:20",
+          "starts_at": "2026-12-11T18:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=125d7783-9ae3-4209-b8c3-8daa30cc3d8d&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "20:40",
+          "starts_at": "2026-12-11T20:40:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/997943/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "20:50",
+          "starts_at": "2026-12-11T20:50:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998337/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "21:00",
+          "starts_at": "2026-12-11T21:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=c8c69a41-faa6-4243-94c5-8ff9c68398ad&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "13:00",
+          "starts_at": "2026-12-12T13:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998338/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "15:40",
+          "starts_at": "2026-12-12T15:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=ba42b783-7511-4ef5-8ad0-d34d86708256&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "18:10",
+          "starts_at": "2026-12-12T18:10:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998354/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "18:20",
+          "starts_at": "2026-12-12T18:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=ee7dda9a-6cc5-40dd-be46-1378a86311fb&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "19:00",
+          "starts_at": "2026-12-12T19:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998342/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "19:30",
+          "starts_at": "2026-12-12T19:30:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998351/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "20:00",
+          "starts_at": "2026-12-12T20:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998359/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "20:50",
+          "starts_at": "2026-12-12T20:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=8e78eccd-82f9-400d-8708-8c8c4cfb11fe&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "14:50",
+          "starts_at": "2026-12-13T14:50:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a35d4b3c-a34c-4a9b-be01-342f258e51e8",
+          "movie_url": "https://skalvija.lt/filmas/karcios-sventes/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "15:40",
+          "starts_at": "2026-12-13T15:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=31af7d52-b0c4-4698-8af7-c07a13603b86&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "16:10",
+          "starts_at": "2026-12-13T16:10:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998369/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "17:30",
+          "starts_at": "2026-12-13T17:30:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998361/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "17:40",
+          "starts_at": "2026-12-13T17:40:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998372/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "18:20",
+          "starts_at": "2026-12-13T18:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=139ebec1-3bfc-4913-aafb-1c9d1a4a3a7d&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "20:50",
+          "starts_at": "2026-12-13T20:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=bbc132d7-4d20-416b-9da0-a0cbb2bf753e&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "14:00",
+          "starts_at": "2026-12-14T14:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/994206/",
+          "movie_url": "https://pasaka.lt/filmas/seansai-su-mazyliais-karcios-sventes"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "15:40",
+          "starts_at": "2026-12-14T15:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=3d902a29-84db-4c8c-a2b9-d5f6c4016119&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "18:00",
+          "starts_at": "2026-12-14T18:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998375/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "18:20",
+          "starts_at": "2026-12-14T18:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=95aa3aaa-3fcd-4b28-a50f-e25707d6c320&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "21:00",
+          "starts_at": "2026-12-14T21:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=7c6aef90-c1ce-4988-92d4-ac7f5c79d8ba&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "15:40",
+          "starts_at": "2026-12-15T15:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=80ad0802-ddb8-4578-8568-a10060cafd3a&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "18:00",
+          "starts_at": "2026-12-15T18:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3679b29-2afb-4e63-95eb-f4c7111103b9",
+          "movie_url": "https://skalvija.lt/filmas/karcios-sventes/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "18:20",
+          "starts_at": "2026-12-15T18:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=4e43e5d9-1d76-47ae-96d0-0793fcefea5a&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "18:20",
+          "starts_at": "2026-12-15T18:20:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/994050/",
+          "movie_url": "https://pasaka.lt/filmas/i-kina-su-augintiniu-karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "20:20",
+          "starts_at": "2026-12-15T20:20:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998383/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "21:00",
+          "starts_at": "2026-12-15T21:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=417d31d6-77ad-4489-82c2-f17574c3bf98&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "21:30",
+          "starts_at": "2026-12-15T21:30:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998386/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-16",
+          "time": "15:40",
+          "starts_at": "2026-12-16T15:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=3729ab08-5f1c-4d7c-b25f-1085f0d14eba&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-16",
+          "time": "18:20",
+          "starts_at": "2026-12-16T18:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=b2d40ed8-1ae2-4b46-a4ea-d582cefdb51a&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-16",
+          "time": "20:00",
+          "starts_at": "2026-12-16T20:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998390/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-16",
+          "time": "20:45",
+          "starts_at": "2026-12-16T20:45:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998388/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-16",
+          "time": "21:00",
+          "starts_at": "2026-12-16T21:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=82f89807-edef-478c-85f7-a02fd7c6de17&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "18:00",
+          "starts_at": "2026-12-17T18:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998391/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "18:20",
+          "starts_at": "2026-12-17T18:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=d733c187-c091-4465-9295-2bb3eea07498&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "20:45",
+          "starts_at": "2026-12-17T20:45:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998397/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "21:00",
+          "starts_at": "2026-12-17T21:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=bb0cddc4-f560-4572-b07f-3393157d2624&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-26",
+          "time": "15:50",
+          "starts_at": "2026-12-26T15:50:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a36173b0-dbcc-475d-9c37-163106cd0b9f",
+          "movie_url": "https://skalvija.lt/filmas/karcios-sventes/"
         }
       ]
     },
@@ -7798,6 +9643,8 @@
       "cinemas": [
         "Vue Vilnius Ozas",
         "Forum Cinemas Vingis",
+        "Pasaka Paupys",
+        "Pasaka Senamiestis",
         "Skalvija"
       ],
       "languages": [
@@ -7861,6 +9708,20 @@
           "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-senelio-dirbtuves-dubliuotas/"
         },
         {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "16:30",
+          "starts_at": "2026-12-11T16:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998344/",
+          "movie_url": "https://pasaka.lt/filmas/kaledu-senelio-dirbtuves-dubliuotas"
+        },
+        {
           "cinema": "Vue Vilnius Ozas",
           "cinema_group": "vue",
           "auditorium": "1 salė",
@@ -7873,6 +9734,20 @@
           "is_dubbed_lt": true,
           "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4449/214550",
           "movie_url": "https://vuekinas.lt/filmai/kaledu-senelio-dirbtuves-santa-s-workshop"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "11:00",
+          "starts_at": "2026-12-12T11:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995202/",
+          "movie_url": "https://pasaka.lt/filmas/kaledu-senelio-dirbtuves-dubliuotas"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -7901,6 +9776,20 @@
           "is_dubbed_lt": true,
           "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4449/214551",
           "movie_url": "https://vuekinas.lt/filmai/kaledu-senelio-dirbtuves-santa-s-workshop"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "12:40",
+          "starts_at": "2026-12-12T12:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998348/",
+          "movie_url": "https://pasaka.lt/filmas/kaledu-senelio-dirbtuves-dubliuotas"
         },
         {
           "cinema": "Skalvija",
@@ -7973,6 +9862,20 @@
           "movie_url": "https://vuekinas.lt/filmai/kaledu-senelio-dirbtuves-santa-s-workshop"
         },
         {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "11:15",
+          "starts_at": "2026-12-13T11:15:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995203/",
+          "movie_url": "https://pasaka.lt/filmas/seimu-sekmadienis-kaledu-senelio-dirbtuves-dubliuotas"
+        },
+        {
           "cinema": "Forum Cinemas Vingis",
           "cinema_group": "forum",
           "auditorium": null,
@@ -7987,6 +9890,20 @@
           "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-senelio-dirbtuves-dubliuotas/"
         },
         {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "12:00",
+          "starts_at": "2026-12-13T12:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998367/",
+          "movie_url": "https://pasaka.lt/filmas/kaledu-senelio-dirbtuves-dubliuotas"
+        },
+        {
           "cinema": "Vue Vilnius Ozas",
           "cinema_group": "vue",
           "auditorium": "1 salė",
@@ -7999,6 +9916,20 @@
           "is_dubbed_lt": true,
           "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4449/214583",
           "movie_url": "https://vuekinas.lt/filmai/kaledu-senelio-dirbtuves-santa-s-workshop"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "13:20",
+          "starts_at": "2026-12-13T13:20:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995204/",
+          "movie_url": "https://pasaka.lt/filmas/seimu-sekmadienis-kaledu-senelio-dirbtuves-dubliuotas"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -8097,6 +10028,20 @@
           "is_dubbed_lt": true,
           "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4449/214616",
           "movie_url": "https://vuekinas.lt/filmai/kaledu-senelio-dirbtuves-santa-s-workshop"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "14:30",
+          "starts_at": "2026-12-14T14:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998381/",
+          "movie_url": "https://pasaka.lt/filmas/kaledu-senelio-dirbtuves-dubliuotas"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -8335,405 +10280,6 @@
           "is_dubbed_lt": true,
           "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a353539d-9c5a-4a31-84d8-e3cfac7818d4",
           "movie_url": "https://skalvija.lt/filmas/kaledu-senelio-dirbtuves/"
-        }
-      ]
-    },
-    {
-      "id": "amarga-navidad",
-      "title": "Karčios šventės",
-      "original_title": "Amarga Navidad",
-      "year": 2026,
-      "duration_minutes": 111,
-      "age_rating": "N-13",
-      "genres": [
-        "Comedy",
-        "Komedija"
-      ],
-      "poster_url": "https://medstore.forumcinemas.lt/bitterchristmasFC1000x1481(Custom).jpg",
-      "cinemas": [
-        "Forum Cinemas Vingis",
-        "Skalvija"
-      ],
-      "languages": [
-        "EN",
-        "ES"
-      ],
-      "showtimes": [
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-11",
-          "time": "15:40",
-          "starts_at": "2026-12-11T15:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=0228e6c7-44eb-4aa3-a2c0-c972c369bb4e&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-11",
-          "time": "18:15",
-          "starts_at": "2026-12-11T18:15:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a34af599-2a06-49b5-a44e-034697089d0f",
-          "movie_url": "https://skalvija.lt/filmas/karcios-sventes/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-11",
-          "time": "18:20",
-          "starts_at": "2026-12-11T18:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=125d7783-9ae3-4209-b8c3-8daa30cc3d8d&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-11",
-          "time": "21:00",
-          "starts_at": "2026-12-11T21:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=c8c69a41-faa6-4243-94c5-8ff9c68398ad&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-12",
-          "time": "15:40",
-          "starts_at": "2026-12-12T15:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=ba42b783-7511-4ef5-8ad0-d34d86708256&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-12",
-          "time": "18:20",
-          "starts_at": "2026-12-12T18:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=ee7dda9a-6cc5-40dd-be46-1378a86311fb&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-12",
-          "time": "20:50",
-          "starts_at": "2026-12-12T20:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=8e78eccd-82f9-400d-8708-8c8c4cfb11fe&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-13",
-          "time": "14:50",
-          "starts_at": "2026-12-13T14:50:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a35d4b3c-a34c-4a9b-be01-342f258e51e8",
-          "movie_url": "https://skalvija.lt/filmas/karcios-sventes/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-13",
-          "time": "15:40",
-          "starts_at": "2026-12-13T15:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=31af7d52-b0c4-4698-8af7-c07a13603b86&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-13",
-          "time": "18:20",
-          "starts_at": "2026-12-13T18:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=139ebec1-3bfc-4913-aafb-1c9d1a4a3a7d&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-13",
-          "time": "20:50",
-          "starts_at": "2026-12-13T20:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=bbc132d7-4d20-416b-9da0-a0cbb2bf753e&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-14",
-          "time": "15:40",
-          "starts_at": "2026-12-14T15:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=3d902a29-84db-4c8c-a2b9-d5f6c4016119&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-14",
-          "time": "18:20",
-          "starts_at": "2026-12-14T18:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=95aa3aaa-3fcd-4b28-a50f-e25707d6c320&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-14",
-          "time": "21:00",
-          "starts_at": "2026-12-14T21:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=7c6aef90-c1ce-4988-92d4-ac7f5c79d8ba&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-15",
-          "time": "15:40",
-          "starts_at": "2026-12-15T15:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=80ad0802-ddb8-4578-8568-a10060cafd3a&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-15",
-          "time": "18:00",
-          "starts_at": "2026-12-15T18:00:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3679b29-2afb-4e63-95eb-f4c7111103b9",
-          "movie_url": "https://skalvija.lt/filmas/karcios-sventes/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-15",
-          "time": "18:20",
-          "starts_at": "2026-12-15T18:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=4e43e5d9-1d76-47ae-96d0-0793fcefea5a&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-15",
-          "time": "21:00",
-          "starts_at": "2026-12-15T21:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=417d31d6-77ad-4489-82c2-f17574c3bf98&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-16",
-          "time": "15:40",
-          "starts_at": "2026-12-16T15:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=3729ab08-5f1c-4d7c-b25f-1085f0d14eba&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-16",
-          "time": "18:20",
-          "starts_at": "2026-12-16T18:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=b2d40ed8-1ae2-4b46-a4ea-d582cefdb51a&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-16",
-          "time": "21:00",
-          "starts_at": "2026-12-16T21:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=82f89807-edef-478c-85f7-a02fd7c6de17&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-17",
-          "time": "18:20",
-          "starts_at": "2026-12-17T18:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=d733c187-c091-4465-9295-2bb3eea07498&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-17",
-          "time": "21:00",
-          "starts_at": "2026-12-17T21:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=bb0cddc4-f560-4572-b07f-3393157d2624&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/bitter-christmas/"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-26",
-          "time": "15:50",
-          "starts_at": "2026-12-26T15:50:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a36173b0-dbcc-475d-9c37-163106cd0b9f",
-          "movie_url": "https://skalvija.lt/filmas/karcios-sventes/"
         }
       ]
     },
@@ -9083,6 +10629,107 @@
       ]
     },
     {
+      "id": "camembert",
+      "title": "Šeimyniniai žaidimai",
+      "original_title": "Camembert",
+      "year": 2026,
+      "duration_minutes": 91,
+      "age_rating": "N-13",
+      "genres": [
+        "Komedija"
+      ],
+      "poster_url": "https://api.pasaka.lt/storage/7324/conversions/familyquiz-poster-lt-v2-mazas-poster.jpg",
+      "cinemas": [
+        "Pasaka Paupys",
+        "Pasaka Senamiestis"
+      ],
+      "languages": [
+        "FR"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "21:10",
+          "starts_at": "2026-12-11T21:10:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998346/",
+          "movie_url": "https://pasaka.lt/filmas/seimyniniai-zaidimai"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "14:30",
+          "starts_at": "2026-12-12T14:30:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998349/",
+          "movie_url": "https://pasaka.lt/filmas/seimyniniai-zaidimai"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "14:00",
+          "starts_at": "2026-12-13T14:00:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998368/",
+          "movie_url": "https://pasaka.lt/filmas/seimyniniai-zaidimai"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "21:00",
+          "starts_at": "2026-12-15T21:00:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998384/",
+          "movie_url": "https://pasaka.lt/filmas/seimyniniai-zaidimai"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "18:20",
+          "starts_at": "2026-12-17T18:20:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998396/",
+          "movie_url": "https://pasaka.lt/filmas/seimyniniai-zaidimai"
+        }
+      ]
+    },
+    {
       "id": "shaun-the-sheep-the-beast-of-mossy-bottom",
       "title": "Shaun the Sheep: The Beast of Mossy Bottom",
       "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
@@ -9201,6 +10848,43 @@
       ]
     },
     {
+      "id": "s",
+      "title": "S. Nicholas and the Lost Letter",
+      "original_title": "S Миколай та загублений лист",
+      "year": 2026,
+      "duration_minutes": 90,
+      "age_rating": "N-7",
+      "genres": [
+        "Komedija",
+        "Šeimai"
+      ],
+      "poster_url": "https://api.pasaka.lt/storage/7177/conversions/mv5bntllmwi3ndqtotjjny00yme0ltllzwet-poster.jpg",
+      "cinemas": [
+        "Pasaka Senamiestis"
+      ],
+      "languages": [
+        "UK"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "15:00",
+          "starts_at": "2026-12-13T15:00:00+02:00",
+          "format": "2D",
+          "language": "UK",
+          "subtitles": [
+            "EN"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/994211/",
+          "movie_url": "https://pasaka.lt/filmas/s-nicholas-and-the-lost-letter"
+        }
+      ]
+    },
+    {
       "id": "rocco-e-i-suoi-fratelli",
       "title": "Rokas ir jo broliai",
       "original_title": "Rocco e i suoi Fratelli",
@@ -9231,6 +10915,44 @@
           "is_dubbed_lt": false,
           "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3047216-0111-4b16-902b-98301daa4566",
           "movie_url": "https://skalvija.lt/filmas/rokas-ir-jo-broliai-2/"
+        }
+      ]
+    },
+    {
+      "id": "donnie-darko",
+      "title": "Donis Darko",
+      "original_title": "Donnie Darko",
+      "year": 2026,
+      "duration_minutes": 114,
+      "age_rating": "N-13",
+      "genres": [
+        "Mistinis",
+        "Fantastinis",
+        "Drama"
+      ],
+      "poster_url": "https://api.pasaka.lt/storage/7089/conversions/psk-vk12-700x1000-2026-12-13-poster.jpg",
+      "cinemas": [
+        "Pasaka Paupys"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "20:30",
+          "starts_at": "2026-12-13T20:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/992351/",
+          "movie_url": "https://pasaka.lt/filmas/vidurnakcio-klyksmai-donis-darko"
         }
       ]
     },
@@ -9307,6 +11029,45 @@
       ]
     },
     {
+      "id": "ikvepti-kino-fargo-stebuklas",
+      "title": "Įkvėpti kino: Fargo + Stebuklas peržiūra ir pokalbis su Egle Vertelyte",
+      "original_title": "Įkvėpti kino: Fargo + Stebuklas",
+      "year": 2026,
+      "duration_minutes": 250,
+      "age_rating": "N-16",
+      "genres": [
+        "Juodoji komedija",
+        "Kriminalinė drama",
+        "Tragikomedija"
+      ],
+      "poster_url": "https://api.pasaka.lt/storage/7269/conversions/psk-ikvepti-kino-vertelyte-700x1000-poster.jpg",
+      "cinemas": [
+        "Pasaka Senamiestis"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "18:00",
+          "starts_at": "2026-12-15T18:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT",
+            "EN"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995195/",
+          "movie_url": "https://pasaka.lt/filmas/ikvepti-kino-fargo-stebuklas-perziura-ir-pokalbis-su-egle-vertelyte"
+        }
+      ]
+    },
+    {
       "id": "dune-part-three",
       "title": "Kopa: Trečia dalis",
       "original_title": "Dune: Part Three",
@@ -9320,11 +11081,13 @@
         "Adventure",
         "Nuotykių",
         "Veiksmo",
-        "Fantastinis"
+        "Fantastinis",
+        "Mokslinė fantastika"
       ],
       "poster_url": "https://medstore.forumcinemas.lt/PM1381INTLEA2746x4096pxENGUKUDURV1R1(Custom).jpg ",
       "cinemas": [
         "Forum Cinemas Vingis",
+        "Pasaka Paupys",
         "Vue Vilnius Ozas",
         "Skalvija"
       ],
@@ -9347,6 +11110,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=4bb29221-636e-4d54-bd26-b6957890ae46&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/lnk-premjera-kopa-trecia-dalis/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "18:00",
+          "starts_at": "2026-12-15T18:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/984487/",
+          "movie_url": "https://pasaka.lt/filmas/kopa-trecia-dalis-isankstine-premjera"
         },
         {
           "cinema": "Vue Vilnius Ozas",
@@ -9543,6 +11322,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=c877f9de-f62b-4bea-88b5-51c9c104af54&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/dune-part-three-2/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-18",
+          "time": "18:00",
+          "starts_at": "2026-12-18T18:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/976878/",
+          "movie_url": "https://pasaka.lt/filmas/kopa-trecia-dalis"
         },
         {
           "cinema": "Skalvija",
@@ -10257,12 +12052,14 @@
         "Adventure",
         "Nuotykių",
         "Veiksmo",
-        "Mokslinė fantastika"
+        "Mokslinė fantastika",
+        "Fantastinis"
       ],
       "poster_url": "https://medstore.forumcinemas.lt/Doomsday1000x1481.jpg ",
       "cinemas": [
         "Vue Vilnius Ozas",
-        "Forum Cinemas Vingis"
+        "Forum Cinemas Vingis",
+        "Pasaka Paupys"
       ],
       "languages": [
         "EN"
@@ -10619,6 +12416,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4407/213026",
           "movie_url": "https://vuekinas.lt/filmai/kersytojai-daktaro-doomo-iskilimas-avengers-doomsday"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-18",
+          "time": "21:10",
+          "starts_at": "2026-12-18T21:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995216/",
+          "movie_url": "https://pasaka.lt/filmas/kersytojai-daktaro-doomo-iskilimas"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -11279,48 +13092,70 @@
       ]
     },
     {
-      "id": "lave-forventninger",
-      "title": "Žemi lūkesčiai",
-      "original_title": "Lave forventninger",
+      "id": "asterix-le-royaume-de-nubie",
+      "title": "Asteriksas: Nubijos karalystė",
+      "original_title": "Astérix: Le Royaume de Nubie",
       "year": 2026,
-      "duration_minutes": 105,
-      "age_rating": "N-13",
+      "duration_minutes": 86,
+      "age_rating": "V",
       "genres": [
-        "Drama"
+        "Nuotykių",
+        "Animacija",
+        "Komedija",
+        "Šeimai"
       ],
-      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/3587380834be2f96e7cb73696aa394f7-467x700.webp",
+      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/552ef689e12c50cd9536758e6e4b0fe8-467x700.webp",
       "cinemas": [
+        "Pasaka Paupys",
         "Skalvija"
       ],
-      "languages": [],
+      "languages": [
+        "LT"
+      ],
       "showtimes": [
         {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
           "auditorium": null,
-          "date": "2026-12-17",
-          "time": "17:00",
-          "starts_at": "2026-12-17T17:00:00+02:00",
+          "date": "2026-12-19",
+          "time": "11:00",
+          "starts_at": "2026-12-19T11:00:00+02:00",
           "format": "2D",
-          "language": null,
+          "language": "LT",
           "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a367a319-d445-4f81-8425-e559e1d74419",
-          "movie_url": "https://skalvija.lt/filmas/zemi-lukesciai/"
+          "is_dubbed_lt": true,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995217/",
+          "movie_url": "https://pasaka.lt/filmas/asteriksas-nubijos-karalyste-dubliuotas"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-20",
+          "time": "11:00",
+          "starts_at": "2026-12-20T11:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": true,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998439/",
+          "movie_url": "https://pasaka.lt/filmas/mano-prancuzu-animacijos-dienos-asteriksas-nubijos-karalyste-dubliuotas"
         },
         {
           "cinema": "Skalvija",
           "cinema_group": "skalvija",
           "auditorium": null,
-          "date": "2026-12-19",
-          "time": "15:55",
-          "starts_at": "2026-12-19T15:55:00+02:00",
+          "date": "2026-12-20",
+          "time": "13:00",
+          "starts_at": "2026-12-20T13:00:00+02:00",
           "format": "2D",
-          "language": null,
+          "language": "LT",
           "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3679de6-fa0d-4cd8-a628-9bd8b22436e4",
-          "movie_url": "https://skalvija.lt/filmas/zemi-lukesciai/"
+          "is_dubbed_lt": true,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a353553f-ac4b-4a89-bd6c-30939a8152bc",
+          "movie_url": "https://skalvija.lt/filmas/asteriksas-nubijos-karalyste/"
         }
       ]
     },
@@ -11365,15 +13200,17 @@
       "id": "wtf-animacija-suaugusiems",
       "title": "WTF animacija suaugusiems",
       "original_title": "WTF animacija suaugusiems",
-      "year": null,
+      "year": 2026,
       "duration_minutes": 57,
       "age_rating": "N-18",
       "genres": [
-        "Animacinis"
+        "Animacinis",
+        "Trumpametražiai filmai"
       ],
       "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/6fb2c80cb3f6b6eba61b0e634f86d439-467x700.webp",
       "cinemas": [
-        "Skalvija"
+        "Skalvija",
+        "Pasaka Senamiestis"
       ],
       "languages": [
         "EN"
@@ -11395,40 +13232,22 @@
           "is_dubbed_lt": false,
           "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a35d46d5-dd32-4b07-8ffe-fc5314e067df",
           "movie_url": "https://skalvija.lt/filmas/wtf-animacija-suaugusiems/"
-        }
-      ]
-    },
-    {
-      "id": "asterix-le-royaume-de-nubie",
-      "title": "Asteriksas: Nubijos karalystė",
-      "original_title": "Astérix - Le Royaume de Nubie",
-      "year": 2026,
-      "duration_minutes": 86,
-      "age_rating": "V",
-      "genres": [
-        "Nuotykių"
-      ],
-      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/552ef689e12c50cd9536758e6e4b0fe8-467x700.webp",
-      "cinemas": [
-        "Skalvija"
-      ],
-      "languages": [
-        "LT"
-      ],
-      "showtimes": [
+        },
         {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
           "auditorium": null,
-          "date": "2026-12-20",
-          "time": "13:00",
-          "starts_at": "2026-12-20T13:00:00+02:00",
+          "date": "2026-12-21",
+          "time": "18:45",
+          "starts_at": "2026-12-21T18:45:00+02:00",
           "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a353553f-ac4b-4a89-bd6c-30939a8152bc",
-          "movie_url": "https://skalvija.lt/filmas/asteriksas-nubijos-karalyste/"
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995077/",
+          "movie_url": "https://pasaka.lt/filmas/wtf-animacija-suaugusiems"
         }
       ]
     },
@@ -11640,6 +13459,113 @@
       ]
     },
     {
+      "id": "el-ser-querido",
+      "title": "Mylimas žmogus",
+      "original_title": "El ser querido",
+      "year": 2026,
+      "duration_minutes": 136,
+      "age_rating": "N-13",
+      "genres": [
+        "Drama"
+      ],
+      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/cc38b165c22087f700fd668980cd38a8-467x700.webp",
+      "cinemas": [
+        "Pasaka Senamiestis",
+        "Skalvija"
+      ],
+      "languages": [
+        "ES"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-26",
+          "time": "15:00",
+          "starts_at": "2026-12-26T15:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995218/",
+          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-27",
+          "time": "15:30",
+          "starts_at": "2026-12-27T15:30:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "ES",
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a367ab99-57ae-4161-9912-ed0b938d073b",
+          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-28",
+          "time": "18:00",
+          "starts_at": "2026-12-28T18:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "ES",
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a367abb5-eb2d-4d72-92ea-39760a8b1bf3",
+          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
+        }
+      ]
+    },
+    {
+      "id": "home-alone",
+      "title": "Vienas namuose",
+      "original_title": "Home Alone",
+      "year": 1990,
+      "duration_minutes": 103,
+      "age_rating": "N-7",
+      "genres": [
+        "Komedija"
+      ],
+      "poster_url": "https://api.pasaka.lt/storage/7311/conversions/psk-kale-dos-700x1000-1-poster.jpg",
+      "cinemas": [
+        "Pasaka Paupys"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-26",
+          "time": "15:20",
+          "starts_at": "2026-12-26T15:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998038/",
+          "movie_url": "https://pasaka.lt/filmas/kaledos-su-pasaka-vienas-namuose"
+        }
+      ]
+    },
+    {
       "id": "the-angry-birds-movie-3",
       "title": "Piktieji paukščiai 3",
       "original_title": "The Angry Birds Movie 3",
@@ -11674,56 +13600,75 @@
       ]
     },
     {
-      "id": "el-ser-querido",
-      "title": "Mylimas žmogus",
-      "original_title": "El ser querido",
-      "year": 2026,
-      "duration_minutes": 136,
+      "id": "gremlins",
+      "title": "Gremlinai",
+      "original_title": "Gremlins",
+      "year": 1984,
+      "duration_minutes": 106,
       "age_rating": "N-13",
       "genres": [
-        "Drama"
+        "Siaubo",
+        "Fantastinis",
+        "Komedija"
       ],
-      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/cc38b165c22087f700fd668980cd38a8-467x700.webp",
+      "poster_url": "https://api.pasaka.lt/storage/7320/conversions/psk-kale-dos-700x1000-3-poster.jpg",
       "cinemas": [
-        "Skalvija"
+        "Pasaka Senamiestis"
       ],
       "languages": [
-        "ES"
+        "EN"
       ],
       "showtimes": [
         {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
           "auditorium": null,
           "date": "2026-12-27",
-          "time": "15:30",
-          "starts_at": "2026-12-27T15:30:00+02:00",
+          "time": "16:00",
+          "starts_at": "2026-12-27T16:00:00+02:00",
           "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "ES",
-            "LT"
-          ],
+          "language": "EN",
+          "subtitles": [],
           "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a367ab99-57ae-4161-9912-ed0b938d073b",
-          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
-        },
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998040/",
+          "movie_url": "https://pasaka.lt/filmas/kaledos-su-pasaka-gremlinai"
+        }
+      ]
+    },
+    {
+      "id": "die-hard",
+      "title": "Kietas riešutėlis",
+      "original_title": "Die Hard",
+      "year": 1988,
+      "duration_minutes": 132,
+      "age_rating": "N-13",
+      "genres": [
+        "Veiksmo",
+        "Trileris"
+      ],
+      "poster_url": "https://api.pasaka.lt/storage/7312/conversions/psk-kale-dos-700x1000-2-poster.jpg",
+      "cinemas": [
+        "Pasaka Paupys"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "showtimes": [
         {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
           "auditorium": null,
-          "date": "2026-12-28",
-          "time": "18:00",
-          "starts_at": "2026-12-28T18:00:00+02:00",
+          "date": "2026-12-27",
+          "time": "17:30",
+          "starts_at": "2026-12-27T17:30:00+02:00",
           "format": "2D",
-          "language": "ES",
+          "language": "EN",
           "subtitles": [
-            "ES",
             "LT"
           ],
           "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a367abb5-eb2d-4d72-92ea-39760a8b1bf3",
-          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998039/",
+          "movie_url": "https://pasaka.lt/filmas/kaledos-su-pasaka-kietas-riesutelis"
         }
       ]
     },
