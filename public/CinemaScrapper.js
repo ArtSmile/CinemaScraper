@@ -1084,6 +1084,16 @@
   }
 
   function initPlugin() {
+    if (Lampa.Manifest) {
+      Lampa.Manifest.plugins = {
+        type: 'video',
+        version: '1.0.0',
+        name: 'CinemaScrapper',
+        description: 'Афиша кинотеатров Вильнюса (раздел «В кино»)',
+        component: COMPONENT_NAME
+      };
+    }
+
     Lampa.Component.add(COMPONENT_NAME, VilniusCinemaComponent);
 
     if (window.appready) {

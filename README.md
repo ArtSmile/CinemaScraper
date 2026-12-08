@@ -25,7 +25,7 @@
 Готово — после следующего запуска сборщика сайт и JSON-файл появятся по адресу:
 - Страница предпросмотра и диагностики: `https://artsmile.github.io/CinemaScraper/`
 - Прямая ссылка на JSON с расписанием: `https://artsmile.github.io/CinemaScraper/vilnius-movies.json`
-- Плагин для **Lampa** (раздел «В кино»): `https://artsmile.github.io/CinemaScraper/lampa.js`
+- Плагин **CinemaScrapper** для **Lampa** (раздел «В кино»): `https://artsmile.github.io/CinemaScraper/CinemaScrapper.js`
 
 ---
 
