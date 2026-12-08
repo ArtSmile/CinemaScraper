@@ -438,6 +438,11 @@
 
       // No modal title, so drop the scroll's top inset: the poster gets the same gap from the top as from the left.
       '.vc-showtimes-modal .scroll__content { padding-top: 0; }',
+      // The scroll clips its overflow and has no side inset, so a focused (scaled-up) session at the
+      // row's edge got its corners cut. Move 0.5em of the modal's side padding inside the scroll:
+      // the layout stays where it was, but focused items now have room to grow.
+      '.vc-showtimes-modal .modal__content { padding-left: 1em; padding-right: 1em; }',
+      '.vc-showtimes-modal .scroll__content { padding-left: 0.5em; padding-right: 0.5em; }',
       '.vc-modal__head.vc-card { cursor: default; margin: 0 0 1.5em 0; background: none; border: 0; border-radius: 0; overflow: visible; }',
       '.vc-modal__head .vc-card__poster-box { width: 9em; min-width: 9em; min-height: 13.5em; border-radius: 0.7em; }',
       '.vc-modal__head .vc-card__details { padding: 0.4em 0 0.4em 1.5em; }',
@@ -1129,6 +1134,7 @@
         select: null,
         onBack: function () {
           Lampa.Modal.listener.remove('toggle', patchModalController);
+          Lampa.Modal.listener.remove('fullshow', patchModalScroll);
           Lampa.Modal.close();
           Lampa.Controller.toggle('content');
         }
@@ -1151,6 +1157,37 @@
           } else if (originalDown) {
             originalDown.apply(ctrl, arguments);
           }
+        };
+      }
+
+      // Lampa's modal scroll pins every focused element to the top edge, so with many sessions the
+      // initial focus (the active tab) scrolled the poster header and the tabs out of view. Scroll as
+      // little as possible instead: stay at the top while the element fits on the first screen,
+      // otherwise keep its whole day (title included) in view, and only then fall back to the element.
+      function patchModalScroll(e) {
+        if (!e || e.active !== modalParams) return;
+        var modalScroll = Lampa.Modal.scroll();
+        if (!modalScroll || modalScroll.vcPatched) return;
+        var originalUpdate = modalScroll.update;
+        modalScroll.vcPatched = true;
+        modalScroll.update = function (elem, tocenter) {
+          var target = elem && elem.jquery ? elem[0] : elem;
+          var view = modalScroll.render()[0];
+          var body = view && view.querySelector('.scroll__body');
+          var root = body && body.firstElementChild;
+          if (!target || !body || !root || tocenter) return originalUpdate.apply(this, arguments);
+
+          var viewHeight = view.offsetHeight;
+          var bodyTop = body.getBoundingClientRect().top;
+          var bottom = target.getBoundingClientRect().bottom - bodyTop;
+          var anchor = target;
+          if (bottom <= viewHeight) {
+            anchor = root;
+          } else {
+            var day = $(target).closest('.vc-modal__day')[0];
+            if (day && bottom - (day.getBoundingClientRect().top - bodyTop) <= viewHeight) anchor = day;
+          }
+          return originalUpdate.call(this, $(anchor), tocenter);
         };
       }
 
@@ -1286,6 +1323,8 @@
         null;
 
       Lampa.Modal.listener.follow('toggle', patchModalController);
+      // 'fullshow' fires once the modal's scroll exists but before the initial focus scrolls it.
+      Lampa.Modal.listener.follow('fullshow', patchModalScroll);
       Lampa.Modal.open(modalParams);
       Lampa.Modal.render().addClass('vc-showtimes-modal');
 
