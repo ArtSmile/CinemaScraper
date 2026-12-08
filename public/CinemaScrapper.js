@@ -792,7 +792,7 @@
           titleOrigEl.text(origTitle);
           metaEl.text(buildMetaLine(movie, slots, cachedTmdb));
 
-          // Deduplicate identical [hh:mm] times while preserving chronological order
+          // Deduplicate identical hh:mm times while preserving chronological order
           var seenTimes = {};
           for (var s = 0; s < slots.length; s++) {
             var tStr = String(slots[s].time || '').slice(0, 5);
@@ -801,7 +801,7 @@
             if (seenTimes[timeKey]) continue;
             seenTimes[timeKey] = true;
 
-            var tag = $('<span class="vc-time-tag"></span>').text('[' + tStr + ']');
+            var tag = $('<span class="vc-time-tag"></span>').text(tStr);
             timesEl.append(tag);
           }
 
@@ -1087,7 +1087,7 @@
     if (Lampa.Manifest) {
       Lampa.Manifest.plugins = {
         type: 'video',
-        version: '1.0.0',
+        version: '1.0.1',
         name: 'CinemaScrapper',
         description: 'Афиша кинотеатров Вильнюса (раздел «В кино»)',
         component: COMPONENT_NAME
