@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T15:40:00+02:00",
+ "updated_at": "2026-12-09T20:33:07+02:00",
  "source": "apollokinas.lt",
  "entries": [
   {
@@ -5656,6 +5656,34 @@
   {
    "cinema": "Apollo Kinas Akropolis",
    "cinema_group": "apollo",
+   "title": "Odisėja",
+   "original_title": "The Odyssey",
+   "year": 2026,
+   "duration_minutes": 172,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "nuotykių",
+    "fantastinis",
+    "istorinis"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8464/portrait_medium/Odyssey_2592x3840.jpg",
+   "auditorium": "8 salė",
+   "date": "2026-12-15",
+   "time": "10:10",
+   "starts_at": "2026-12-15T10:10:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/427631",
+   "movie_url": "https://www.apollokinas.lt/event/5144"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
    "title": "Kerų karalystė",
    "original_title": "Hexed",
    "year": 2026,
@@ -5805,29 +5833,6 @@
    "is_dubbed_lt": true,
    "booking_url": "https://www.apollokinas.lt/websales/show/427375",
    "movie_url": "https://www.apollokinas.lt/event/5143"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Instruktorius",
-   "original_title": "Instructor",
-   "year": 2026,
-   "duration_minutes": 90,
-   "age_rating": "N-16",
-   "genres": [
-    "komedija"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8891/portrait_medium/EZK_2480x3543.jpg",
-   "auditorium": "8 salė",
-   "date": "2026-12-15",
-   "time": "12:00",
-   "starts_at": "2026-12-15T12:00:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427422",
-   "movie_url": "https://www.apollokinas.lt/event/5545"
   },
   {
    "cinema": "Apollo Kinas Akropolis",
@@ -7858,31 +7863,6 @@
   {
    "cinema": "Apollo Kinas Akropolis",
    "cinema_group": "apollo",
-   "title": "Pamatysi viską",
-   "original_title": "You Can See Everything",
-   "year": 2026,
-   "duration_minutes": 174,
-   "age_rating": "N-13",
-   "genres": [
-    "dokumentinis"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8951/portrait_medium/KPD_YCSE_2592x3840.jpg",
-   "auditorium": "6 salė",
-   "date": "2026-12-17",
-   "time": "14:20",
-   "starts_at": "2026-12-17T14:20:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427385",
-   "movie_url": "https://www.apollokinas.lt/event/5602"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
    "title": "Keršytojai. Daktaro Doomo iškilimas",
    "original_title": "Avengers: Doomsday",
    "year": 2026,
@@ -7906,6 +7886,31 @@
    "is_dubbed_lt": false,
    "booking_url": "https://www.apollokinas.lt/websales/show/420923",
    "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Pamatysi viską",
+   "original_title": "You Can See Everything",
+   "year": 2026,
+   "duration_minutes": 174,
+   "age_rating": "N-13",
+   "genres": [
+    "dokumentinis"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8951/portrait_medium/KPD_YCSE_2592x3840.jpg",
+   "auditorium": "6 salė",
+   "date": "2026-12-17",
+   "time": "14:20",
+   "starts_at": "2026-12-17T14:20:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/427385",
+   "movie_url": "https://www.apollokinas.lt/event/5602"
   },
   {
    "cinema": "Apollo Kinas Akropolis",
@@ -8115,31 +8120,6 @@
   {
    "cinema": "Apollo Kinas Akropolis",
    "cinema_group": "apollo",
-   "title": "Pamatysi viską",
-   "original_title": "You Can See Everything",
-   "year": 2026,
-   "duration_minutes": 174,
-   "age_rating": "N-13",
-   "genres": [
-    "dokumentinis"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8951/portrait_medium/KPD_YCSE_2592x3840.jpg",
-   "auditorium": "6 salė",
-   "date": "2026-12-17",
-   "time": "18:00",
-   "starts_at": "2026-12-17T18:00:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427386",
-   "movie_url": "https://www.apollokinas.lt/event/5602"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
    "title": "Keršytojai. Daktaro Doomo iškilimas",
    "original_title": "Avengers: Doomsday",
    "year": 2026,
@@ -8163,6 +8143,31 @@
    "is_dubbed_lt": false,
    "booking_url": "https://www.apollokinas.lt/websales/show/420321",
    "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Pamatysi viską",
+   "original_title": "You Can See Everything",
+   "year": 2026,
+   "duration_minutes": 174,
+   "age_rating": "N-13",
+   "genres": [
+    "dokumentinis"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8951/portrait_medium/KPD_YCSE_2592x3840.jpg",
+   "auditorium": "6 salė",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "starts_at": "2026-12-17T18:00:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/427386",
+   "movie_url": "https://www.apollokinas.lt/event/5602"
   },
   {
    "cinema": "Apollo Kinas Akropolis",
@@ -8375,6 +8380,32 @@
   {
    "cinema": "Apollo Kinas Akropolis",
    "cinema_group": "apollo",
+   "title": "Negailestinga naktis 2",
+   "original_title": "Violent Night 2",
+   "year": 2026,
+   "duration_minutes": 110,
+   "age_rating": "N-16",
+   "genres": [
+    "komedija",
+    "veiksmo"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8873/portrait_medium/NegailestingaNaktis2-2592x3840.jpg",
+   "auditorium": "6 salė",
+   "date": "2026-12-17",
+   "time": "21:35",
+   "starts_at": "2026-12-17T21:35:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/427384",
+   "movie_url": "https://www.apollokinas.lt/event/5524"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
    "title": "Kopa. Trečia dalis",
    "original_title": "Dune: Part Three",
    "year": 2026,
@@ -8398,32 +8429,6 @@
    "is_dubbed_lt": false,
    "booking_url": "https://www.apollokinas.lt/websales/show/423590",
    "movie_url": "https://www.apollokinas.lt/event/5383"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Negailestinga naktis 2",
-   "original_title": "Violent Night 2",
-   "year": 2026,
-   "duration_minutes": 110,
-   "age_rating": "N-16",
-   "genres": [
-    "komedija",
-    "veiksmo"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8873/portrait_medium/NegailestingaNaktis2-2592x3840.jpg",
-   "auditorium": "6 salė",
-   "date": "2026-12-17",
-   "time": "21:35",
-   "starts_at": "2026-12-17T21:35:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427384",
-   "movie_url": "https://www.apollokinas.lt/event/5524"
   },
   {
    "cinema": "Apollo Kinas Akropolis",
@@ -14225,6 +14230,29 @@
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
    "cinema_group": "apollo",
+   "title": "Instruktorius",
+   "original_title": "Instructor",
+   "year": 2026,
+   "duration_minutes": 90,
+   "age_rating": "N-16",
+   "genres": [
+    "komedija"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8891/portrait_medium/EZK_2480x3543.jpg",
+   "auditorium": "6 salė",
+   "date": "2026-12-15",
+   "time": "21:30",
+   "starts_at": "2026-12-15T21:30:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/427565",
+   "movie_url": "https://www.apollokinas.lt/event/5545"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
    "title": "Karčios šventės",
    "original_title": "Bitter Christmas",
    "year": 2026,
@@ -14246,29 +14274,6 @@
    "is_dubbed_lt": false,
    "booking_url": "https://www.apollokinas.lt/websales/show/427537",
    "movie_url": "https://www.apollokinas.lt/event/5515"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Instruktorius",
-   "original_title": "Instructor",
-   "year": 2026,
-   "duration_minutes": 90,
-   "age_rating": "N-16",
-   "genres": [
-    "komedija"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8891/portrait_medium/EZK_2480x3543.jpg",
-   "auditorium": "6 salė",
-   "date": "2026-12-15",
-   "time": "21:30",
-   "starts_at": "2026-12-15T21:30:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427565",
-   "movie_url": "https://www.apollokinas.lt/event/5545"
   },
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
@@ -14299,6 +14304,32 @@
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
    "cinema_group": "apollo",
+   "title": "Aš būsiu Rokis",
+   "original_title": "I Play Rocky",
+   "year": 2026,
+   "duration_minutes": 128,
+   "age_rating": "N-13",
+   "genres": [
+    "drama",
+    "biografinis"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8940/portrait_medium/IPlayRocky_LT_Alt_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-15",
+   "time": "21:50",
+   "starts_at": "2026-12-15T21:50:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/427474",
+   "movie_url": "https://www.apollokinas.lt/event/5592"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
    "title": "Jaunojo uošvio išbandymas",
    "original_title": "Focker-in-Law",
    "year": 2026,
@@ -14324,28 +14355,26 @@
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
    "cinema_group": "apollo",
-   "title": "Aš būsiu Rokis",
-   "original_title": "I Play Rocky",
-   "year": 2026,
-   "duration_minutes": 128,
-   "age_rating": "N-13",
+   "title": "Arklio Dominyko kelionė į žvaigždes",
+   "original_title": "Arklio Dominyko kelionė į žvaigždes",
+   "year": 2025,
+   "duration_minutes": 70,
+   "age_rating": "V",
    "genres": [
-    "drama",
-    "biografinis"
+    "animacinis",
+    "šeimos"
    ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8940/portrait_medium/IPlayRocky_LT_Alt_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "2 salė",
-   "date": "2026-12-15",
-   "time": "21:50",
-   "starts_at": "2026-12-15T21:50:00+02:00",
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8591/portrait_medium/ArklysDominykas_LT_Tsr_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "5 salė",
+   "date": "2026-12-16",
+   "time": "10:10",
+   "starts_at": "2026-12-16T10:10:00+02:00",
    "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427474",
-   "movie_url": "https://www.apollokinas.lt/event/5592"
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/427615",
+   "movie_url": "https://www.apollokinas.lt/event/5269"
   },
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
@@ -14373,30 +14402,6 @@
    "is_dubbed_lt": false,
    "booking_url": "https://www.apollokinas.lt/websales/show/427582",
    "movie_url": "https://www.apollokinas.lt/event/5514"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Arklio Dominyko kelionė į žvaigždes",
-   "original_title": "Arklio Dominyko kelionė į žvaigždes",
-   "year": 2025,
-   "duration_minutes": 70,
-   "age_rating": "V",
-   "genres": [
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8591/portrait_medium/ArklysDominykas_LT_Tsr_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "5 salė",
-   "date": "2026-12-16",
-   "time": "10:10",
-   "starts_at": "2026-12-16T10:10:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427615",
-   "movie_url": "https://www.apollokinas.lt/event/5269"
   },
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
@@ -15345,31 +15350,6 @@
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
    "cinema_group": "apollo",
-   "title": "Pamatysi viską",
-   "original_title": "You Can See Everything",
-   "year": 2026,
-   "duration_minutes": 174,
-   "age_rating": "N-13",
-   "genres": [
-    "dokumentinis"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8951/portrait_medium/KPD_YCSE_2592x3840.jpg",
-   "auditorium": "4 salė",
-   "date": "2026-12-17",
-   "time": "18:00",
-   "starts_at": "2026-12-17T18:00:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427597",
-   "movie_url": "https://www.apollokinas.lt/event/5602"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
    "title": "Kopa. Trečia dalis",
    "original_title": "Dune: Part Three",
    "year": 2026,
@@ -15397,29 +15377,27 @@
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
    "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
+   "title": "Pamatysi viską",
+   "original_title": "You Can See Everything",
    "year": 2026,
-   "duration_minutes": 150,
+   "duration_minutes": 174,
    "age_rating": "N-13",
    "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
+    "dokumentinis"
    ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "1 Elektrum salė",
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8951/portrait_medium/KPD_YCSE_2592x3840.jpg",
+   "auditorium": "4 salė",
    "date": "2026-12-17",
-   "time": "18:10",
-   "starts_at": "2026-12-17T18:10:00+02:00",
+   "time": "18:00",
+   "starts_at": "2026-12-17T18:00:00+02:00",
    "format": "2D",
    "language": "EN",
    "subtitles": [
     "LT"
    ],
    "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/420322",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
+   "booking_url": "https://www.apollokinas.lt/websales/show/427597",
+   "movie_url": "https://www.apollokinas.lt/event/5602"
   },
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
@@ -15470,6 +15448,33 @@
    "is_dubbed_lt": false,
    "booking_url": "https://www.apollokinas.lt/websales/show/427603",
    "movie_url": "https://www.apollokinas.lt/event/5270"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2026-12-17",
+   "time": "18:10",
+   "starts_at": "2026-12-17T18:10:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/420322",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
   },
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
@@ -15670,7 +15675,7 @@
     "šeimos"
    ],
    "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8949/portrait_medium/Apollo_2592x3840.jpg",
-   "auditorium": "5 salė",
+   "auditorium": "6 salė",
    "date": "2026-12-18",
    "time": "10:30",
    "starts_at": "2026-12-18T10:30:00+02:00",
@@ -15678,7 +15683,7 @@
    "language": "LT",
    "subtitles": [],
    "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/424947",
+   "booking_url": "https://www.apollokinas.lt/websales/show/424948",
    "movie_url": "https://www.apollokinas.lt/event/5600"
   },
   {
@@ -15695,7 +15700,7 @@
     "šeimos"
    ],
    "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8949/portrait_medium/Apollo_2592x3840.jpg",
-   "auditorium": "6 salė",
+   "auditorium": "5 salė",
    "date": "2026-12-18",
    "time": "10:30",
    "starts_at": "2026-12-18T10:30:00+02:00",
@@ -15703,34 +15708,8 @@
    "language": "LT",
    "subtitles": [],
    "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/424948",
+   "booking_url": "https://www.apollokinas.lt/websales/show/424947",
    "movie_url": "https://www.apollokinas.lt/event/5600"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Katinas su skrybėle",
-   "original_title": "Cat in the Hat",
-   "year": 2026,
-   "duration_minutes": 107,
-   "age_rating": "N-7",
-   "genres": [
-    "komedija",
-    "nuotykių",
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8465/portrait_medium/CITH_LT_Marcus_EPstr_2592x3840.jpg",
-   "auditorium": "3 salė",
-   "date": "2026-12-18",
-   "time": "10:40",
-   "starts_at": "2026-12-18T10:40:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/425144",
-   "movie_url": "https://www.apollokinas.lt/event/5143"
   },
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
@@ -15758,6 +15737,32 @@
    "is_dubbed_lt": false,
    "booking_url": "https://www.apollokinas.lt/websales/show/425148",
    "movie_url": "https://www.apollokinas.lt/event/5514"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Katinas su skrybėle",
+   "original_title": "Cat in the Hat",
+   "year": 2026,
+   "duration_minutes": 107,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8465/portrait_medium/CITH_LT_Marcus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-18",
+   "time": "10:40",
+   "starts_at": "2026-12-18T10:40:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/425144",
+   "movie_url": "https://www.apollokinas.lt/event/5143"
   },
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
@@ -16512,6 +16517,31 @@
    "is_dubbed_lt": false,
    "booking_url": "https://www.apollokinas.lt/websales/show/426947",
    "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Kalėdų Senelio dirbtuvės",
+   "original_title": "Santa's Workshop",
+   "year": 2026,
+   "duration_minutes": 72,
+   "age_rating": "V",
+   "genres": [
+    "komedija",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8949/portrait_medium/Apollo_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-21",
+   "time": "12:00",
+   "starts_at": "2026-12-21T12:00:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/427632",
+   "movie_url": "https://www.apollokinas.lt/event/5600"
   },
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
