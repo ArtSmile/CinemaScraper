@@ -79,6 +79,7 @@ async function main() {
   const rawEntries = [];
   const errors = [];
   const failedSources = new Set();
+  const cachedSources = new Map();
 
   settled.forEach((outcome, idx) => {
     const def = adapterDefs[idx];
@@ -88,15 +89,21 @@ async function main() {
       const partialErrors = Array.isArray(res?.partialErrors) ? res.partialErrors : [];
 
       rawEntries.push(...entries);
+      if (res?.cachedAt) cachedSources.set(def.source, res.cachedAt);
       for (const pe of partialErrors) {
+        const isWarning = pe.level === 'warning';
         errors.push({
           source: pe.source || def.source,
           cinema: pe.cinema || def.label,
-          message: `Не удалось получить расписание ${pe.cinema || def.label}: ${pe.message}`,
+          level: isWarning ? 'warning' : 'error',
+          message: isWarning
+            ? pe.message
+            : `Не удалось получить расписание ${pe.cinema || def.label}: ${pe.message}`,
           timestamp: toVilniusDateTime(new Date()).iso,
         });
       }
-      console.log(`  ✓ ${def.label}: получено ${entries.length} сеансов (${ms} мс)`);
+      const cacheNote = res?.cachedAt ? `, из кэша от ${res.cachedAt}` : '';
+      console.log(`  ✓ ${def.label}: получено ${entries.length} сеансов (${ms} мс${cacheNote})`);
     } else {
       failedSources.add(def.source);
       const reason = outcome.reason?.message || String(outcome.reason);
@@ -104,6 +111,7 @@ async function main() {
       errors.push({
         source: def.source,
         cinema: def.label,
+        level: 'error',
         message: `Ошибка при сборе данных с ${def.label}: ${reason}`,
         timestamp: toVilniusDateTime(new Date()).iso,
       });
@@ -129,6 +137,7 @@ async function main() {
       movies: moviesForCinema.length,
       showtimes: showtimesForCinema,
       status: showtimesForCinema > 0 ? 'ok' : hasError ? 'error' : 'empty',
+      ...(cachedSources.has(source) ? { cached_at: cachedSources.get(source) } : {}),
     };
   }
 

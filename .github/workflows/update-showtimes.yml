@@ -2,8 +2,9 @@ name: Update Showtimes & Deploy Pages
 
 on:
   schedule:
-    # Дважды в день: 05:00 и 17:00 UTC (утро и вечер по Вильнюсу)
-    - cron: '0 5,17 * * *'
+    # 4 раза в день в :17 минут (05:17, 11:17, 17:17, 23:17 по Вильнюсу зимой).
+    # Не ставим на :00 — в начале часа GitHub перегружен и может просто пропустить запуск.
+    - cron: '17 3,9,15,21 * * *'
   workflow_dispatch:
   push:
     branches:
@@ -13,6 +14,7 @@ on:
       - 'public/index.html'
       - 'public/*.js'
       - 'package.json'
+      - 'data/apollo-cache.json'
       - '.github/workflows/update-showtimes.yml'
 
 permissions:
@@ -52,7 +54,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/vilnius-movies.json
+          git add public/vilnius-movies.json data/apollo-cache.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: update Vilnius cinema showtimes [skip ci]"
             git pull --rebase origin main || true

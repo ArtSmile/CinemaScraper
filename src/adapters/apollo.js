@@ -7,13 +7,17 @@ import {
   normalizeSubtitles,
   toVilniusDateTime,
 } from '../normalize.js';
+import {
+  readApolloCache,
+  selectUpcomingCachedEntries,
+  writeApolloCache,
+} from '../apollo-cache.js';
 
 const SCHEDULE_ENDPOINT = 'https://www.apollokinas.lt/xml/Schedule/';
 
-// ЯВНО ПОМЕЧЕННЫЙ РЕЗЕРВНЫЙ ИСТОЧНИК (по требованию ТЗ):
-// На облачных IP GitHub Actions сайт apollokinas.lt возвращает HTTP 403 Forbidden (защита от ботов).
-// В этом случае адаптер автоматически переключается на резервный источник cinema.lt:
-// https://cinema.lt/kino-teatru-repertuaras-vilniuje
+// Резервный источник cinema.lt. ВАЖНО: и apollokinas.lt, и cinema.lt закрыты Cloudflare-челленджем
+// для IP GitHub Actions (HTTP 403, cf-mitigated: challenge), поэтому в CI третьим уровнем служит
+// кэш data/apollo-cache.json, который обновляется с обычной сети (scripts/refresh-apollo-cache.mjs).
 const CINEMA_LT_VILNIUS_URL = 'https://cinema.lt/kino-teatru-repertuaras-vilniuje';
 const CINEMA_LT_APOLLO_REPERTOIRE_URLS = [
   'https://cinema.lt/kino-teatro-apollo-kinas-akropolyje-repertuaras',
@@ -150,24 +154,32 @@ function parseCinemaLtLanguageField(raw) {
  * Used automatically when apollokinas.lt blocks datacenter/GitHub Actions IPs with HTTP 403.
  */
 async function scrapeApolloViaCinemaLt() {
-  console.log(
-    `  [apollo fallback] apollokinas.lt закрыт защитой от ботов (403), используем резервный источник ${CINEMA_LT_VILNIUS_URL}`,
-  );
+  console.log(`  [apollo] пробуем резервный источник ${CINEMA_LT_VILNIUS_URL}`);
 
+  let lastIndexError = null;
   const indexPages = await Promise.all([
-    fetchWithTimeout(CINEMA_LT_VILNIUS_URL, { headers: { Accept: 'text/html' } }, 25_000).then(
-      (r) => r.text(),
-    ),
+    fetchWithTimeout(CINEMA_LT_VILNIUS_URL, { headers: { Accept: 'text/html' } }, 25_000)
+      .then((r) => r.text())
+      .catch((err) => {
+        lastIndexError = err;
+        return '';
+      }),
     ...CINEMA_LT_APOLLO_REPERTOIRE_URLS.map((u) =>
       fetchWithTimeout(u, { headers: { Accept: 'text/html' } }, 25_000)
         .then((r) => r.text())
-        .catch(() => ''),
+        .catch((err) => {
+          lastIndexError = err;
+          return '';
+        }),
     ),
   ]);
 
   // Discover all Apollo movie URLs from the two Vilnius Apollo repertoire pages (or fallback main Vilnius repertoire)
   const apolloPagesHtml = indexPages.slice(1).filter(Boolean);
-  const discoverySources = apolloPagesHtml.length > 0 ? apolloPagesHtml : [indexPages[0]];
+  const discoverySources = apolloPagesHtml.length > 0 ? apolloPagesHtml : [indexPages[0]].filter(Boolean);
+  if (discoverySources.length === 0) {
+    throw lastIndexError || new Error('cinema.lt не вернул страниц репертуара');
+  }
   const movieUrls = new Set();
   for (const html of discoverySources) {
     for (const m of html.matchAll(/href="(https:\/\/cinema\.lt\/filmai\/[^"?#]+)(?:\?[^"#]*)?(?:#[^"]*)?"/gi)) {
@@ -324,47 +336,98 @@ async function scrapeApolloViaCinemaLt() {
   return flat;
 }
 
-export async function scrapeApollo({ dateFrom, horizonDays = 21 }) {
-  if (process.env.FORCE_APOLLO_FALLBACK === '1') {
-    const entries = await scrapeApolloViaCinemaLt();
-    return { entries, partialErrors: [] };
-  }
-
+/** Direct apollokinas.lt API for both Vilnius venues. */
+async function scrapeApolloDirect({ dateFrom, horizonDays }) {
   const settled = await Promise.allSettled(
     VILNIUS_AREAS.map((area) => fetchAreaSchedule(area, dateFrom, horizonDays)),
   );
 
-  const allEntries = [];
+  const entries = [];
   const partialErrors = [];
-  let gotForbidden = false;
-
   settled.forEach((outcome, idx) => {
-    const venue = VILNIUS_AREAS[idx];
     if (outcome.status === 'fulfilled') {
-      allEntries.push(...outcome.value);
+      entries.push(...outcome.value);
     } else {
-      const msg = outcome.reason?.message || String(outcome.reason);
-      if (/\b403\b|forbidden/i.test(msg)) {
-        gotForbidden = true;
-      }
       partialErrors.push({
         source: 'apollo',
-        cinema: venue.cinema,
-        message: msg,
+        cinema: VILNIUS_AREAS[idx].cinema,
+        message: outcome.reason?.message || String(outcome.reason),
       });
     }
   });
 
-  // If apollokinas.lt blocked the request (HTTP 403 on GitHub Actions), seamlessly fall back to cinema.lt
-  if (allEntries.length === 0 && gotForbidden) {
-    const fallbackEntries = await scrapeApolloViaCinemaLt();
-    return { entries: fallbackEntries, partialErrors: [] };
-  }
-
-  if (allEntries.length === 0) {
+  if (entries.length === 0) {
     const reason = partialErrors.map((e) => `${e.cinema}: ${e.message}`).join('; ');
-    throw new Error(reason || 'Apollo Kinas (Вильнюс) не вернул ни одного сеанса');
+    throw new Error(reason || 'apollokinas.lt не вернул ни одного сеанса');
+  }
+  return { entries, partialErrors };
+}
+
+/**
+ * Live Apollo scrape: apollokinas.lt first, cinema.lt as the second source.
+ * Throws when neither source returned showtimes.
+ */
+export async function scrapeApolloLive({ dateFrom, horizonDays = 21 }) {
+  let directError = null;
+  if (process.env.FORCE_APOLLO_FALLBACK !== '1') {
+    try {
+      const res = await scrapeApolloDirect({ dateFrom, horizonDays });
+      return { ...res, source: 'apollokinas.lt' };
+    } catch (err) {
+      directError = err;
+      console.log(`  [apollo] apollokinas.lt недоступен: ${err.message}`);
+    }
   }
 
-  return { entries: allEntries, partialErrors };
+  try {
+    const entries = await scrapeApolloViaCinemaLt();
+    return { entries, partialErrors: [], source: 'cinema.lt' };
+  } catch (err) {
+    const parts = [directError && `apollokinas.lt — ${directError.message}`, `cinema.lt — ${err.message}`];
+    throw new Error(parts.filter(Boolean).join('; '));
+  }
+}
+
+/**
+ * Apollo adapter with three layers: apollokinas.lt → cinema.lt → last-known-good cache.
+ * A successful live scrape refreshes the cache; the cache is never overwritten with nothing.
+ */
+export async function scrapeApollo({ dateFrom, horizonDays = 21 }) {
+  let liveError;
+  try {
+    const live = await scrapeApolloLive({ dateFrom, horizonDays });
+    try {
+      await writeApolloCache(live.entries, live.source);
+    } catch (err) {
+      console.warn(`  [apollo] не удалось обновить кэш: ${err.message}`);
+    }
+    return { entries: live.entries, partialErrors: live.partialErrors };
+  } catch (err) {
+    liveError = err;
+  }
+
+  const cache = await readApolloCache();
+  const cached = cache ? selectUpcomingCachedEntries(cache.entries, { dateFrom }) : [];
+  if (cached.length === 0) {
+    const cacheNote = cache
+      ? `кэш от ${cache.updated_at} уже не содержит будущих сеансов`
+      : 'резервный кэш data/apollo-cache.json отсутствует';
+    throw new Error(`${liveError.message}; ${cacheNote}`);
+  }
+
+  console.log(
+    `  [apollo] живые источники недоступны, используем кэш от ${cache.updated_at} (${cached.length} сеансов)`,
+  );
+  return {
+    entries: cached,
+    cachedAt: cache.updated_at,
+    partialErrors: [
+      {
+        source: 'apollo',
+        cinema: 'Apollo Kinas (Akropolis & Vilnius Outlet)',
+        level: 'warning',
+        message: `сайты закрыты для GitHub Actions (${liveError.message}). Показано расписание из кэша от ${cache.updated_at} (источник: ${cache.source}).`,
+      },
+    ],
+  };
 }

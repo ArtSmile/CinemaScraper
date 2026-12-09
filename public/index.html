@@ -613,10 +613,13 @@
             el(
               'span',
               { className: `status-pill ${isOk ? 'status-ok' : 'status-error'}` },
-              isOk ? 'OK' : info.status === 'error' ? 'Ошибка' : 'Пусто',
+              isOk ? (info.cached_at ? 'OK · кэш' : 'OK') : info.status === 'error' ? 'Ошибка' : 'Пусто',
             ),
           ),
           el('div', { className: 'stat-numbers' }, `${info.movies} фильмов · ${info.showtimes} сеансов`),
+          ...(info.cached_at
+            ? [el('div', { className: 'stat-numbers' }, `Из кэша от ${info.cached_at.slice(0, 16).replace('T', ' ')}`)]
+            : []),
         );
       });
       statsGrid.replaceChildren(...statCards);
@@ -634,8 +637,15 @@
             el('li', {}, `${err.cinema || err.source || 'Источник'}: ${err.message || String(err)}`),
           ),
         );
+        const onlyWarnings = errs.every((err) => err.level === 'warning');
         errorsPanel.replaceChildren(
-          el('strong', {}, `Обнаружены проблемы при сборе (${errs.length}):`),
+          el(
+            'strong',
+            {},
+            onlyWarnings
+              ? `Предупреждения при сборе (${errs.length}):`
+              : `Обнаружены проблемы при сборе (${errs.length}):`,
+          ),
           list,
         );
       }
