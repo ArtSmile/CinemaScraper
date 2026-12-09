@@ -73,6 +73,8 @@ node scripts/refresh-apollo-cache.mjs --push
 
 Скрипт обновит кэш, закоммитит и отправит его в `main`, после чего GitHub Actions пересоберёт и задеплоит расписание.
 
+Сейчас это делается автоматически раз в сутки с Android-телефона (Termux). Как это настроено, как проверить и починить — в [docs/android-apollo-updater.md](docs/android-apollo-updater.md).
+
 ---
 
 ## Структура `public/vilnius-movies.json`
