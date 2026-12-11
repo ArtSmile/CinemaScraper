@@ -9,6 +9,9 @@
   var TMDB_CACHE_KEY = 'vilnius_cinema_tmdb_cache_v1';
   var GRID_TWO_COLUMNS_MIN_EM = 66;
   var MAX_COUNTRIES_SHOWN = 2;
+  var SCHEDULE_BUCKET_MS = 15 * 60 * 1000;
+  // Card sources whose ids are TMDB ids.
+  var TMDB_CARD_SOURCES = { tmdb: true, cub: true };
 
   var LANG_NAMES_RU = {
     EN: 'Английский',
@@ -157,6 +160,13 @@
   var tmdbCache = null;
   var tmdbInFlight = {};
   var tmdbDetailsFailed = {};
+  var sharedNetwork = null;
+
+  // One long-lived network for TMDB and the schedule: Reguest.clear() silently drops pending
+  // callbacks, which would strand the waiters that tmdbInFlight shares between callers.
+  function getNetwork() {
+    return sharedNetwork || (sharedNetwork = new Lampa.Reguest());
+  }
 
   function getCache() {
     if (!tmdbCache) tmdbCache = loadTmdbCache();
@@ -246,12 +256,12 @@
     return Lampa.TMDB.image('t/p/w342' + posterPath);
   }
 
-  function searchTmdbSingle(network, queryText, callback) {
+  function searchTmdbSingle(queryText, callback) {
     if (!queryText || !hasTmdbApi()) {
       callback([]);
       return;
     }
-    network.silent(
+    getNetwork().silent(
       tmdbApiUrl('search/movie?query=' + encodeURIComponent(queryText)),
       function (json) {
         callback(json && Array.isArray(json.results) ? json.results : []);
@@ -271,12 +281,12 @@
     return entry === null || (entry !== undefined && entry.countries !== undefined);
   }
 
-  function fetchTmdbDetails(network, match, callback) {
+  function fetchTmdbDetails(match, callback) {
     if (!match || !match.id || !hasTmdbApi()) {
       callback(false);
       return;
     }
-    network.silent(
+    getNetwork().silent(
       tmdbApiUrl((match.media_type === 'tv' ? 'tv/' : 'movie/') + match.id),
       function (json) {
         var list = (json && json.production_countries) || [];
@@ -302,7 +312,7 @@
     );
   }
 
-  function resolveMovieTmdb(network, movie, done) {
+  function resolveMovieTmdb(movie, done) {
     var cache = getCache();
     var cacheKey = getMovieCacheKey(movie);
 
@@ -336,7 +346,7 @@
         return;
       }
       // Keep the match even if details fail: the next session will retry them.
-      fetchTmdbDetails(network, result, function (ok) {
+      fetchTmdbDetails(result, function (ok) {
         if (!ok) tmdbDetailsFailed[cacheKey] = true;
         saveTmdbCache(cache);
         notify(result);
@@ -351,14 +361,14 @@
     var primaryQuery = cleanSearchQuery(movie.original_title || movie.title);
     var secondaryQuery = cleanSearchQuery(movie.title);
 
-    searchTmdbSingle(network, primaryQuery, function (results1) {
+    searchTmdbSingle(primaryQuery, function (results1) {
       var match1 = pickBestTmdbCandidate(results1, movie);
       if (match1) {
         finish(match1);
         return;
       }
       if (secondaryQuery && secondaryQuery.toLowerCase() !== primaryQuery.toLowerCase()) {
-        searchTmdbSingle(network, secondaryQuery, function (results2) {
+        searchTmdbSingle(secondaryQuery, function (results2) {
           finish(pickBestTmdbCandidate(results2, movie));
         });
       } else {
@@ -414,6 +424,465 @@
       }
     } catch (e) {}
     return false;
+  }
+
+  // ---------------------------------------------------------------------------
+  // Schedule: one fetch per 15-minute bucket, shared by the page, badges and the full card.
+
+  var schedule = { data: null, bucket: -1, waiters: null };
+
+  function loadSchedule(onLoad, onError) {
+    var bucket = Math.floor(Date.now() / SCHEDULE_BUCKET_MS);
+    if (schedule.data && schedule.bucket === bucket) {
+      onLoad(schedule.data);
+      return;
+    }
+    var waiter = { load: onLoad, error: onError };
+    if (schedule.waiters) {
+      schedule.waiters.push(waiter);
+      return;
+    }
+    schedule.waiters = [waiter];
+
+    function flush(ok) {
+      var waiters = schedule.waiters;
+      schedule.waiters = null;
+      for (var i = 0; i < waiters.length; i++) {
+        var cb = ok ? waiters[i].load : waiters[i].error;
+        if (cb) cb(schedule.data);
+      }
+    }
+
+    getNetwork().silent(
+      DATA_URL + '?_=' + bucket,
+      function (data) {
+        schedule.data = data || {};
+        schedule.bucket = bucket;
+        flush(true);
+      },
+      function () {
+        flush(false);
+      }
+    );
+  }
+
+  // ---------------------------------------------------------------------------
+  // Now-showing index: TMDB movie id -> scraped movies, built from the current schedule.
+
+  var nowShowing = { source: null, byTmdbId: {}, waiters: [] };
+
+  // TMDB movie id of a Lampa card, or 0 for series, people and other catalogues.
+  function getCardTmdbMovieId(data) {
+    if (!data || !data.id || data.original_name || data.name) return 0;
+    if (data.media_type && data.media_type !== 'movie') return 0;
+    if (data.source && !TMDB_CARD_SOURCES[data.source]) return 0;
+    return data.id;
+  }
+
+  function getUpcomingSlots(tmdbId) {
+    var movies = nowShowing.byTmdbId[tmdbId];
+    if (!movies) return [];
+    var todayStr = getVilniusTodayStr();
+    var nowMs = Date.now();
+    var slots = [];
+    for (var i = 0; i < movies.length; i++) {
+      var showtimes = movies[i].showtimes || [];
+      for (var j = 0; j < showtimes.length; j++) {
+        if (showtimes[j].cinema && isSlotUpcoming(showtimes[j], todayStr, nowMs)) {
+          slots.push(showtimes[j]);
+        }
+      }
+    }
+    return slots.sort(function (a, b) {
+      return (a.date + ' ' + a.time).localeCompare(b.date + ' ' + b.time);
+    });
+  }
+
+  function isNowShowing(tmdbId) {
+    return Boolean(nowShowing.byTmdbId[tmdbId]) && getUpcomingSlots(tmdbId).length > 0;
+  }
+
+  // Calls `done` once the index matches the current schedule (at once when it already does).
+  function whenNowShowingReady(done) {
+    loadSchedule(
+      function (data) {
+        if (nowShowing.source === data) {
+          done();
+          return;
+        }
+        nowShowing.waiters.push(done);
+        if (nowShowing.waiters.length === 1) buildNowShowingIndex(data);
+      },
+      function () {
+        done();
+      }
+    );
+  }
+
+  function buildNowShowingIndex(data) {
+    var todayStr = getVilniusTodayStr();
+    var nowMs = Date.now();
+    var movies = (data.movies || []).filter(function (movie) {
+      return (movie.showtimes || []).some(function (slot) {
+        return isSlotUpcoming(slot, todayStr, nowMs);
+      });
+    });
+    var byTmdbId = {};
+    var pending = movies.length;
+
+    function finish() {
+      nowShowing.source = data;
+      nowShowing.byTmdbId = byTmdbId;
+      var waiters = nowShowing.waiters;
+      nowShowing.waiters = [];
+      refreshCardBadges();
+      for (var i = 0; i < waiters.length; i++) waiters[i]();
+    }
+
+    if (!pending) {
+      finish();
+      return;
+    }
+    // Cached matches resolve synchronously, so after the first run this finishes at once.
+    movies.forEach(function (movie) {
+      resolveMovieTmdb(movie, function (match) {
+        if (match && match.id) (byTmdbId[match.id] = byTmdbId[match.id] || []).push(movie);
+        if (--pending === 0) finish();
+      });
+    });
+  }
+
+  // ---------------------------------------------------------------------------
+  // Sessions and booking, shared by the showtimes modal and the full card.
+
+  function createSessionButton(slot, onEnter) {
+    var info = [];
+    if (slot.format) info.push(slot.format);
+    if (slot.language) info.push(slot.language);
+    var btn = $(
+      '<div class="vc-session selector">' +
+        '<div class="vc-session__time"></div>' +
+        '<div class="vc-session__info"></div>' +
+      '</div>'
+    );
+    btn.find('.vc-session__time').text(formatSlotTime(slot));
+    btn.find('.vc-session__info').text(info.join(' · ') || ' ');
+    btn.on('hover:enter', function () {
+      onEnter(slot, btn);
+    });
+    return btn;
+  }
+
+  // Opens the booking page, or a QR code where the device has no browser (TV / set-top box).
+  // `onBack` runs after the QR modal closes, to give focus back to the caller.
+  function openBooking(slot, onBack) {
+    var url = slot.booking_url || slot.movie_url;
+    if (!url) {
+      Lampa.Noty.show('Ссылка на покупку билета недоступна');
+      return;
+    }
+    if (openExternalLink(url)) return;
+
+    var qr = $(
+      '<div class="vc-qr">' +
+        '<div class="vc-qr__code"></div>' +
+        '<div class="vc-qr__text">Отсканируйте QR-код телефоном, чтобы купить билет</div>' +
+        '<div class="vc-qr__url"></div>' +
+      '</div>'
+    );
+    qr.find('.vc-qr__url').text(url);
+    if (Lampa.Utils && Lampa.Utils.qrcode) {
+      Lampa.Utils.qrcode(url, qr.find('.vc-qr__code'), function () {
+        qr.find('.vc-qr__code').remove();
+      });
+    } else {
+      qr.find('.vc-qr__code').remove();
+    }
+    Lampa.Modal.open({
+      title: slot.cinema + ' · ' + formatSlotTime(slot),
+      size: 'small',
+      html: qr,
+      onBack: function () {
+        Lampa.Modal.close();
+        onBack();
+      }
+    });
+  }
+
+  function createDateCard(dStr, todayStr, tomorrowStr) {
+    var info = formatDateInfo(dStr, todayStr, tomorrowStr);
+    var card = $(
+      '<div class="vc-date-card selector">' +
+        '<div class="vc-date-card__top"></div>' +
+        '<div class="vc-date-card__main"></div>' +
+      '</div>'
+    );
+    card.find('.vc-date-card__top').text(info.top);
+    card.find('.vc-date-card__main').text(info.dayMonth);
+    return card;
+  }
+
+  // ---------------------------------------------------------------------------
+  // "В кино" badge on Lampa's poster cards.
+
+  var BADGE_CLASS = 'vc-badge';
+
+  function createBadge() {
+    var badge = document.createElement('div');
+    badge.className = 'card__type ' + BADGE_CLASS;
+    badge.textContent = 'В кино';
+    return badge;
+  }
+
+  // Idempotent: adds or removes the badge to match the index. Lampa keeps card data on the node.
+  function updateCardBadge(node) {
+    var view = node.querySelector('.card__view');
+    if (!view) return;
+    var badge = view.querySelector('.' + BADGE_CLASS);
+    var showing = isNowShowing(getCardTmdbMovieId(node.card_data));
+    if (showing && !badge && !view.querySelector('.card__type')) view.appendChild(createBadge());
+    else if (!showing && badge) view.removeChild(badge);
+  }
+
+  function refreshCardBadges() {
+    var cards = document.querySelectorAll('.card');
+    for (var i = 0; i < cards.length; i++) updateCardBadge(cards[i]);
+  }
+
+  // Cards are created all over Lampa (main, catalogues, search, the full card), so watch the DOM
+  // instead of hooking each screen.
+  function observeCardBadges() {
+    if (!window.MutationObserver) return;
+    new MutationObserver(function (mutations) {
+      if (!nowShowing.source) return;
+      for (var i = 0; i < mutations.length; i++) {
+        var added = mutations[i].addedNodes;
+        for (var j = 0; j < added.length; j++) {
+          var node = added[j];
+          if (node.nodeType !== 1) continue;
+          if (node.classList.contains('card')) {
+            updateCardBadge(node);
+          } else if (node.firstElementChild) {
+            var cards = node.querySelectorAll('.card');
+            for (var k = 0; k < cards.length; k++) updateCardBadge(cards[k]);
+          }
+        }
+      }
+    }).observe(document.body, { childList: true, subtree: true });
+  }
+
+  // ---------------------------------------------------------------------------
+  // "Сейчас в кино" section on the full movie card, between the details and the cast.
+
+  // Right below the description ("Подробно"); without one, above the cast and the card lines.
+  function findSectionRow(rows) {
+    for (var i = 0; i < rows.length; i++) {
+      var name = Array.isArray(rows[i]) ? rows[i][0] : rows[i];
+      if (name === 'description') return i + 1;
+      if (name === 'persons' || name === 'cards') return i;
+    }
+    return rows.length;
+  }
+
+  // A row of Lampa's full card: an Emit with create/toggle/render/destroy, like its own rows.
+  function createNowShowingSection(slots) {
+    var item = new Lampa.Emit();
+    var html = $(
+      '<div class="items-line vc-now">' +
+        '<div class="items-line__head"><div class="items-line__title">Сейчас в кино</div></div>' +
+        '<div class="items-line__body">' +
+          '<div class="vc-now__dates"></div>' +
+          '<div class="vc-now__sessions"></div>' +
+        '</div>' +
+      '</div>'
+    );
+    var datesBox = html.find('.vc-now__dates');
+    var sessionsBox = html.find('.vc-now__sessions');
+    var todayStr = getVilniusTodayStr();
+    var tomorrowStr = addDaysStr(todayStr, 1);
+    var dates = uniqueValues(slots, function (slot) {
+      return slot.date;
+    });
+    var activeDate = dates[0];
+    var last = null;
+
+    function remember(el) {
+      el.on('hover:focus hover:hover hover:touch', function () {
+        last = el[0];
+      });
+      return el;
+    }
+
+    function onSession(slot, btn) {
+      openBooking(slot, function () {
+        last = btn[0];
+        item.toggle();
+      });
+    }
+
+    function renderSessions() {
+      sessionsBox.empty();
+      var rows = {};
+      for (var i = 0; i < slots.length; i++) {
+        var slot = slots[i];
+        if (slot.date !== activeDate) continue;
+        // Cinemas come in order of their first session that day.
+        if (!rows[slot.cinema]) {
+          rows[slot.cinema] = $(
+            '<div class="vc-now__cinema">' +
+              '<div class="vc-now__cinema-name"></div>' +
+              '<div class="vc-modal__times"></div>' +
+            '</div>'
+          );
+          rows[slot.cinema].find('.vc-now__cinema-name').text(slot.cinema);
+          sessionsBox.append(rows[slot.cinema]);
+        }
+        rows[slot.cinema].find('.vc-modal__times').append(remember(createSessionButton(slot, onSession)));
+      }
+    }
+
+    dates.forEach(function (dStr) {
+      var card = remember(createDateCard(dStr, todayStr, tomorrowStr));
+      card.toggleClass('is-active', dStr === activeDate);
+      card.on('hover:enter', function () {
+        if (dStr === activeDate) return;
+        activeDate = dStr;
+        datesBox.children().removeClass('is-active');
+        card.addClass('is-active');
+        renderSessions();
+        item.toggle();
+      });
+      datesBox.append(card);
+    });
+    renderSessions();
+
+    // Lampa's navigator skips targets that are only diagonally below or above (the sessions to the
+    // right of the date chips, a shorter row of sessions), so step between lines here instead:
+    // the nearest line first, then the closest element in it. Sessions belong to the active date,
+    // so going up into the dates lands on it.
+    function moveVertically(down) {
+      if (!last) return false;
+      var from = last.getBoundingClientRect();
+      var fromX = from.left + from.width / 2;
+      var best = null;
+      var bestGap = 0;
+      var bestDx = 0;
+      html.find('.selector').each(function () {
+        var rect = this.getBoundingClientRect();
+        var gap = down ? rect.top - from.bottom : from.top - rect.bottom;
+        if (gap < -1) return;
+        var dx = Math.abs(rect.left + rect.width / 2 - fromX);
+        if (!best || gap < bestGap - 1 || (Math.abs(gap - bestGap) <= 1 && dx < bestDx)) {
+          best = this;
+          bestGap = gap;
+          bestDx = dx;
+        }
+      });
+      if (best && $.contains(datesBox[0], best) && !$.contains(datesBox[0], last)) {
+        best = datesBox.find('.is-active')[0];
+      }
+      if (best) Lampa.Controller.collectionFocus(best, html);
+      return Boolean(best);
+    }
+
+    item.create = function () {};
+    item.render = function (js) {
+      return js ? html[0] : html;
+    };
+    item.toggle = function () {
+      Lampa.Controller.add('vc_now_showing', {
+        link: item,
+        toggle: function () {
+          Lampa.Controller.collectionSet(html);
+          Lampa.Controller.collectionFocus(last || datesBox.find('.is-active')[0], html);
+          item.emit('toggle');
+        },
+        update: function () {},
+        right: function () {
+          Navigator.move('right');
+        },
+        left: function () {
+          if (Navigator.canmove('left')) Navigator.move('left');
+          else item.emit('left');
+        },
+        down: function () {
+          if (!moveVertically(true)) item.emit('down');
+        },
+        up: function () {
+          if (!moveVertically(false)) item.emit('up');
+        },
+        back: function () {
+          item.emit('back');
+        }
+      });
+      Lampa.Controller.toggle('vc_now_showing');
+    };
+    item.destroy = function () {
+      html.remove();
+      item.emit('destroy');
+    };
+    return item;
+  }
+
+  // Lampa builds the full card lazily, row by row (`link.rows` -> `link.items`), and has no API for
+  // extra rows. So once the rows above the section exist, splice it into both lists (they must stay
+  // aligned for the lazy builder) and into the DOM, the way Lampa inserts its own lines.
+  function placeNowShowing(ctx) {
+    if (!ctx.slots || !ctx.slots.length || ctx.destroyed) return;
+
+    if (!ctx.posterBadge) {
+      var poster = ctx.body.find('.full-start-new__poster');
+      if (poster.length) {
+        ctx.posterBadge = true;
+        if (!poster.find('.card__type').length) poster.append(createBadge());
+      }
+    }
+
+    if (ctx.section) return;
+    var link = ctx.link;
+    var rows = link.rows;
+    var items = link.items;
+    var target = findSectionRow(rows);
+    var prev = items[target - 1];
+    var prevNode = prev && prev.render(true);
+    if (target > items.length || !prevNode || !prevNode.parentNode) return;
+
+    var section = createNowShowingSection(ctx.slots);
+    // Main's 'append' wires up/down/back/toggle and pushes to `items`; it appends to `fragment`.
+    var fragment = link.fragment;
+    link.fragment = document.createDocumentFragment();
+    link.emit('append', section);
+    link.fragment = fragment;
+    items.splice(items.indexOf(section), 1);
+    items.splice(target, 0, section);
+    rows.splice(target, 0, ['vc_now_showing', null]);
+    prevNode.parentNode.insertBefore(section.render(true), prevNode.nextSibling);
+    if (target <= link.active) link.active++;
+    ctx.section = section;
+  }
+
+  function followFullCard() {
+    Lampa.Listener.follow('full', function (e) {
+      var link = e.link;
+      if (!link || !link.rows || !link.items || !link.use) return;
+
+      if (e.type === 'start') {
+        var tmdbId = getCardTmdbMovieId(e.data && e.data.movie);
+        if (!tmdbId || !Lampa.Emit) return;
+        var ctx = (link.vcNowShowing = { link: link, body: e.body, slots: null });
+        link.use({
+          onDestroy: function () {
+            ctx.destroyed = true;
+          }
+        });
+        whenNowShowingReady(function () {
+          ctx.slots = getUpcomingSlots(tmdbId);
+          placeNowShowing(ctx);
+        });
+      } else if (link.vcNowShowing && (e.type === 'build' || e.type === 'complite')) {
+        placeNowShowing(link.vcNowShowing);
+      }
+    });
   }
 
   function injectStyles() {
@@ -484,6 +953,20 @@
       '.vc-session.focus .vc-session__info { color: rgba(0,0,0,0.6); }',
       '.vc-modal__empty { padding: 1.5em 0; color: rgba(255,255,255,0.6); font-size: 1.1em; }',
 
+      // Sits where Lampa puts its own TV badge, in a colour of its own.
+      '.card__type.vc-badge { background: #ff6a3d; color: #fff; }',
+
+      '.vc-now .items-line__body { padding: 0 1.5em; }',
+      '.vc-now__dates { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin-bottom: 0.5em; }',
+      '.vc-now .vc-date-card { min-width: 5.6em; padding: 0.5em 0.8em; margin: 0 0.6em 0.6em 0; }',
+      '.vc-now .vc-date-card__main { font-size: 1.05em; }',
+      '.vc-now__cinema { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-box-align: center; -webkit-align-items: center; align-items: center; padding: 0.45em 0; }',
+      '.vc-now__cinema + .vc-now__cinema { border-top: 0.07em solid rgba(255,255,255,0.08); }',
+      '.vc-now__cinema-name { -webkit-flex-shrink: 0; flex-shrink: 0; width: 13em; padding-right: 1em; font-size: 1.05em; color: rgba(255,255,255,0.8); box-sizing: border-box; }',
+      '.vc-now .vc-modal__times { -webkit-box-flex: 1; -webkit-flex: 1; flex: 1; min-width: 0; }',
+      '.vc-now .vc-session { min-width: 4.8em; padding: 0.4em 0.7em; }',
+      '.vc-now .vc-session__time { font-size: 1.15em; }',
+
       '.vc-qr { text-align: center; padding-bottom: 1em; }',
       '.vc-qr__code { display: inline-block; width: 15em; height: 15em; background: #fff; border-radius: 0.6em; overflow: hidden; }',
       '.vc-qr__code svg { width: 100%; height: 100%; display: block; }',
@@ -495,6 +978,8 @@
       '  .vc-card__poster-box { width: 7.6em; min-width: 7.6em; min-height: 11.4em; }',
       '  .vc-card__details { padding: 0.8em 0.9em; }',
       '  .vc-card__title-ru { font-size: 1.2em; }',
+      '  .vc-now__cinema { display: block; }',
+      '  .vc-now__cinema-name { width: auto; margin-bottom: 0.5em; }',
       '}'
     ].join('\n');
 
@@ -506,7 +991,6 @@
   }
 
   function VilniusCinemaComponent() {
-    var network = new Lampa.Reguest();
     var scroll = new Lampa.Scroll({ mask: true, over: true });
     var html = $('<div></div>');
     var wrap = $('<div class="vc-wrap"></div>');
@@ -833,15 +1317,7 @@
 
       for (var i = 0; i < allDates.length; i++) {
         (function (idx, dStr) {
-          var info = formatDateInfo(dStr, todayStr, tomorrowStr);
-          var card = $(
-            '<div class="vc-date-card selector">' +
-              '<div class="vc-date-card__top"></div>' +
-              '<div class="vc-date-card__main"></div>' +
-            '</div>'
-          );
-          card.find('.vc-date-card__top').text(info.top);
-          card.find('.vc-date-card__main').text(info.dayMonth);
+          var card = createDateCard(dStr, todayStr, tomorrowStr);
 
           if (dStr === state.date) {
             card.addClass('is-active');
@@ -909,13 +1385,17 @@
         return;
       }
 
+      // Back on the loader cancels: stop it now and ignore the late answer.
+      var cancelled = false;
       if (Lampa.Loading && Lampa.Loading.start) {
         Lampa.Loading.start(function () {
-          network.clear();
+          cancelled = true;
+          Lampa.Loading.stop();
         });
       }
 
-      resolveMovieTmdb(network, movie, function (match) {
+      resolveMovieTmdb(movie, function (match) {
+        if (cancelled || destroyed) return;
         if (Lampa.Loading && Lampa.Loading.stop) Lampa.Loading.stop();
         pushFull(match);
       });
@@ -1018,7 +1498,7 @@
       function next() {
         if (destroyed || token !== enrichmentToken || cursor >= queue.length) return;
         var task = queue[cursor++];
-        resolveMovieTmdb(network, task.movie, function (tmdbInfo) {
+        resolveMovieTmdb(task.movie, function (tmdbInfo) {
           if (destroyed || token !== enrichmentToken) return;
           if (tmdbInfo) task.view.update(tmdbInfo);
           next();
@@ -1178,39 +1658,25 @@
         var currentDate = '';
 
         for (var s = 0; s < slots.length; s++) {
-          (function (slot) {
-            if (slot.date !== currentDate) {
-              currentDate = slot.date;
-              var dayBox = $('<div class="vc-modal__day"></div>');
-              dayBox.append(
-                $('<div class="vc-modal__day-title"></div>').html(
-                  formatSessionDayTitle(slot.date, todayStr, tomorrowStr)
-                )
-              );
-              timesBox = $('<div class="vc-modal__times"></div>');
-              dayBox.append(timesBox);
-              sessionsBox.append(dayBox);
-            }
-
-            var info = [];
-            if (slot.format) info.push(slot.format);
-            if (slot.language) info.push(slot.language);
-            var btn = $(
-              '<div class="vc-session selector">' +
-                '<div class="vc-session__time"></div>' +
-                '<div class="vc-session__info"></div>' +
-              '</div>'
+          var slot = slots[s];
+          if (slot.date !== currentDate) {
+            currentDate = slot.date;
+            var dayBox = $('<div class="vc-modal__day"></div>');
+            dayBox.append(
+              $('<div class="vc-modal__day-title"></div>').html(
+                formatSessionDayTitle(slot.date, todayStr, tomorrowStr)
+              )
             );
-            btn.find('.vc-session__time').text(formatSlotTime(slot));
-            btn.find('.vc-session__info').text(info.join(' · ') || ' ');
-            btn.on('hover:enter', function () {
-              openBooking(slot, btn);
-            });
-            timesBox.append(btn);
+            timesBox = $('<div class="vc-modal__times"></div>');
+            dayBox.append(timesBox);
+            sessionsBox.append(dayBox);
+          }
 
-            // "Down" from the tabs lands on the first session in the list.
-            if (!focusTarget) focusTarget = btn[0];
-          })(slots[s]);
+          var btn = createSessionButton(slot, openModalBooking);
+          timesBox.append(btn);
+
+          // "Down" from the tabs lands on the first session in the list.
+          if (!focusTarget) focusTarget = btn[0];
         }
       }
 
@@ -1233,38 +1699,9 @@
         return root;
       }
 
-      function openBooking(slot, btn) {
-        var url = slot.booking_url || slot.movie_url;
-        if (!url) {
-          Lampa.Noty.show('Ссылка на покупку билета недоступна');
-          return;
-        }
-        if (openExternalLink(url)) return;
-
-        // No browser on this device (TV / set-top box): show a QR code instead.
-        var qr = $(
-          '<div class="vc-qr">' +
-            '<div class="vc-qr__code"></div>' +
-            '<div class="vc-qr__text">Отсканируйте QR-код телефоном, чтобы купить билет</div>' +
-            '<div class="vc-qr__url"></div>' +
-          '</div>'
-        );
-        qr.find('.vc-qr__url').text(url);
-        if (Lampa.Utils && Lampa.Utils.qrcode) {
-          Lampa.Utils.qrcode(url, qr.find('.vc-qr__code'), function () {
-            qr.find('.vc-qr__code').remove();
-          });
-        } else {
-          qr.find('.vc-qr__code').remove();
-        }
-        Lampa.Modal.open({
-          title: slot.cinema + ' · ' + formatSlotTime(slot),
-          size: 'small',
-          html: qr,
-          onBack: function () {
-            Lampa.Modal.close();
-            Lampa.Modal.toggle(btn[0]);
-          }
+      function openModalBooking(slot, btn) {
+        openBooking(slot, function () {
+          Lampa.Modal.toggle(btn[0]);
         });
       }
 
@@ -1283,7 +1720,7 @@
       Lampa.Modal.render().addClass('vc-showtimes-modal');
 
       if (!isTmdbEntryComplete(getCache()[cacheKey])) {
-        resolveMovieTmdb(network, movie, function (info) {
+        resolveMovieTmdb(movie, function (info) {
           if (info) head.update(info);
         });
       }
@@ -1292,11 +1729,8 @@
     this.create = function () {
       var self = this;
       this.activity.loader(true);
-      injectStyles();
 
-      var bustUrl = DATA_URL + '?_=' + Math.floor(Date.now() / 900000);
-      network.silent(
-        bustUrl,
+      loadSchedule(
         function (data) {
           if (destroyed) return;
           self.build(data);
@@ -1483,7 +1917,6 @@
       destroyed = true;
       window.removeEventListener('resize', onWindowResize);
       clearTimeout(resizeTimer);
-      network.clear();
       scroll.destroy();
       html.remove();
       filterEls = [];
@@ -1523,7 +1956,7 @@
     if (Lampa.Manifest) {
       Lampa.Manifest.plugins = {
         type: 'video',
-        version: '1.1.0',
+        version: '1.2.0',
         name: 'CinemaScrapper',
         description: 'Афиша кинотеатров Вильнюса (раздел «В кино»)',
         component: COMPONENT_NAME
@@ -1531,14 +1964,21 @@
     }
 
     Lampa.Component.add(COMPONENT_NAME, VilniusCinemaComponent);
+    injectStyles();
+    followFullCard();
+
+    function onAppReady() {
+      addMenuButton();
+      observeCardBadges();
+      // Warm the index up front so badges appear without opening the page.
+      whenNowShowingReady(function () {});
+    }
 
     if (window.appready) {
-      addMenuButton();
+      onAppReady();
     } else {
       Lampa.Listener.follow('app', function (e) {
-        if (e.type === 'ready') {
-          addMenuButton();
-        }
+        if (e.type === 'ready') onAppReady();
       });
     }
   }
