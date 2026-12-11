@@ -7,6 +7,7 @@ import { scrapeForum } from './adapters/forum.js';
 import { scrapePasaka } from './adapters/pasaka.js';
 import { scrapeSkalvija } from './adapters/skalvija.js';
 import { scrapeVue } from './adapters/vue.js';
+import { extractPreviousSourceEntries, readPreviousOutput } from './last-known-good.js';
 import {
   VILNIUS_TZ,
   addDays,
@@ -67,6 +68,9 @@ async function main() {
     },
   ];
 
+  // Read before this run overwrites it: the fallback for any source that fails outright.
+  const previousOutput = await readPreviousOutput(OUTPUT_PATH);
+
   const settled = await Promise.allSettled(
     adapterDefs.map(async (adapter) => {
       const t0 = performance.now();
@@ -105,8 +109,25 @@ async function main() {
       const cacheNote = res?.cachedAt ? `, из кэша от ${res.cachedAt}` : '';
       console.log(`  ✓ ${def.label}: получено ${entries.length} сеансов (${ms} мс${cacheNote})`);
     } else {
-      failedSources.add(def.source);
       const reason = outcome.reason?.message || String(outcome.reason);
+      const fallback = extractPreviousSourceEntries(previousOutput, def.source, { dateFrom });
+      if (fallback.entries.length > 0) {
+        rawEntries.push(...fallback.entries);
+        cachedSources.set(def.source, fallback.cachedAt);
+        console.warn(
+          `  ! ${def.label}: ОШИБКА — ${reason}; используем прошлую выгрузку от ${fallback.cachedAt} (${fallback.entries.length} сеансов)`,
+        );
+        errors.push({
+          source: def.source,
+          cinema: def.label,
+          level: 'warning',
+          message: `сайт недоступен (${reason}). Показано расписание из прошлой выгрузки от ${fallback.cachedAt}.`,
+          timestamp: toVilniusDateTime(new Date()).iso,
+        });
+        return;
+      }
+
+      failedSources.add(def.source);
       console.error(`  ✗ ${def.label}: ОШИБКА — ${reason}`);
       errors.push({
         source: def.source,

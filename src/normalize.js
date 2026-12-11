@@ -80,16 +80,56 @@ export async function fetchWithTimeout(url, options = {}, timeoutMs = 20_000) {
       signal: AbortSignal.timeout(timeoutMs),
     });
     if (!res.ok) {
-      throw new Error(`HTTP ${res.status} ${res.statusText} (${url})`);
+      const httpErr = new Error(`HTTP ${res.status} ${res.statusText} (${url})`);
+      httpErr.status = res.status;
+      throw httpErr;
     }
     return res;
   } catch (err) {
     if (err?.name === 'TimeoutError' || err?.name === 'AbortError') {
-      throw new Error(`Превышено время ожидания (${timeoutMs} мс) при запросе ${url}`, {
+      const timeoutErr = new Error(`Превышено время ожидания (${timeoutMs} мс) при запросе ${url}`, {
         cause: err,
       });
+      timeoutErr.retryable = true;
+      throw timeoutErr;
     }
     throw err;
+  }
+}
+
+/**
+ * Server-side hiccups worth another try: 5xx, 429, timeouts and network failures.
+ * 4xx such as a Cloudflare 403 are final, so they are never retried.
+ */
+function isRetryableFetchError(err) {
+  if (err?.retryable) return true;
+  if (typeof err?.status === 'number') return err.status >= 500 || err.status === 429;
+  return err instanceof TypeError; // undici: "fetch failed" (DNS, reset, refused)
+}
+
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+/**
+ * fetchWithTimeout that retries transient failures, waiting delaysMs[i] before retry i+1.
+ * Forum Cinemas, for one, answers 502 for a short while each time its feed cache is rebuilt.
+ */
+export async function fetchWithRetry(
+  url,
+  options = {},
+  timeoutMs = 20_000,
+  { delaysMs = [5_000, 15_000, 30_000], label = url } = {},
+) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await fetchWithTimeout(url, options, timeoutMs);
+    } catch (err) {
+      if (attempt >= delaysMs.length || !isRetryableFetchError(err)) throw err;
+      const delay = delaysMs[attempt];
+      console.log(
+        `  [retry] ${label}: ${err.message}; попытка ${attempt + 2}/${delaysMs.length + 1} через ${Math.round(delay / 1000)} с`,
+      );
+      await sleep(delay);
+    }
   }
 }
 

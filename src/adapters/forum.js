@@ -1,6 +1,6 @@
 import {
   decodeHtmlEntities,
-  fetchWithTimeout,
+  fetchWithRetry,
   normalizeLanguage,
   toVilniusDateTime,
 } from '../normalize.js';
@@ -24,10 +24,18 @@ function extractAgeRating(raw) {
   return /^N\d/.test(val) ? `N-${val.slice(1)}` : val;
 }
 
-export async function scrapeForum() {
+// The feed is served from a WordPress cache; while that cache is being rebuilt the origin
+// answers 502 for a short while, so transient failures are retried before giving up.
+const FEED_RETRY_DELAYS_MS = [5_000, 15_000, 30_000];
+
+export async function scrapeForum({ retryDelaysMs = FEED_RETRY_DELAYS_MS } = {}) {
   const [feedRes, moviesOutcome] = await Promise.all([
-    fetchWithTimeout(FEED_URL, {}, 25_000),
-    fetchWithTimeout(MOVIES_URL, {}, 25_000).catch(() => null),
+    fetchWithRetry(FEED_URL, {}, 25_000, { delaysMs: retryDelaysMs, label: 'Forum feed' }),
+    // Enrichment only: one retry is enough, the feed alone is a usable schedule.
+    fetchWithRetry(MOVIES_URL, {}, 25_000, {
+      delaysMs: retryDelaysMs.slice(0, 1),
+      label: 'Forum movies',
+    }).catch(() => null),
   ]);
 
   const feed = await feedRes.json();

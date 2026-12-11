@@ -1514,15 +1514,23 @@
         setSummaryStatus(errorsStatus, 'ok', 'Ошибок нет');
         return;
       }
-      const onlyWarnings = errs.every((err) => err.level === 'warning');
-      errorsPanel.className = `diagnostics-box ${onlyWarnings ? 'diagnostics-warning' : 'diagnostics-err'}`;
-      errorsPanel.replaceChildren(
-        el('strong', {}, onlyWarnings ? `Предупреждения при сборе (${errs.length}):` : `Обнаружены проблемы при сборе (${errs.length}):`),
-        el('ul', {}, errs.map((err) => el('li', {}, `${err.cinema || err.source || 'Источник'}: ${err.message || String(err)}`))),
+      // Warnings (data shown from a cache) and errors (data missing) get separate boxes and counts.
+      const warnings = errs.filter((err) => err.level === 'warning');
+      const failures = errs.filter((err) => err.level !== 'warning');
+      const issueBox = (kind, heading, list) => el('div', { className: `diagnostics-box diagnostics-${kind}` },
+        el('strong', {}, `${heading} (${list.length}):`),
+        el('ul', {}, list.map((err) => el('li', {}, `${err.cinema || err.source || 'Источник'}: ${err.message || String(err)}`))),
       );
-      setSummaryStatus(errorsStatus, onlyWarnings ? 'warning' : 'error', onlyWarnings
-        ? count(errs.length, ['предупреждение', 'предупреждения', 'предупреждений'])
-        : count(errs.length, ['ошибка', 'ошибки', 'ошибок']));
+      errorsPanel.className = '';
+      errorsPanel.replaceChildren(...[
+        failures.length && issueBox('err', 'Обнаружены проблемы при сборе', failures),
+        warnings.length && issueBox('warning', 'Предупреждения при сборе', warnings),
+      ].filter(Boolean));
+      const parts = [
+        failures.length ? count(failures.length, ['ошибка', 'ошибки', 'ошибок']) : '',
+        warnings.length ? count(warnings.length, ['предупреждение', 'предупреждения', 'предупреждений']) : '',
+      ].filter(Boolean);
+      setSummaryStatus(errorsStatus, failures.length ? 'error' : 'warning', parts.join(' · '));
     }
 
     // ---------- Filters ----------
