@@ -75,6 +75,13 @@
     return y + '-' + m + '-' + d;
   }
 
+  // A session is upcoming if its day is not over and it has not started yet.
+  function isSlotUpcoming(slot, todayStr, nowMs) {
+    if (!slot.date || slot.date < todayStr) return false;
+    var startMs = slot.starts_at ? Date.parse(slot.starts_at) : NaN;
+    return isNaN(startMs) || startMs >= nowMs;
+  }
+
   function formatDateCardInfo(yyyyMmDd, todayStr, tomorrowStr) {
     var parts = yyyyMmDd.split('-');
     var y = Number(parts[0]);
@@ -965,14 +972,17 @@
 
       var list = (payload && payload.movies) || [];
       var matchedItems = [];
+      var todayStr = getVilniusTodayStr();
+      var nowMs = Date.now();
 
       for (var i = 0; i < list.length; i++) {
         var movie = list[i];
         var showtimes = movie.showtimes || [];
         var slots = [];
         for (var j = 0; j < showtimes.length; j++) {
-          if (matchesFilterSlot(showtimes[j])) {
-            slots.push(showtimes[j]);
+          var slot = showtimes[j];
+          if (matchesFilterSlot(slot) && isSlotUpcoming(slot, todayStr, nowMs)) {
+            slots.push(slot);
           }
         }
         if (slots.length > 0) {
@@ -1069,15 +1079,6 @@
       var wd = WEEKDAYS_FULL_RU[new Date(Date.UTC(+parts[0], +parts[1] - 1, +parts[2])).getUTCDay()];
       var lead = dStr === todayStr || dStr === tomorrowStr ? info.top : wd;
       return '<b>' + lead + '</b>, ' + info.dayMonth + (lead !== wd ? ' · ' + wd : '');
-    }
-
-    function isSlotUpcoming(slot, todayStr, nowMs) {
-      if (!slot.date || slot.date < todayStr) return false;
-      if (slot.starts_at) {
-        var startMs = Date.parse(slot.starts_at);
-        if (!isNaN(startMs) && startMs < nowMs) return false;
-      }
-      return true;
     }
 
     // Long-press modal: poster + details, cinema tabs, sessions grouped by day.
@@ -1367,12 +1368,17 @@
       var dateSet = {};
       var cinemaSet = {};
       var langCounts = {};
+      var todayStr = getVilniusTodayStr();
+      var nowMs = Date.now();
 
+      // Build filters and the date strip from upcoming sessions only,
+      // so finished days (and today once it is over) never show up.
       for (var i = 0; i < movies.length; i++) {
         var showtimes = movies[i].showtimes || [];
         for (var j = 0; j < showtimes.length; j++) {
           var st = showtimes[j];
-          if (st.date) dateSet[st.date] = true;
+          if (!isSlotUpcoming(st, todayStr, nowMs)) continue;
+          dateSet[st.date] = true;
           if (st.cinema) cinemaSet[st.cinema] = true;
           var lc = st.language || 'UNKNOWN';
           langCounts[lc] = (langCounts[lc] || 0) + 1;
@@ -1385,14 +1391,7 @@
         return (langCounts[b] || 0) - (langCounts[a] || 0);
       });
 
-      var todayStr = getVilniusTodayStr();
       state.date = allDates[0] || todayStr;
-      for (var d = 0; d < allDates.length; d++) {
-        if (allDates[d] >= todayStr) {
-          state.date = allDates[d];
-          break;
-        }
-      }
 
       scroll.minus();
       wrap.append(filtersBox).append(datesRow).append(moviesBox);
