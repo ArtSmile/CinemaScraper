@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T01:54:48+02:00",
+  "updated_at": "2026-12-11T04:41:16+02:00",
   "timezone": "Europe/Vilnius",
   "date_from": "2026-12-11",
   "date_to": "2027-01-01",
@@ -59,8 +59,8 @@
       "source": "apollo",
       "cinema": "Apollo Kinas (Akropolis & Vilnius Outlet)",
       "level": "warning",
-      "message": "сайты закрыты для GitHub Actions (apollokinas.lt — Apollo Kinas Akropolis: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1019&dt=11.12.2026&nrOfDays=22); Apollo Kinas Vilnius Outlet: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1024&dt=11.12.2026&nrOfDays=22); cinema.lt — HTTP 403 Forbidden (https://cinema.lt/kino-teatro-apollo-kinas-vilnius-outlet-repertuaras)). Показано расписание из кэша от 2026-12-10T15:50:24+02:00 (источник: apollokinas.lt).",
-      "timestamp": "2026-12-11T01:54:48+02:00"
+      "message": "сайты закрыты для GitHub Actions (apollokinas.lt — Apollo Kinas Akropolis: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1019&dt=11.12.2026&nrOfDays=22); Apollo Kinas Vilnius Outlet: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1024&dt=11.12.2026&nrOfDays=22); cinema.lt — HTTP 403 Forbidden (https://cinema.lt/kino-teatru-repertuaras-vilniuje)). Показано расписание из кэша от 2026-12-10T15:50:24+02:00 (источник: apollokinas.lt).",
+      "timestamp": "2026-12-11T04:41:16+02:00"
     }
   ],
   "movies": [
@@ -83,7 +83,7 @@
         "Animacija",
         "Fantastinis"
       ],
-      "poster_url": "https://medstore.forumcinemas.lt/Hexed1000x14811.jpg",
+      "poster_url": "https://medstore.forumcinemas.lt/hexedsultsub.jpg",
       "cinemas": [
         "Vue Vilnius Ozas",
         "Apollo Kinas Vilnius Outlet",
