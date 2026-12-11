@@ -933,13 +933,81 @@
     });
   }
 
+  // ---------------------------------------------------------------------------
+  // Filter chips, shared word for word by CinemaScrapper, Kinopoisk watchlist, Kinopoisk releases
+  // and Release quality, so every filter bar looks and behaves the same. The first plugin to load
+  // injects the sheet; bump the version in the id whenever a rule changes.
+  //
+  //   chipSelectHtml(attrs, 'Период')  -> "Период: <value> ▾", fill .fchip__val
+  //   chipToggleHtml(attrs, 'Только зарубежные') -> "☐ Только зарубежные"
+  //   .fchip--active marks a non-default value or an enabled toggle.
+
+  var CHIPS_STYLE_ID = 'lampa-filter-chips-v1';
+
+  var CHIP_ARROW_SVG =
+    '<svg viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.6 1.5C1.15 1.5 0.9 2.02 1.2 2.36L5.6 7.16C5.81 7.39 6.19 7.39 6.4 7.16L10.8 2.36C11.1 2.02 10.85 1.5 10.4 1.5H1.6Z" fill="currentColor"/></svg>';
+
+  var CHIP_CHECK_SVG =
+    '<svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 8.5L6.5 12L13.5 4.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  function injectChipStyles() {
+    if (document.getElementById(CHIPS_STYLE_ID)) return;
+    var FLEX_CENTER =
+      'display:-webkit-inline-box;display:-webkit-inline-flex;display:inline-flex;' +
+      '-webkit-box-align:center;-webkit-align-items:center;align-items:center;';
+    var NO_SHRINK = '-webkit-flex-shrink:0;flex-shrink:0;';
+    var css = [
+      '.fchips{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-box-align:center;-webkit-align-items:center;align-items:center;}',
+      // Margins rather than flex gap: old TV engines do not support gap in flexbox.
+      '.fchip{' + FLEX_CENTER + 'max-width:100%;-webkit-box-sizing:border-box;box-sizing:border-box;margin:0 0.65em 0.6em 0;padding:0.52em 1em;border-radius:2em;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.1);color:#fff;font-size:1.04em;line-height:1.2;cursor:pointer;-webkit-user-select:none;user-select:none;-webkit-transition:background-color .15s,color .15s,-webkit-transform .15s;transition:background-color .15s,color .15s,transform .15s;}',
+      '.fchip--active{background:rgba(255,219,77,0.18);border-color:rgba(255,219,77,0.55);color:#ffdb4d;}',
+      '.fchip--reset{background:rgba(255,90,90,0.18);border-color:rgba(255,90,90,0.4);color:#ff9a9a;}',
+      // Declared after the states above with the same specificity, so focus wins without !important.
+      '.fchip.focus{background:#fff;border-color:#fff;color:#111;-webkit-transform:scale(1.04);transform:scale(1.04);}',
+      '.fchip__label{' + NO_SHRINK + 'margin-right:0.38em;white-space:nowrap;opacity:0.72;}',
+      '.fchip--active .fchip__label,.fchip.focus .fchip__label{opacity:0.9;}',
+      '.fchip__val{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}',
+      '.fchip__icon{' + NO_SHRINK + 'display:block;width:0.95em;height:0.95em;margin-right:0.45em;opacity:0.8;}',
+      '.fchip__arrow{' + NO_SHRINK + 'display:block;width:0.72em;height:0.48em;margin-left:0.5em;opacity:0.72;}',
+      '.fchip__arrow svg,.fchip__check svg{display:block;width:100%;height:100%;}',
+      '.fchip__check{' + FLEX_CENTER + NO_SHRINK + '-webkit-box-pack:center;-webkit-justify-content:center;justify-content:center;width:1.1em;height:1.1em;margin-right:0.48em;padding:0.05em;-webkit-box-sizing:border-box;box-sizing:border-box;border-radius:0.28em;border:0.13em solid rgba(255,255,255,0.6);}',
+      '.fchip__check svg{opacity:0;}',
+      '.fchip--active .fchip__check{background:#ffdb4d;border-color:#ffdb4d;color:#111;}',
+      '.fchip--active .fchip__check svg{opacity:1;}',
+      '.fchip.focus .fchip__check{border-color:#111;}',
+      '.fchip--active.focus .fchip__check{background:#111;color:#fff;}'
+    ].join('\n');
+    var style = document.createElement('style');
+    style.id = CHIPS_STYLE_ID;
+    style.textContent = css;
+    document.head.appendChild(style);
+  }
+
+  // `attrs` is the raw attribute string for the chip (e.g. 'data-flt="genre"'); `label` is plain text.
+  function chipSelectHtml(attrs, label) {
+    return (
+      '<div class="fchip selector" ' + attrs + '>' +
+        '<span class="fchip__label">' + label + ':</span>' +
+        '<span class="fchip__val"></span>' +
+        '<span class="fchip__arrow">' + CHIP_ARROW_SVG + '</span>' +
+      '</div>'
+    );
+  }
+
+  function chipToggleHtml(attrs, title) {
+    return (
+      '<div class="fchip selector" ' + attrs + '>' +
+        '<span class="fchip__check">' + CHIP_CHECK_SVG + '</span>' +
+        '<span class="fchip__val">' + title + '</span>' +
+      '</div>'
+    );
+  }
+
   function injectStyles() {
     if (document.getElementById('vilnius-cinema-lampa-styles')) return;
     var css = [
       '.vc-wrap { padding: 0.5em 1.5em 3em 1.5em; }',
-      // Lampa's .simple-button has a right margin only; give wrapped rows room too.
-      '.vc-filters { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin-bottom: 0.3em; }',
-      '.vc-filters .simple-button { margin-bottom: 0.8em; }',
+      '.vc-filters { margin-bottom: 0.5em; }',
 
       '.vc-dates-row { display: -webkit-box; display: -webkit-flex; display: flex; overflow-x: auto; overflow-y: hidden; padding: 0.25em 0.15em 0.65em 0.15em; margin-bottom: 1.1em; scrollbar-width: none; -ms-overflow-style: none; }',
       '.vc-dates-row::-webkit-scrollbar { display: none; }',
@@ -1040,7 +1108,7 @@
     var scroll = new Lampa.Scroll({ mask: true, over: true });
     var html = $('<div></div>');
     var wrap = $('<div class="vc-wrap"></div>');
-    var filtersBox = $('<div class="vc-filters"></div>');
+    var filtersBox = $('<div class="fchips vc-filters"></div>');
     var datesRow = $('<div class="vc-dates-row"></div>');
     var moviesBox = $('<div class="vc-movies-list"></div>');
 
@@ -1310,9 +1378,7 @@
 
       for (var i = 0; i < FILTERS.length; i++) {
         (function (idx) {
-          // Lampa's own filter button: a label and the current value in a pill.
-          var btn = $('<div class="simple-button simple-button--filter selector"><span></span><div></div></div>');
-          btn.children('span').text(FILTERS[idx].label);
+          var btn = $(chipSelectHtml('data-filter="' + FILTERS[idx].key + '"', FILTERS[idx].label));
           btn
             .on('hover:focus hover:hover', function () {
               zone = 'filters';
@@ -1332,7 +1398,10 @@
       for (var i = 0; i < filterEls.length; i++) {
         var filter = FILTERS[i];
         var value = state[filter.key];
-        filterEls[i].children('div').text(value ? filter.format(value) : filter.allTitle);
+        filterEls[i]
+          .toggleClass('fchip--active', Boolean(value))
+          .find('.fchip__val')
+          .text(value ? filter.format(value) : filter.allTitle);
       }
     }
 
@@ -1984,6 +2053,7 @@
     }
 
     Lampa.Component.add(COMPONENT_NAME, VilniusCinemaComponent);
+    injectChipStyles();
     injectStyles();
     followFullCard();
 
