@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11T13:39:56+02:00",
+  "updated_at": "2026-12-11T13:50:07+02:00",
   "timezone": "Europe/Vilnius",
   "date_from": "2026-12-11",
   "date_to": "2027-01-01",
   "horizon_days": 21,
   "stats": {
     "total_movies": 70,
-    "total_showtimes": 1212,
+    "total_showtimes": 1209,
     "cinemas": {
       "Forum Cinemas Vingis": {
         "source": "forum",
@@ -17,21 +17,21 @@
       "Apollo Kinas Akropolis": {
         "source": "apollo",
         "movies": 25,
-        "showtimes": 290,
+        "showtimes": 289,
         "status": "ok",
         "cached_at": "2026-12-10T15:50:24+02:00"
       },
       "Apollo Kinas Vilnius Outlet": {
         "source": "apollo",
         "movies": 22,
-        "showtimes": 218,
+        "showtimes": 217,
         "status": "ok",
         "cached_at": "2026-12-10T15:50:24+02:00"
       },
       "Vue Vilnius Ozas": {
         "source": "vue",
         "movies": 13,
-        "showtimes": 277,
+        "showtimes": 276,
         "status": "ok"
       },
       "Skalvija": {
@@ -60,7 +60,7 @@
       "cinema": "Apollo Kinas (Akropolis & Vilnius Outlet)",
       "level": "warning",
       "message": "сайты закрыты для GitHub Actions (apollokinas.lt — Apollo Kinas Akropolis: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1019&dt=11.12.2026&nrOfDays=22); Apollo Kinas Vilnius Outlet: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1024&dt=11.12.2026&nrOfDays=22); cinema.lt — HTTP 403 Forbidden (https://cinema.lt/kino-teatro-apollo-kinas-vilnius-outlet-repertuaras)). Показано расписание из кэша от 2026-12-10T15:50:24+02:00 (источник: apollokinas.lt).",
-      "timestamp": "2026-12-11T13:39:56+02:00"
+      "timestamp": "2026-12-11T13:50:07+02:00"
     }
   ],
   "movies": [
@@ -1817,9 +1817,9 @@
       "poster_url": "https://medstore.forumcinemas.lt/Ebenezer1000x1481(Custom).jpg",
       "cinemas": [
         "Forum Cinemas Vingis",
-        "Apollo Kinas Vilnius Outlet",
         "Apollo Kinas Akropolis",
         "Vue Vilnius Ozas",
+        "Apollo Kinas Vilnius Outlet",
         "Pasaka Senamiestis"
       ],
       "languages": [
@@ -1841,22 +1841,6 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=43e7ec5d-ac90-4d64-ad9e-937fab64159c&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/ebenezer-a-christmas-carol/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-11",
-          "time": "13:40",
-          "starts_at": "2026-12-11T13:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427038",
-          "movie_url": "https://www.apollokinas.lt/event/5514"
         },
         {
           "cinema": "Apollo Kinas Akropolis",
@@ -3829,8 +3813,8 @@
       "poster_url": "https://medstore.forumcinemas.lt/Hexed1000x14811.jpg",
       "cinemas": [
         "Forum Cinemas Vingis",
-        "Vue Vilnius Ozas",
         "Apollo Kinas Akropolis",
+        "Vue Vilnius Ozas",
         "Apollo Kinas Vilnius Outlet",
         "Pasaka Senamiestis",
         "Pasaka Paupys",
@@ -3853,20 +3837,6 @@
           "is_dubbed_lt": true,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=f772dd7d-15b2-4889-b39a-24c29a7d6421&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/keru-karalyste-dubliuotas/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "6 salė",
-          "date": "2026-12-11",
-          "time": "13:45",
-          "starts_at": "2026-12-11T13:45:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4448/214542",
-          "movie_url": "https://vuekinas.lt/filmai/keru-karalyste-hexed"
         },
         {
           "cinema": "Apollo Kinas Akropolis",
@@ -7358,544 +7328,6 @@
           "is_dubbed_lt": false,
           "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a36b46a5-2b3a-4a0d-9459-d72c6fd2959f",
           "movie_url": "https://skalvija.lt/filmas/you-can-see-everything/"
-        }
-      ]
-    },
-    {
-      "id": "wild-horse-nine",
-      "title": "Laukinis arklys devyni",
-      "original_title": "Wild Horse Nine",
-      "year": 2026,
-      "duration_minutes": 118,
-      "age_rating": "N-16",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Thriller",
-        "komedija",
-        "trileris",
-        "Juodoji komedija",
-        "Veiksmo",
-        "Kriminalinis"
-      ],
-      "poster_url": "https://medstore.forumcinemas.lt/LaukinisArklysDevyni1000x1481(Custom).jpg",
-      "cinemas": [
-        "Apollo Kinas Akropolis",
-        "Vue Vilnius Ozas",
-        "Forum Cinemas Vingis",
-        "Pasaka Paupys",
-        "Skalvija",
-        "Pasaka Senamiestis"
-      ],
-      "languages": [
-        "EN"
-      ],
-      "showtimes": [
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "7 salė",
-          "date": "2026-12-11",
-          "time": "13:50",
-          "starts_at": "2026-12-11T13:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427244",
-          "movie_url": "https://www.apollokinas.lt/event/5413"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-11",
-          "time": "20:45",
-          "starts_at": "2026-12-11T20:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214549",
-          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-11",
-          "time": "21:00",
-          "starts_at": "2026-12-11T21:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=b0d6138c-39a5-4869-8f9d-3c8646b98b40&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "7 salė",
-          "date": "2026-12-11",
-          "time": "21:15",
-          "starts_at": "2026-12-11T21:15:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427245",
-          "movie_url": "https://www.apollokinas.lt/event/5413"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-12",
-          "time": "10:45",
-          "starts_at": "2026-12-12T10:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214577",
-          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-12",
-          "time": "15:30",
-          "starts_at": "2026-12-12T15:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998353/",
-          "movie_url": "https://pasaka.lt/filmas/laukinis-arklys-devyni"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-12",
-          "time": "15:40",
-          "starts_at": "2026-12-12T15:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a35b9e82-aba5-4410-8ed6-b419cccb224c",
-          "movie_url": "https://skalvija.lt/filmas/laukinis-arklys-devyni/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "8 salė",
-          "date": "2026-12-12",
-          "time": "17:30",
-          "starts_at": "2026-12-12T17:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427001",
-          "movie_url": "https://www.apollokinas.lt/event/5413"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-12",
-          "time": "20:40",
-          "starts_at": "2026-12-12T20:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=f0eafe76-4dbc-44ef-a045-429de90ba705&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-12",
-          "time": "20:45",
-          "starts_at": "2026-12-12T20:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214581",
-          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-13",
-          "time": "10:45",
-          "starts_at": "2026-12-13T10:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214609",
-          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "7 salė",
-          "date": "2026-12-13",
-          "time": "13:50",
-          "starts_at": "2026-12-13T13:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427254",
-          "movie_url": "https://www.apollokinas.lt/event/5413"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-13",
-          "time": "15:30",
-          "starts_at": "2026-12-13T15:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998364/",
-          "movie_url": "https://pasaka.lt/filmas/laukinis-arklys-devyni"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-13",
-          "time": "20:45",
-          "starts_at": "2026-12-13T20:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214613",
-          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-13",
-          "time": "21:20",
-          "starts_at": "2026-12-13T21:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=fe9ba203-402c-43dd-b125-c5926d7d3ede&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-14",
-          "time": "10:45",
-          "starts_at": "2026-12-14T10:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214641",
-          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "7 salė",
-          "date": "2026-12-14",
-          "time": "13:50",
-          "starts_at": "2026-12-14T13:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427264",
-          "movie_url": "https://www.apollokinas.lt/event/5413"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-14",
-          "time": "15:30",
-          "starts_at": "2026-12-14T15:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a35d4955-6ebd-4003-862b-3ab6cdfe860b",
-          "movie_url": "https://skalvija.lt/filmas/laukinis-arklys-devyni/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-14",
-          "time": "20:40",
-          "starts_at": "2026-12-14T20:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=b0536caf-6feb-4077-ace9-dd7571a2b1ac&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-14",
-          "time": "20:45",
-          "starts_at": "2026-12-14T20:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214645",
-          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "7 salė",
-          "date": "2026-12-14",
-          "time": "21:15",
-          "starts_at": "2026-12-14T21:15:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427265",
-          "movie_url": "https://www.apollokinas.lt/event/5413"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "8 salė",
-          "date": "2026-12-15",
-          "time": "17:30",
-          "starts_at": "2026-12-15T17:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427418",
-          "movie_url": "https://www.apollokinas.lt/event/5413"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-15",
-          "time": "20:40",
-          "starts_at": "2026-12-15T20:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=56b96254-be7b-4da7-9309-518da58237b3&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-15",
-          "time": "20:45",
-          "starts_at": "2026-12-15T20:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214676",
-          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "7 salė",
-          "date": "2026-12-16",
-          "time": "13:50",
-          "starts_at": "2026-12-16T13:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427397",
-          "movie_url": "https://www.apollokinas.lt/event/5413"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-16",
-          "time": "20:45",
-          "starts_at": "2026-12-16T20:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214710",
-          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "7 salė",
-          "date": "2026-12-16",
-          "time": "21:15",
-          "starts_at": "2026-12-16T21:15:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427398",
-          "movie_url": "https://www.apollokinas.lt/event/5413"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-16",
-          "time": "21:30",
-          "starts_at": "2026-12-16T21:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=0b2c58f0-2a5b-4494-8ead-9e999db19577&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-17",
-          "time": "10:45",
-          "starts_at": "2026-12-17T10:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214732",
-          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "8 salė",
-          "date": "2026-12-17",
-          "time": "17:30",
-          "starts_at": "2026-12-17T17:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427430",
-          "movie_url": "https://www.apollokinas.lt/event/5413"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-17",
-          "time": "18:15",
-          "starts_at": "2026-12-17T18:15:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214735",
-          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-27",
-          "time": "13:10",
-          "starts_at": "2026-12-27T13:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a36b4645-70cf-4bbc-aa9f-62e3868ade4a",
-          "movie_url": "https://skalvija.lt/filmas/laukinis-arklys-devyni/"
         }
       ]
     },
@@ -13803,6 +13235,528 @@
       ]
     },
     {
+      "id": "wild-horse-nine",
+      "title": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "year": 2026,
+      "duration_minutes": 118,
+      "age_rating": "N-16",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Thriller",
+        "komedija",
+        "trileris",
+        "Juodoji komedija",
+        "Veiksmo",
+        "Kriminalinis"
+      ],
+      "poster_url": "https://medstore.forumcinemas.lt/LaukinisArklysDevyni1000x1481(Custom).jpg",
+      "cinemas": [
+        "Vue Vilnius Ozas",
+        "Forum Cinemas Vingis",
+        "Apollo Kinas Akropolis",
+        "Pasaka Paupys",
+        "Skalvija",
+        "Pasaka Senamiestis"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-11",
+          "time": "20:45",
+          "starts_at": "2026-12-11T20:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214549",
+          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "21:00",
+          "starts_at": "2026-12-11T21:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=b0d6138c-39a5-4869-8f9d-3c8646b98b40&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "7 salė",
+          "date": "2026-12-11",
+          "time": "21:15",
+          "starts_at": "2026-12-11T21:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427245",
+          "movie_url": "https://www.apollokinas.lt/event/5413"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-12",
+          "time": "10:45",
+          "starts_at": "2026-12-12T10:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214577",
+          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "15:30",
+          "starts_at": "2026-12-12T15:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998353/",
+          "movie_url": "https://pasaka.lt/filmas/laukinis-arklys-devyni"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "15:40",
+          "starts_at": "2026-12-12T15:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a35b9e82-aba5-4410-8ed6-b419cccb224c",
+          "movie_url": "https://skalvija.lt/filmas/laukinis-arklys-devyni/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "8 salė",
+          "date": "2026-12-12",
+          "time": "17:30",
+          "starts_at": "2026-12-12T17:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427001",
+          "movie_url": "https://www.apollokinas.lt/event/5413"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "20:40",
+          "starts_at": "2026-12-12T20:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=f0eafe76-4dbc-44ef-a045-429de90ba705&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-12",
+          "time": "20:45",
+          "starts_at": "2026-12-12T20:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214581",
+          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-13",
+          "time": "10:45",
+          "starts_at": "2026-12-13T10:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214609",
+          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "7 salė",
+          "date": "2026-12-13",
+          "time": "13:50",
+          "starts_at": "2026-12-13T13:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427254",
+          "movie_url": "https://www.apollokinas.lt/event/5413"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "15:30",
+          "starts_at": "2026-12-13T15:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998364/",
+          "movie_url": "https://pasaka.lt/filmas/laukinis-arklys-devyni"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-13",
+          "time": "20:45",
+          "starts_at": "2026-12-13T20:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214613",
+          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "21:20",
+          "starts_at": "2026-12-13T21:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=fe9ba203-402c-43dd-b125-c5926d7d3ede&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-14",
+          "time": "10:45",
+          "starts_at": "2026-12-14T10:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214641",
+          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "7 salė",
+          "date": "2026-12-14",
+          "time": "13:50",
+          "starts_at": "2026-12-14T13:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427264",
+          "movie_url": "https://www.apollokinas.lt/event/5413"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "15:30",
+          "starts_at": "2026-12-14T15:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a35d4955-6ebd-4003-862b-3ab6cdfe860b",
+          "movie_url": "https://skalvija.lt/filmas/laukinis-arklys-devyni/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "20:40",
+          "starts_at": "2026-12-14T20:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=b0536caf-6feb-4077-ace9-dd7571a2b1ac&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-14",
+          "time": "20:45",
+          "starts_at": "2026-12-14T20:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214645",
+          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "7 salė",
+          "date": "2026-12-14",
+          "time": "21:15",
+          "starts_at": "2026-12-14T21:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427265",
+          "movie_url": "https://www.apollokinas.lt/event/5413"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "8 salė",
+          "date": "2026-12-15",
+          "time": "17:30",
+          "starts_at": "2026-12-15T17:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427418",
+          "movie_url": "https://www.apollokinas.lt/event/5413"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "20:40",
+          "starts_at": "2026-12-15T20:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=56b96254-be7b-4da7-9309-518da58237b3&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-15",
+          "time": "20:45",
+          "starts_at": "2026-12-15T20:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214676",
+          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "7 salė",
+          "date": "2026-12-16",
+          "time": "13:50",
+          "starts_at": "2026-12-16T13:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427397",
+          "movie_url": "https://www.apollokinas.lt/event/5413"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-16",
+          "time": "20:45",
+          "starts_at": "2026-12-16T20:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214710",
+          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "7 salė",
+          "date": "2026-12-16",
+          "time": "21:15",
+          "starts_at": "2026-12-16T21:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427398",
+          "movie_url": "https://www.apollokinas.lt/event/5413"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-16",
+          "time": "21:30",
+          "starts_at": "2026-12-16T21:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=0b2c58f0-2a5b-4494-8ead-9e999db19577&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-17",
+          "time": "10:45",
+          "starts_at": "2026-12-17T10:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214732",
+          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "8 salė",
+          "date": "2026-12-17",
+          "time": "17:30",
+          "starts_at": "2026-12-17T17:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427430",
+          "movie_url": "https://www.apollokinas.lt/event/5413"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-17",
+          "time": "18:15",
+          "starts_at": "2026-12-17T18:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4447/214735",
+          "movie_url": "https://vuekinas.lt/filmai/laukinis-arklys-devyni-wild-horse-nine"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-27",
+          "time": "13:10",
+          "starts_at": "2026-12-27T13:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a36b4645-70cf-4bbc-aa9f-62e3868ade4a",
+          "movie_url": "https://skalvija.lt/filmas/laukinis-arklys-devyni/"
+        }
+      ]
+    },
+    {
       "id": "camembert",
       "title": "Šeimyniniai žaidimai",
       "original_title": "Camembert",
@@ -14316,7 +14270,7 @@
     },
     {
       "id": "shaun-the-sheep-the-beast-of-mossy-bottom",
-      "title": "Aviukas Šonas ir baimės pilnos kelnės",
+      "title": "Shaun the Sheep: The Beast of Mossy Bottom",
       "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
       "year": 2026,
       "duration_minutes": 80,
@@ -14582,7 +14536,7 @@
     },
     {
       "id": "asterix-the-kingdom-of-nubia",
-      "title": "RC kino premjera: Asteriksas: Nubijos karalystė",
+      "title": "Asterix: The Kingdom of Nubia",
       "original_title": "Asterix: The Kingdom of Nubia",
       "year": 2026,
       "duration_minutes": 86,
@@ -15045,7 +14999,7 @@
     },
     {
       "id": "dune-part-three",
-      "title": "Kopa: Trečia dalis",
+      "title": "Kopa. Trečia dalis",
       "original_title": "Dune: Part Three",
       "year": 2026,
       "duration_minutes": 150,
