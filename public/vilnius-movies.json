@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11T12:54:56+02:00",
+  "updated_at": "2026-12-11T13:29:11+02:00",
   "timezone": "Europe/Vilnius",
   "date_from": "2026-12-11",
   "date_to": "2027-01-01",
   "horizon_days": 21,
   "stats": {
     "total_movies": 70,
-    "total_showtimes": 1196,
+    "total_showtimes": 1213,
     "cinemas": {
       "Forum Cinemas Vingis": {
         "source": "forum",
@@ -17,21 +17,21 @@
       "Apollo Kinas Akropolis": {
         "source": "apollo",
         "movies": 25,
-        "showtimes": 292,
+        "showtimes": 290,
         "status": "ok",
         "cached_at": "2026-12-10T15:50:24+02:00"
       },
       "Apollo Kinas Vilnius Outlet": {
         "source": "apollo",
         "movies": 22,
-        "showtimes": 219,
+        "showtimes": 218,
         "status": "ok",
         "cached_at": "2026-12-10T15:50:24+02:00"
       },
       "Vue Vilnius Ozas": {
         "source": "vue",
         "movies": 13,
-        "showtimes": 258,
+        "showtimes": 278,
         "status": "ok"
       },
       "Skalvija": {
@@ -60,7 +60,7 @@
       "cinema": "Apollo Kinas (Akropolis & Vilnius Outlet)",
       "level": "warning",
       "message": "сайты закрыты для GitHub Actions (apollokinas.lt — Apollo Kinas Akropolis: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1019&dt=11.12.2026&nrOfDays=22); Apollo Kinas Vilnius Outlet: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1024&dt=11.12.2026&nrOfDays=22); cinema.lt — HTTP 403 Forbidden (https://cinema.lt/kino-teatro-apollo-kinas-akropolyje-repertuaras)). Показано расписание из кэша от 2026-12-10T15:50:24+02:00 (источник: apollokinas.lt).",
-      "timestamp": "2026-12-11T12:54:55+02:00"
+      "timestamp": "2026-12-11T13:29:11+02:00"
     }
   ],
   "movies": [
@@ -1549,2129 +1549,6 @@
       ]
     },
     {
-      "id": "focker-in-law",
-      "title": "Jaunojo uošvio išbandymas",
-      "original_title": "Focker In-Law",
-      "year": 2026,
-      "duration_minutes": 105,
-      "age_rating": "N-13",
-      "genres": [
-        "Comedy",
-        "komedija"
-      ],
-      "poster_url": "https://medstore.forumcinemas.lt/JaunojoUosvioIsbandymas1000x1481.jpg",
-      "cinemas": [
-        "Apollo Kinas Vilnius Outlet",
-        "Vue Vilnius Ozas",
-        "Apollo Kinas Akropolis",
-        "Forum Cinemas Vingis"
-      ],
-      "languages": [
-        "EN"
-      ],
-      "showtimes": [
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "4 salė",
-          "date": "2026-12-11",
-          "time": "13:10",
-          "starts_at": "2026-12-11T13:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427023",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-11",
-          "time": "13:30",
-          "starts_at": "2026-12-11T13:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214546",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-11",
-          "time": "16:00",
-          "starts_at": "2026-12-11T16:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427217",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-11",
-          "time": "16:10",
-          "starts_at": "2026-12-11T16:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=34369ce3-235a-4478-932a-348f0653a199&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-11",
-          "time": "16:20",
-          "starts_at": "2026-12-11T16:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427036",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-11",
-          "time": "18:40",
-          "starts_at": "2026-12-11T18:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427218",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-11",
-          "time": "18:40",
-          "starts_at": "2026-12-11T18:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=43290b0e-ffd3-4598-8ff9-a5d88408a967&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "1 salė",
-          "date": "2026-12-11",
-          "time": "18:45",
-          "starts_at": "2026-12-11T18:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214522",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-11",
-          "time": "18:50",
-          "starts_at": "2026-12-11T18:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427035",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "1 salė",
-          "date": "2026-12-11",
-          "time": "21:15",
-          "starts_at": "2026-12-11T21:15:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214523",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-11",
-          "time": "21:20",
-          "starts_at": "2026-12-11T21:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=9083904b-9842-4aa6-97cd-094c9c7a607d&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "1 Elektrum salė",
-          "date": "2026-12-11",
-          "time": "21:40",
-          "starts_at": "2026-12-11T21:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427007",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "4 salė",
-          "date": "2026-12-11",
-          "time": "21:45",
-          "starts_at": "2026-12-11T21:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427338",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-12",
-          "time": "10:50",
-          "starts_at": "2026-12-12T10:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427542",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "7 salė",
-          "date": "2026-12-12",
-          "time": "11:20",
-          "starts_at": "2026-12-12T11:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/426992",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "4 salė",
-          "date": "2026-12-12",
-          "time": "13:10",
-          "starts_at": "2026-12-12T13:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427498",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-12",
-          "time": "13:30",
-          "starts_at": "2026-12-12T13:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214578",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-12",
-          "time": "13:40",
-          "starts_at": "2026-12-12T13:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=d80e5496-83d7-46be-965d-2a1d8939eb7a&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-12",
-          "time": "16:00",
-          "starts_at": "2026-12-12T16:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/426984",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-12",
-          "time": "16:10",
-          "starts_at": "2026-12-12T16:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=6738f7bd-50c3-442e-b518-910b622540f1&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-12",
-          "time": "16:20",
-          "starts_at": "2026-12-12T16:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427543",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-12",
-          "time": "18:35",
-          "starts_at": "2026-12-12T18:35:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=fdf11640-235f-4077-b06e-718913b90a97&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-12",
-          "time": "18:40",
-          "starts_at": "2026-12-12T18:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/426983",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "1 salė",
-          "date": "2026-12-12",
-          "time": "18:45",
-          "starts_at": "2026-12-12T18:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214554",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "1 salė",
-          "date": "2026-12-12",
-          "time": "21:15",
-          "starts_at": "2026-12-12T21:15:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214555",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-12",
-          "time": "21:20",
-          "starts_at": "2026-12-12T21:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=9270cc67-bb30-4f8e-b19d-9a4fde8cd86f&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "1 Elektrum salė",
-          "date": "2026-12-12",
-          "time": "21:40",
-          "starts_at": "2026-12-12T21:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427436",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "1 salė",
-          "date": "2026-12-12",
-          "time": "21:45",
-          "starts_at": "2026-12-12T21:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/426979",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "7 salė",
-          "date": "2026-12-13",
-          "time": "11:20",
-          "starts_at": "2026-12-13T11:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427256",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-13",
-          "time": "13:30",
-          "starts_at": "2026-12-13T13:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214610",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-13",
-          "time": "13:40",
-          "starts_at": "2026-12-13T13:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=90d564d0-0fd1-4736-befd-20c9f86a7386&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-13",
-          "time": "16:00",
-          "starts_at": "2026-12-13T16:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427222",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-13",
-          "time": "16:10",
-          "starts_at": "2026-12-13T16:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=9547434a-a9e5-456d-931b-b0c381273d27&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-13",
-          "time": "16:20",
-          "starts_at": "2026-12-13T16:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427547",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-13",
-          "time": "18:35",
-          "starts_at": "2026-12-13T18:35:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=681597af-dd55-46dd-9e1c-995be03dd180&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-13",
-          "time": "18:40",
-          "starts_at": "2026-12-13T18:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427223",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "1 salė",
-          "date": "2026-12-13",
-          "time": "18:45",
-          "starts_at": "2026-12-13T18:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214586",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-13",
-          "time": "18:50",
-          "starts_at": "2026-12-13T18:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427548",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "1 salė",
-          "date": "2026-12-13",
-          "time": "21:15",
-          "starts_at": "2026-12-13T21:15:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214587",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-13",
-          "time": "21:20",
-          "starts_at": "2026-12-13T21:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=72bb2ff8-a4a1-4490-a416-d688bf8c6572&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "1 Elektrum salė",
-          "date": "2026-12-13",
-          "time": "21:40",
-          "starts_at": "2026-12-13T21:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427440",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "1 salė",
-          "date": "2026-12-13",
-          "time": "21:45",
-          "starts_at": "2026-12-13T21:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427158",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-14",
-          "time": "13:30",
-          "starts_at": "2026-12-14T13:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214642",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-14",
-          "time": "16:00",
-          "starts_at": "2026-12-14T16:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427227",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-14",
-          "time": "16:10",
-          "starts_at": "2026-12-14T16:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=65c17818-fdad-42c6-a43e-28166b7886c4&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-14",
-          "time": "16:20",
-          "starts_at": "2026-12-14T16:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427553",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-14",
-          "time": "18:40",
-          "starts_at": "2026-12-14T18:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427228",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-14",
-          "time": "18:40",
-          "starts_at": "2026-12-14T18:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=67661e00-215e-46de-a9e9-29142defc031&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "1 salė",
-          "date": "2026-12-14",
-          "time": "18:45",
-          "starts_at": "2026-12-14T18:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214618",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-14",
-          "time": "18:50",
-          "starts_at": "2026-12-14T18:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427554",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "1 salė",
-          "date": "2026-12-14",
-          "time": "21:15",
-          "starts_at": "2026-12-14T21:15:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214619",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-14",
-          "time": "21:20",
-          "starts_at": "2026-12-14T21:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=4d7a1892-45fb-423f-9acb-491e9b8fcb3c&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "1 Elektrum salė",
-          "date": "2026-12-14",
-          "time": "21:40",
-          "starts_at": "2026-12-14T21:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427444",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "1 salė",
-          "date": "2026-12-14",
-          "time": "21:45",
-          "starts_at": "2026-12-14T21:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427162",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "4 salė",
-          "date": "2026-12-15",
-          "time": "13:10",
-          "starts_at": "2026-12-15T13:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427515",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-15",
-          "time": "13:30",
-          "starts_at": "2026-12-15T13:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214673",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-15",
-          "time": "16:00",
-          "starts_at": "2026-12-15T16:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427360",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-15",
-          "time": "16:10",
-          "starts_at": "2026-12-15T16:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=147d3ee5-677a-4443-b5ce-1d57376f7313&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-15",
-          "time": "16:20",
-          "starts_at": "2026-12-15T16:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427561",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-15",
-          "time": "18:40",
-          "starts_at": "2026-12-15T18:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=8bcd4082-1fc7-4a08-9313-acd86923a5bd&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-15",
-          "time": "18:50",
-          "starts_at": "2026-12-15T18:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427562",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-15",
-          "time": "21:20",
-          "starts_at": "2026-12-15T21:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=a8910fd0-496e-4e69-872f-d6c3be856361&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "1 salė",
-          "date": "2026-12-15",
-          "time": "21:30",
-          "starts_at": "2026-12-15T21:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427295",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "1 Elektrum salė",
-          "date": "2026-12-15",
-          "time": "21:50",
-          "starts_at": "2026-12-15T21:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427449",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "5 salė",
-          "date": "2026-12-15",
-          "time": "22:00",
-          "starts_at": "2026-12-15T22:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214679",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "7 salė",
-          "date": "2026-12-16",
-          "time": "11:20",
-          "starts_at": "2026-12-16T11:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427399",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-16",
-          "time": "11:50",
-          "starts_at": "2026-12-16T11:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427607",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-16",
-          "time": "13:30",
-          "starts_at": "2026-12-16T13:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214707",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-16",
-          "time": "16:00",
-          "starts_at": "2026-12-16T16:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427365",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-16",
-          "time": "16:10",
-          "starts_at": "2026-12-16T16:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=389f238f-c5c5-4dc0-8768-7e8daae70314&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-16",
-          "time": "17:10",
-          "starts_at": "2026-12-16T17:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427608",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-16",
-          "time": "18:40",
-          "starts_at": "2026-12-16T18:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427366",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-16",
-          "time": "18:40",
-          "starts_at": "2026-12-16T18:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=528410e3-823d-43b4-a573-c4ee0d5978ee&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-16",
-          "time": "21:20",
-          "starts_at": "2026-12-16T21:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=1f7498d9-09a5-4af8-8ca0-147b61329f67&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "1 salė",
-          "date": "2026-12-16",
-          "time": "21:30",
-          "starts_at": "2026-12-16T21:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427299",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "5 salė",
-          "date": "2026-12-16",
-          "time": "22:00",
-          "starts_at": "2026-12-16T22:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214701",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-17",
-          "time": "13:15",
-          "starts_at": "2026-12-17T13:15:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214733",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-17",
-          "time": "15:30",
-          "starts_at": "2026-12-17T15:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427611",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-17",
-          "time": "16:00",
-          "starts_at": "2026-12-17T16:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427370",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-17",
-          "time": "16:10",
-          "starts_at": "2026-12-17T16:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=d7686355-2834-483a-b947-4c07f0ed1abe&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-17",
-          "time": "18:40",
-          "starts_at": "2026-12-17T18:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427371",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-17",
-          "time": "18:40",
-          "starts_at": "2026-12-17T18:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=fce22425-9223-4c84-89ad-7449c30fa067&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-17",
-          "time": "21:20",
-          "starts_at": "2026-12-17T21:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=2bc5b326-0fdb-4caa-ab72-b67115432593&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "2 salė",
-          "date": "2026-12-17",
-          "time": "21:45",
-          "starts_at": "2026-12-17T21:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427303",
-          "movie_url": "https://www.apollokinas.lt/event/5440"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "5 salė",
-          "date": "2026-12-17",
-          "time": "21:45",
-          "starts_at": "2026-12-17T21:45:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214728",
-          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
-        }
-      ]
-    },
-    {
-      "id": "kaledu-nelaukiant",
-      "title": "Kalėdų nelaukiant",
-      "original_title": "Kalėdų nelaukiant",
-      "year": 2026,
-      "duration_minutes": 82,
-      "age_rating": "N-7",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "komedija"
-      ],
-      "poster_url": "https://medstore.forumcinemas.lt/KN1000x1481(4).jpg ",
-      "cinemas": [
-        "Apollo Kinas Akropolis",
-        "Forum Cinemas Vingis",
-        "Vue Vilnius Ozas",
-        "Apollo Kinas Vilnius Outlet"
-      ],
-      "languages": [
-        "LT"
-      ],
-      "showtimes": [
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-11",
-          "time": "13:10",
-          "starts_at": "2026-12-11T13:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427181",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-11",
-          "time": "16:00",
-          "starts_at": "2026-12-11T16:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=eea5facd-9ca1-40a2-8831-0e8ca543a06f&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "7 salė",
-          "date": "2026-12-11",
-          "time": "16:40",
-          "starts_at": "2026-12-11T16:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427253",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-11",
-          "time": "18:45",
-          "starts_at": "2026-12-11T18:45:00+02:00",
-          "format": "2D",
-          "language": null,
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214548",
-          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-11",
-          "time": "18:50",
-          "starts_at": "2026-12-11T18:50:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=53bc3d5f-2da8-42f1-a374-ae56b6b14036&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "4 salė",
-          "date": "2026-12-11",
-          "time": "21:45",
-          "starts_at": "2026-12-11T21:45:00+02:00",
-          "format": "2D",
-          "language": null,
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214745",
-          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-12",
-          "time": "11:10",
-          "starts_at": "2026-12-12T11:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/426986",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-12",
-          "time": "11:20",
-          "starts_at": "2026-12-12T11:20:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=025bc436-1441-4c8f-aa46-51b5e0807545&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-12",
-          "time": "12:45",
-          "starts_at": "2026-12-12T12:45:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427523",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-12",
-          "time": "13:10",
-          "starts_at": "2026-12-12T13:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427048",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-12",
-          "time": "16:00",
-          "starts_at": "2026-12-12T16:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=1fe337f8-7da0-4309-83f9-bfee6050d889&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "7 salė",
-          "date": "2026-12-12",
-          "time": "16:40",
-          "starts_at": "2026-12-12T16:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/426999",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-12",
-          "time": "18:45",
-          "starts_at": "2026-12-12T18:45:00+02:00",
-          "format": "2D",
-          "language": null,
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214580",
-          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-12",
-          "time": "18:50",
-          "starts_at": "2026-12-12T18:50:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427546",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-12",
-          "time": "18:50",
-          "starts_at": "2026-12-12T18:50:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=540c0f61-a0f4-4a92-b2ce-a293ead09765&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-12",
-          "time": "21:00",
-          "starts_at": "2026-12-12T21:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=4a940fbe-3706-4a0a-9d31-3df39ad15949&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "4 salė",
-          "date": "2026-12-12",
-          "time": "21:45",
-          "starts_at": "2026-12-12T21:45:00+02:00",
-          "format": "2D",
-          "language": null,
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214749",
-          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-13",
-          "time": "10:15",
-          "starts_at": "2026-12-13T10:15:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427527",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-13",
-          "time": "11:10",
-          "starts_at": "2026-12-13T11:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427225",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-13",
-          "time": "12:30",
-          "starts_at": "2026-12-13T12:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427528",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-13",
-          "time": "13:10",
-          "starts_at": "2026-12-13T13:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427187",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-13",
-          "time": "16:40",
-          "starts_at": "2026-12-13T16:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=5beb848e-bcf0-4e99-9532-f37fa4ff38d7&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-13",
-          "time": "18:45",
-          "starts_at": "2026-12-13T18:45:00+02:00",
-          "format": "2D",
-          "language": null,
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214612",
-          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-13",
-          "time": "18:50",
-          "starts_at": "2026-12-13T18:50:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=e3fdba78-ab3c-4e01-957e-ca85abc22d83&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "4 salė",
-          "date": "2026-12-13",
-          "time": "21:45",
-          "starts_at": "2026-12-13T21:45:00+02:00",
-          "format": "2D",
-          "language": null,
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214753",
-          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-14",
-          "time": "12:30",
-          "starts_at": "2026-12-14T12:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427533",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-14",
-          "time": "13:10",
-          "starts_at": "2026-12-14T13:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427193",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-14",
-          "time": "16:00",
-          "starts_at": "2026-12-14T16:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=f11ee01e-9a8f-4619-9239-6b2f08ca81d9&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-14",
-          "time": "18:45",
-          "starts_at": "2026-12-14T18:45:00+02:00",
-          "format": "2D",
-          "language": null,
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214644",
-          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-14",
-          "time": "18:50",
-          "starts_at": "2026-12-14T18:50:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=2ec121d6-d93a-47e6-8893-91c676af0589&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "4 salė",
-          "date": "2026-12-14",
-          "time": "21:45",
-          "starts_at": "2026-12-14T21:45:00+02:00",
-          "format": "2D",
-          "language": null,
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214754",
-          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-15",
-          "time": "11:10",
-          "starts_at": "2026-12-15T11:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427363",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-15",
-          "time": "12:30",
-          "starts_at": "2026-12-15T12:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427539",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-15",
-          "time": "13:10",
-          "starts_at": "2026-12-15T13:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427322",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-15",
-          "time": "16:00",
-          "starts_at": "2026-12-15T16:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=a0a3c6f2-bb0c-4197-b064-b08acf5f2c69&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "7 salė",
-          "date": "2026-12-15",
-          "time": "16:40",
-          "starts_at": "2026-12-15T16:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427396",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-15",
-          "time": "18:45",
-          "starts_at": "2026-12-15T18:45:00+02:00",
-          "format": "2D",
-          "language": null,
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214675",
-          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-15",
-          "time": "18:50",
-          "starts_at": "2026-12-15T18:50:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=ab89c449-f34e-4a66-8683-aad3a644ce4e&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-15",
-          "time": "21:00",
-          "starts_at": "2026-12-15T21:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=7381e468-ee82-44fb-a0c5-e93a835f5793&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "4 salė",
-          "date": "2026-12-16",
-          "time": "10:30",
-          "starts_at": "2026-12-16T10:30:00+02:00",
-          "format": "2D",
-          "language": null,
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214693",
-          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-16",
-          "time": "11:10",
-          "starts_at": "2026-12-16T11:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427368",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-16",
-          "time": "12:00",
-          "starts_at": "2026-12-16T12:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/426905",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-16",
-          "time": "13:10",
-          "starts_at": "2026-12-16T13:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427328",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-16",
-          "time": "16:00",
-          "starts_at": "2026-12-16T16:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=b8fc8b50-0367-4c79-96eb-1d21edff7863&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "7 salė",
-          "date": "2026-12-16",
-          "time": "18:45",
-          "starts_at": "2026-12-16T18:45:00+02:00",
-          "format": "2D",
-          "language": null,
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214709",
-          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-16",
-          "time": "18:50",
-          "starts_at": "2026-12-16T18:50:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=2af29b15-8a78-4cc4-a56d-344cb9cae9ac&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-17",
-          "time": "11:10",
-          "starts_at": "2026-12-17T11:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427373",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-17",
-          "time": "13:10",
-          "starts_at": "2026-12-17T13:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427334",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-17",
-          "time": "16:00",
-          "starts_at": "2026-12-17T16:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=53bdcd73-ac65-41f8-9f00-e6a08d310d9c&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-17",
-          "time": "18:50",
-          "starts_at": "2026-12-17T18:50:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=20890d51-6b2c-49a0-aed4-11f4b98b1b79&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "8 salė",
-          "date": "2026-12-18",
-          "time": "10:10",
-          "starts_at": "2026-12-18T10:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/426240",
-          "movie_url": "https://www.apollokinas.lt/event/5546"
-        }
-      ]
-    },
-    {
       "id": "the-odyssey",
       "title": "Odisėja",
       "original_title": "The Odyssey",
@@ -3939,9 +1816,9 @@
       ],
       "poster_url": "https://medstore.forumcinemas.lt/Ebenezer1000x1481(Custom).jpg",
       "cinemas": [
-        "Apollo Kinas Akropolis",
         "Forum Cinemas Vingis",
         "Apollo Kinas Vilnius Outlet",
+        "Apollo Kinas Akropolis",
         "Vue Vilnius Ozas",
         "Pasaka Senamiestis"
       ],
@@ -3949,22 +1826,6 @@
         "EN"
       ],
       "showtimes": [
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-11",
-          "time": "13:20",
-          "starts_at": "2026-12-11T13:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/427219",
-          "movie_url": "https://www.apollokinas.lt/event/5514"
-        },
         {
           "cinema": "Forum Cinemas Vingis",
           "cinema_group": "forum",
@@ -5943,6 +3804,1374 @@
           "is_dubbed_lt": true,
           "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a353539d-9c5a-4a31-84d8-e3cfac7818d4",
           "movie_url": "https://skalvija.lt/filmas/kaledu-senelio-dirbtuves/"
+        }
+      ]
+    },
+    {
+      "id": "focker-in-law",
+      "title": "Jaunojo uošvio išbandymas",
+      "original_title": "Focker In-Law",
+      "year": 2026,
+      "duration_minutes": 105,
+      "age_rating": "N-13",
+      "genres": [
+        "Comedy",
+        "komedija"
+      ],
+      "poster_url": "https://medstore.forumcinemas.lt/JaunojoUosvioIsbandymas1000x1481.jpg",
+      "cinemas": [
+        "Vue Vilnius Ozas",
+        "Apollo Kinas Akropolis",
+        "Forum Cinemas Vingis",
+        "Apollo Kinas Vilnius Outlet"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-11",
+          "time": "13:30",
+          "starts_at": "2026-12-11T13:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214546",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-11",
+          "time": "16:00",
+          "starts_at": "2026-12-11T16:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427217",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "16:10",
+          "starts_at": "2026-12-11T16:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=34369ce3-235a-4478-932a-348f0653a199&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-11",
+          "time": "16:20",
+          "starts_at": "2026-12-11T16:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427036",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-11",
+          "time": "18:40",
+          "starts_at": "2026-12-11T18:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427218",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "18:40",
+          "starts_at": "2026-12-11T18:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=43290b0e-ffd3-4598-8ff9-a5d88408a967&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "1 salė",
+          "date": "2026-12-11",
+          "time": "18:45",
+          "starts_at": "2026-12-11T18:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214522",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-11",
+          "time": "18:50",
+          "starts_at": "2026-12-11T18:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427035",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "1 salė",
+          "date": "2026-12-11",
+          "time": "21:15",
+          "starts_at": "2026-12-11T21:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214523",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "21:20",
+          "starts_at": "2026-12-11T21:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=9083904b-9842-4aa6-97cd-094c9c7a607d&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "1 Elektrum salė",
+          "date": "2026-12-11",
+          "time": "21:40",
+          "starts_at": "2026-12-11T21:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427007",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "4 salė",
+          "date": "2026-12-11",
+          "time": "21:45",
+          "starts_at": "2026-12-11T21:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427338",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-12",
+          "time": "10:50",
+          "starts_at": "2026-12-12T10:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427542",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "7 salė",
+          "date": "2026-12-12",
+          "time": "11:20",
+          "starts_at": "2026-12-12T11:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/426992",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "4 salė",
+          "date": "2026-12-12",
+          "time": "13:10",
+          "starts_at": "2026-12-12T13:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427498",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-12",
+          "time": "13:30",
+          "starts_at": "2026-12-12T13:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214578",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "13:40",
+          "starts_at": "2026-12-12T13:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=d80e5496-83d7-46be-965d-2a1d8939eb7a&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-12",
+          "time": "16:00",
+          "starts_at": "2026-12-12T16:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/426984",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "16:10",
+          "starts_at": "2026-12-12T16:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=6738f7bd-50c3-442e-b518-910b622540f1&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-12",
+          "time": "16:20",
+          "starts_at": "2026-12-12T16:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427543",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "18:35",
+          "starts_at": "2026-12-12T18:35:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=fdf11640-235f-4077-b06e-718913b90a97&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-12",
+          "time": "18:40",
+          "starts_at": "2026-12-12T18:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/426983",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "1 salė",
+          "date": "2026-12-12",
+          "time": "18:45",
+          "starts_at": "2026-12-12T18:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214554",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "1 salė",
+          "date": "2026-12-12",
+          "time": "21:15",
+          "starts_at": "2026-12-12T21:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214555",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "21:20",
+          "starts_at": "2026-12-12T21:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=9270cc67-bb30-4f8e-b19d-9a4fde8cd86f&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "1 Elektrum salė",
+          "date": "2026-12-12",
+          "time": "21:40",
+          "starts_at": "2026-12-12T21:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427436",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "1 salė",
+          "date": "2026-12-12",
+          "time": "21:45",
+          "starts_at": "2026-12-12T21:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/426979",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "7 salė",
+          "date": "2026-12-13",
+          "time": "11:20",
+          "starts_at": "2026-12-13T11:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427256",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-13",
+          "time": "13:30",
+          "starts_at": "2026-12-13T13:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214610",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "13:40",
+          "starts_at": "2026-12-13T13:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=90d564d0-0fd1-4736-befd-20c9f86a7386&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-13",
+          "time": "16:00",
+          "starts_at": "2026-12-13T16:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427222",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "16:10",
+          "starts_at": "2026-12-13T16:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=9547434a-a9e5-456d-931b-b0c381273d27&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-13",
+          "time": "16:20",
+          "starts_at": "2026-12-13T16:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427547",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "18:35",
+          "starts_at": "2026-12-13T18:35:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=681597af-dd55-46dd-9e1c-995be03dd180&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-13",
+          "time": "18:40",
+          "starts_at": "2026-12-13T18:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427223",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "1 salė",
+          "date": "2026-12-13",
+          "time": "18:45",
+          "starts_at": "2026-12-13T18:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214586",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-13",
+          "time": "18:50",
+          "starts_at": "2026-12-13T18:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427548",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "1 salė",
+          "date": "2026-12-13",
+          "time": "21:15",
+          "starts_at": "2026-12-13T21:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214587",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "21:20",
+          "starts_at": "2026-12-13T21:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=72bb2ff8-a4a1-4490-a416-d688bf8c6572&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "1 Elektrum salė",
+          "date": "2026-12-13",
+          "time": "21:40",
+          "starts_at": "2026-12-13T21:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427440",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "1 salė",
+          "date": "2026-12-13",
+          "time": "21:45",
+          "starts_at": "2026-12-13T21:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427158",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-14",
+          "time": "13:30",
+          "starts_at": "2026-12-14T13:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214642",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-14",
+          "time": "16:00",
+          "starts_at": "2026-12-14T16:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427227",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "16:10",
+          "starts_at": "2026-12-14T16:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=65c17818-fdad-42c6-a43e-28166b7886c4&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-14",
+          "time": "16:20",
+          "starts_at": "2026-12-14T16:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427553",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-14",
+          "time": "18:40",
+          "starts_at": "2026-12-14T18:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427228",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "18:40",
+          "starts_at": "2026-12-14T18:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=67661e00-215e-46de-a9e9-29142defc031&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "1 salė",
+          "date": "2026-12-14",
+          "time": "18:45",
+          "starts_at": "2026-12-14T18:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214618",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-14",
+          "time": "18:50",
+          "starts_at": "2026-12-14T18:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427554",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "1 salė",
+          "date": "2026-12-14",
+          "time": "21:15",
+          "starts_at": "2026-12-14T21:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214619",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "21:20",
+          "starts_at": "2026-12-14T21:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=4d7a1892-45fb-423f-9acb-491e9b8fcb3c&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "1 Elektrum salė",
+          "date": "2026-12-14",
+          "time": "21:40",
+          "starts_at": "2026-12-14T21:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427444",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "1 salė",
+          "date": "2026-12-14",
+          "time": "21:45",
+          "starts_at": "2026-12-14T21:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427162",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "4 salė",
+          "date": "2026-12-15",
+          "time": "13:10",
+          "starts_at": "2026-12-15T13:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427515",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-15",
+          "time": "13:30",
+          "starts_at": "2026-12-15T13:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214673",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-15",
+          "time": "16:00",
+          "starts_at": "2026-12-15T16:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427360",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "16:10",
+          "starts_at": "2026-12-15T16:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=147d3ee5-677a-4443-b5ce-1d57376f7313&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-15",
+          "time": "16:20",
+          "starts_at": "2026-12-15T16:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427561",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "18:40",
+          "starts_at": "2026-12-15T18:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=8bcd4082-1fc7-4a08-9313-acd86923a5bd&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-15",
+          "time": "18:50",
+          "starts_at": "2026-12-15T18:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427562",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "21:20",
+          "starts_at": "2026-12-15T21:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=a8910fd0-496e-4e69-872f-d6c3be856361&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "1 salė",
+          "date": "2026-12-15",
+          "time": "21:30",
+          "starts_at": "2026-12-15T21:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427295",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "1 Elektrum salė",
+          "date": "2026-12-15",
+          "time": "21:50",
+          "starts_at": "2026-12-15T21:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427449",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "5 salė",
+          "date": "2026-12-15",
+          "time": "22:00",
+          "starts_at": "2026-12-15T22:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214679",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "7 salė",
+          "date": "2026-12-16",
+          "time": "11:20",
+          "starts_at": "2026-12-16T11:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427399",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-16",
+          "time": "11:50",
+          "starts_at": "2026-12-16T11:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427607",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-16",
+          "time": "13:30",
+          "starts_at": "2026-12-16T13:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214707",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-16",
+          "time": "16:00",
+          "starts_at": "2026-12-16T16:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427365",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-16",
+          "time": "16:10",
+          "starts_at": "2026-12-16T16:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=389f238f-c5c5-4dc0-8768-7e8daae70314&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-16",
+          "time": "17:10",
+          "starts_at": "2026-12-16T17:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427608",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-16",
+          "time": "18:40",
+          "starts_at": "2026-12-16T18:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427366",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-16",
+          "time": "18:40",
+          "starts_at": "2026-12-16T18:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=528410e3-823d-43b4-a573-c4ee0d5978ee&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-16",
+          "time": "21:20",
+          "starts_at": "2026-12-16T21:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=1f7498d9-09a5-4af8-8ca0-147b61329f67&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "1 salė",
+          "date": "2026-12-16",
+          "time": "21:30",
+          "starts_at": "2026-12-16T21:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427299",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "5 salė",
+          "date": "2026-12-16",
+          "time": "22:00",
+          "starts_at": "2026-12-16T22:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214701",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-17",
+          "time": "13:15",
+          "starts_at": "2026-12-17T13:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214733",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-17",
+          "time": "15:30",
+          "starts_at": "2026-12-17T15:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427611",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-17",
+          "time": "16:00",
+          "starts_at": "2026-12-17T16:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427370",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "16:10",
+          "starts_at": "2026-12-17T16:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=d7686355-2834-483a-b947-4c07f0ed1abe&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-17",
+          "time": "18:40",
+          "starts_at": "2026-12-17T18:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427371",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "18:40",
+          "starts_at": "2026-12-17T18:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=fce22425-9223-4c84-89ad-7449c30fa067&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "21:20",
+          "starts_at": "2026-12-17T21:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=2bc5b326-0fdb-4caa-ab72-b67115432593&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/focker-in-law/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "2 salė",
+          "date": "2026-12-17",
+          "time": "21:45",
+          "starts_at": "2026-12-17T21:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427303",
+          "movie_url": "https://www.apollokinas.lt/event/5440"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "5 salė",
+          "date": "2026-12-17",
+          "time": "21:45",
+          "starts_at": "2026-12-17T21:45:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4314/214728",
+          "movie_url": "https://vuekinas.lt/filmai/jaunojo-uosvio-isbandymas-focker-in-law"
         }
       ]
     },
@@ -12814,6 +12043,731 @@
       ]
     },
     {
+      "id": "kaledu-nelaukiant",
+      "title": "Kalėdų nelaukiant",
+      "original_title": "Kalėdų nelaukiant",
+      "year": 2026,
+      "duration_minutes": 82,
+      "age_rating": "N-7",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "komedija"
+      ],
+      "poster_url": "https://medstore.forumcinemas.lt/KN1000x1481(4).jpg ",
+      "cinemas": [
+        "Forum Cinemas Vingis",
+        "Apollo Kinas Akropolis",
+        "Vue Vilnius Ozas",
+        "Apollo Kinas Vilnius Outlet"
+      ],
+      "languages": [
+        "LT"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "16:00",
+          "starts_at": "2026-12-11T16:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=eea5facd-9ca1-40a2-8831-0e8ca543a06f&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "7 salė",
+          "date": "2026-12-11",
+          "time": "16:40",
+          "starts_at": "2026-12-11T16:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427253",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-11",
+          "time": "18:45",
+          "starts_at": "2026-12-11T18:45:00+02:00",
+          "format": "2D",
+          "language": null,
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214548",
+          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-11",
+          "time": "18:50",
+          "starts_at": "2026-12-11T18:50:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=53bc3d5f-2da8-42f1-a374-ae56b6b14036&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "4 salė",
+          "date": "2026-12-11",
+          "time": "21:45",
+          "starts_at": "2026-12-11T21:45:00+02:00",
+          "format": "2D",
+          "language": null,
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214745",
+          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-12",
+          "time": "11:10",
+          "starts_at": "2026-12-12T11:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/426986",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "11:20",
+          "starts_at": "2026-12-12T11:20:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=025bc436-1441-4c8f-aa46-51b5e0807545&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-12",
+          "time": "12:45",
+          "starts_at": "2026-12-12T12:45:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427523",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-12",
+          "time": "13:10",
+          "starts_at": "2026-12-12T13:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427048",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "16:00",
+          "starts_at": "2026-12-12T16:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=1fe337f8-7da0-4309-83f9-bfee6050d889&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "7 salė",
+          "date": "2026-12-12",
+          "time": "16:40",
+          "starts_at": "2026-12-12T16:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/426999",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-12",
+          "time": "18:45",
+          "starts_at": "2026-12-12T18:45:00+02:00",
+          "format": "2D",
+          "language": null,
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214580",
+          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-12",
+          "time": "18:50",
+          "starts_at": "2026-12-12T18:50:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427546",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "18:50",
+          "starts_at": "2026-12-12T18:50:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=540c0f61-a0f4-4a92-b2ce-a293ead09765&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-12",
+          "time": "21:00",
+          "starts_at": "2026-12-12T21:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=4a940fbe-3706-4a0a-9d31-3df39ad15949&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "4 salė",
+          "date": "2026-12-12",
+          "time": "21:45",
+          "starts_at": "2026-12-12T21:45:00+02:00",
+          "format": "2D",
+          "language": null,
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214749",
+          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-13",
+          "time": "10:15",
+          "starts_at": "2026-12-13T10:15:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427527",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-13",
+          "time": "11:10",
+          "starts_at": "2026-12-13T11:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427225",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-13",
+          "time": "12:30",
+          "starts_at": "2026-12-13T12:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427528",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-13",
+          "time": "13:10",
+          "starts_at": "2026-12-13T13:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427187",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "16:40",
+          "starts_at": "2026-12-13T16:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=5beb848e-bcf0-4e99-9532-f37fa4ff38d7&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-13",
+          "time": "18:45",
+          "starts_at": "2026-12-13T18:45:00+02:00",
+          "format": "2D",
+          "language": null,
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214612",
+          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-13",
+          "time": "18:50",
+          "starts_at": "2026-12-13T18:50:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=e3fdba78-ab3c-4e01-957e-ca85abc22d83&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "4 salė",
+          "date": "2026-12-13",
+          "time": "21:45",
+          "starts_at": "2026-12-13T21:45:00+02:00",
+          "format": "2D",
+          "language": null,
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214753",
+          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-14",
+          "time": "12:30",
+          "starts_at": "2026-12-14T12:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427533",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-14",
+          "time": "13:10",
+          "starts_at": "2026-12-14T13:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427193",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "16:00",
+          "starts_at": "2026-12-14T16:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=f11ee01e-9a8f-4619-9239-6b2f08ca81d9&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-14",
+          "time": "18:45",
+          "starts_at": "2026-12-14T18:45:00+02:00",
+          "format": "2D",
+          "language": null,
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214644",
+          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-14",
+          "time": "18:50",
+          "starts_at": "2026-12-14T18:50:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=2ec121d6-d93a-47e6-8893-91c676af0589&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "4 salė",
+          "date": "2026-12-14",
+          "time": "21:45",
+          "starts_at": "2026-12-14T21:45:00+02:00",
+          "format": "2D",
+          "language": null,
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214754",
+          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-15",
+          "time": "11:10",
+          "starts_at": "2026-12-15T11:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427363",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-15",
+          "time": "12:30",
+          "starts_at": "2026-12-15T12:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427539",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-15",
+          "time": "13:10",
+          "starts_at": "2026-12-15T13:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427322",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "16:00",
+          "starts_at": "2026-12-15T16:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=a0a3c6f2-bb0c-4197-b064-b08acf5f2c69&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "7 salė",
+          "date": "2026-12-15",
+          "time": "16:40",
+          "starts_at": "2026-12-15T16:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427396",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-15",
+          "time": "18:45",
+          "starts_at": "2026-12-15T18:45:00+02:00",
+          "format": "2D",
+          "language": null,
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214675",
+          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "18:50",
+          "starts_at": "2026-12-15T18:50:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=ab89c449-f34e-4a66-8683-aad3a644ce4e&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-15",
+          "time": "21:00",
+          "starts_at": "2026-12-15T21:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=7381e468-ee82-44fb-a0c5-e93a835f5793&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "4 salė",
+          "date": "2026-12-16",
+          "time": "10:30",
+          "starts_at": "2026-12-16T10:30:00+02:00",
+          "format": "2D",
+          "language": null,
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214693",
+          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-16",
+          "time": "11:10",
+          "starts_at": "2026-12-16T11:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427368",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-16",
+          "time": "12:00",
+          "starts_at": "2026-12-16T12:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/426905",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-16",
+          "time": "13:10",
+          "starts_at": "2026-12-16T13:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427328",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-16",
+          "time": "16:00",
+          "starts_at": "2026-12-16T16:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=b8fc8b50-0367-4c79-96eb-1d21edff7863&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-16",
+          "time": "18:45",
+          "starts_at": "2026-12-16T18:45:00+02:00",
+          "format": "2D",
+          "language": null,
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4374/214709",
+          "movie_url": "https://vuekinas.lt/filmai/kaledu-nelaukiant"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-16",
+          "time": "18:50",
+          "starts_at": "2026-12-16T18:50:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=2af29b15-8a78-4cc4-a56d-344cb9cae9ac&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-17",
+          "time": "11:10",
+          "starts_at": "2026-12-17T11:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427373",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-17",
+          "time": "13:10",
+          "starts_at": "2026-12-17T13:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/427334",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "16:00",
+          "starts_at": "2026-12-17T16:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=53bdcd73-ac65-41f8-9f00-e6a08d310d9c&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-17",
+          "time": "18:50",
+          "starts_at": "2026-12-17T18:50:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=20890d51-6b2c-49a0-aed4-11f4b98b1b79&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/kaledu-nelaukiant/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "8 salė",
+          "date": "2026-12-18",
+          "time": "10:10",
+          "starts_at": "2026-12-18T10:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/426240",
+          "movie_url": "https://www.apollokinas.lt/event/5546"
+        }
+      ]
+    },
+    {
       "id": "club-kid",
       "title": "Klubo vaikis",
       "original_title": "Club Kid",
@@ -16318,6 +16272,20 @@
           "movie_url": "https://vuekinas.lt/filmai/kopa-trecia-dalis-dune-part-three"
         },
         {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "1 salė",
+          "date": "2026-12-21",
+          "time": "10:30",
+          "starts_at": "2026-12-21T10:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4292/214768",
+          "movie_url": "https://vuekinas.lt/filmai/kopa-trecia-dalis-dune-part-three"
+        },
+        {
           "cinema": "Forum Cinemas Vingis",
           "cinema_group": "forum",
           "auditorium": null,
@@ -16364,6 +16332,34 @@
           "is_dubbed_lt": false,
           "booking_url": "https://www.apollokinas.lt/websales/show/426947",
           "movie_url": "https://www.apollokinas.lt/event/5383"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "2 salė",
+          "date": "2026-12-21",
+          "time": "11:30",
+          "starts_at": "2026-12-21T11:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4292/214770",
+          "movie_url": "https://vuekinas.lt/filmai/kopa-trecia-dalis-dune-part-three"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "1 salė",
+          "date": "2026-12-21",
+          "time": "14:00",
+          "starts_at": "2026-12-21T14:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4292/214767",
+          "movie_url": "https://vuekinas.lt/filmai/kopa-trecia-dalis-dune-part-three"
         },
         {
           "cinema": "Forum Cinemas Vingis",
@@ -16414,6 +16410,62 @@
           "movie_url": "https://www.apollokinas.lt/event/5383"
         },
         {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "2 salė",
+          "date": "2026-12-21",
+          "time": "15:00",
+          "starts_at": "2026-12-21T15:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4292/214769",
+          "movie_url": "https://vuekinas.lt/filmai/kopa-trecia-dalis-dune-part-three"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-21",
+          "time": "16:00",
+          "starts_at": "2026-12-21T16:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4292/214772",
+          "movie_url": "https://vuekinas.lt/filmai/kopa-trecia-dalis-dune-part-three"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "4 salė",
+          "date": "2026-12-21",
+          "time": "17:00",
+          "starts_at": "2026-12-21T17:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4292/214764",
+          "movie_url": "https://vuekinas.lt/filmai/kopa-trecia-dalis-dune-part-three"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "1 salė",
+          "date": "2026-12-21",
+          "time": "17:30",
+          "starts_at": "2026-12-21T17:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4292/214050",
+          "movie_url": "https://vuekinas.lt/filmai/kopa-trecia-dalis-dune-part-three"
+        },
+        {
           "cinema": "Forum Cinemas Vingis",
           "cinema_group": "forum",
           "auditorium": null,
@@ -16462,6 +16514,48 @@
           "movie_url": "https://www.apollokinas.lt/event/5383"
         },
         {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "2 salė",
+          "date": "2026-12-21",
+          "time": "18:30",
+          "starts_at": "2026-12-21T18:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4292/214049",
+          "movie_url": "https://vuekinas.lt/filmai/kopa-trecia-dalis-dune-part-three"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "7 salė",
+          "date": "2026-12-21",
+          "time": "19:30",
+          "starts_at": "2026-12-21T19:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4292/214773",
+          "movie_url": "https://vuekinas.lt/filmai/kopa-trecia-dalis-dune-part-three"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "4 salė",
+          "date": "2026-12-21",
+          "time": "20:30",
+          "starts_at": "2026-12-21T20:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4292/214763",
+          "movie_url": "https://vuekinas.lt/filmai/kopa-trecia-dalis-dune-part-three"
+        },
+        {
           "cinema": "Forum Cinemas Vingis",
           "cinema_group": "forum",
           "auditorium": null,
@@ -16476,6 +16570,20 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=b5ea754b-3ded-4d62-9ed4-a7fd739119dc&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/dune-part-three/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "6 salė",
+          "date": "2026-12-21",
+          "time": "21:30",
+          "starts_at": "2026-12-21T21:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4292/214048",
+          "movie_url": "https://vuekinas.lt/filmai/kopa-trecia-dalis-dune-part-three"
         },
         {
           "cinema": "Apollo Kinas Vilnius Outlet",
@@ -18157,6 +18265,22 @@
           "movie_url": "https://forumcinemas.lt/lt/movie/avengers-doomsday/"
         },
         {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "6 salė",
+          "date": "2026-12-21",
+          "time": "11:00",
+          "starts_at": "2026-12-21T11:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4407/214774",
+          "movie_url": "https://vuekinas.lt/filmai/kersytojai-daktaro-doomo-iskilimas-avengers-doomsday"
+        },
+        {
           "cinema": "Apollo Kinas Vilnius Outlet",
           "cinema_group": "apollo",
           "auditorium": "1 Elektrum salė",
@@ -18171,6 +18295,38 @@
           "is_dubbed_lt": false,
           "booking_url": "https://www.apollokinas.lt/websales/show/426938",
           "movie_url": "https://www.apollokinas.lt/event/5295"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "5 salė",
+          "date": "2026-12-21",
+          "time": "13:00",
+          "starts_at": "2026-12-21T13:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4407/214766",
+          "movie_url": "https://vuekinas.lt/filmai/kersytojai-daktaro-doomo-iskilimas-avengers-doomsday"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "6 salė",
+          "date": "2026-12-21",
+          "time": "14:30",
+          "starts_at": "2026-12-21T14:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4407/214771",
+          "movie_url": "https://vuekinas.lt/filmai/kersytojai-daktaro-doomo-iskilimas-avengers-doomsday"
         },
         {
           "cinema": "Apollo Kinas Vilnius Outlet",
@@ -18205,6 +18361,54 @@
           "movie_url": "https://forumcinemas.lt/lt/movie/avengers-doomsday/"
         },
         {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-21",
+          "time": "15:30",
+          "starts_at": "2026-12-21T15:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4407/214765",
+          "movie_url": "https://vuekinas.lt/filmai/kersytojai-daktaro-doomo-iskilimas-avengers-doomsday"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "5 salė",
+          "date": "2026-12-21",
+          "time": "16:30",
+          "starts_at": "2026-12-21T16:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4407/214044",
+          "movie_url": "https://vuekinas.lt/filmai/kersytojai-daktaro-doomo-iskilimas-avengers-doomsday"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "6 salė",
+          "date": "2026-12-21",
+          "time": "18:00",
+          "starts_at": "2026-12-21T18:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4407/214046",
+          "movie_url": "https://vuekinas.lt/filmai/kersytojai-daktaro-doomo-iskilimas-avengers-doomsday"
+        },
+        {
           "cinema": "Apollo Kinas Vilnius Outlet",
           "cinema_group": "apollo",
           "auditorium": "1 Elektrum salė",
@@ -18235,6 +18439,54 @@
           "is_dubbed_lt": false,
           "booking_url": "https://forumcinemas.lt/lt/screen/?id=0306ee64-25ce-45f0-8dc8-7a11e95d1334&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
           "movie_url": "https://forumcinemas.lt/lt/movie/avengers-doomsday/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-21",
+          "time": "19:00",
+          "starts_at": "2026-12-21T19:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4407/214051",
+          "movie_url": "https://vuekinas.lt/filmai/kersytojai-daktaro-doomo-iskilimas-avengers-doomsday"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "5 salė",
+          "date": "2026-12-21",
+          "time": "20:00",
+          "starts_at": "2026-12-21T20:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4407/214045",
+          "movie_url": "https://vuekinas.lt/filmai/kersytojai-daktaro-doomo-iskilimas-avengers-doomsday"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "1 salė",
+          "date": "2026-12-21",
+          "time": "21:00",
+          "starts_at": "2026-12-21T21:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4407/214047",
+          "movie_url": "https://vuekinas.lt/filmai/kersytojai-daktaro-doomo-iskilimas-avengers-doomsday"
         },
         {
           "cinema": "Apollo Kinas Akropolis",
