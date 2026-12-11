@@ -609,6 +609,25 @@
     });
   }
 
+  // Scrolls a horizontal row so that `node` sits in its middle.
+  function centerInRow(row, node) {
+    if (!row || !node) return;
+    var left = Math.max(
+      0,
+      row.scrollLeft +
+        node.getBoundingClientRect().left -
+        row.getBoundingClientRect().left -
+        (row.clientWidth - node.offsetWidth) / 2
+    );
+    if (row.scrollTo) {
+      try {
+        row.scrollTo({ left: left, behavior: 'smooth' });
+        return;
+      } catch (e) {}
+    }
+    row.scrollLeft = left;
+  }
+
   function createDateCard(dStr, todayStr, tomorrowStr) {
     var info = formatDateInfo(dStr, todayStr, tomorrowStr);
     var card = $(
@@ -744,6 +763,9 @@
     dates.forEach(function (dStr) {
       var card = remember(createDateCard(dStr, todayStr, tomorrowStr));
       card.toggleClass('is-active', dStr === activeDate);
+      card.on('hover:focus', function () {
+        centerInRow(datesBox[0], card[0]);
+      });
       card.on('hover:enter', function () {
         if (dStr === activeDate) return;
         activeDate = dStr;
@@ -957,8 +979,12 @@
       '.card__type.vc-badge { background: #ff6a3d; color: #fff; }',
 
       '.vc-now .items-line__body { padding: 0 1.5em; }',
-      '.vc-now__dates { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin-bottom: 0.5em; }',
-      '.vc-now .vc-date-card { min-width: 5.6em; padding: 0.5em 0.8em; margin: 0 0.6em 0.6em 0; }',
+      // One scrolling row, like the page's date strip; it runs into the line's side padding so
+      // chips scroll out at the screen edge instead of being cut at the text column.
+      '.vc-now__dates { display: -webkit-box; display: -webkit-flex; display: flex; overflow-x: auto; overflow-y: hidden; margin: 0 -1.5em 0.5em; padding: 0.25em 1.5em 0.5em; scrollbar-width: none; -ms-overflow-style: none; }',
+      '.vc-now__dates::-webkit-scrollbar { display: none; }',
+      '.vc-now .vc-date-card { min-width: 5.6em; padding: 0.5em 0.8em; margin: 0 0.6em 0 0; }',
+      '.vc-now .vc-date-card:last-child { margin-right: 1.5em; }',
       '.vc-now .vc-date-card__main { font-size: 1.05em; }',
       '.vc-now__cinema { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-box-align: center; -webkit-align-items: center; align-items: center; padding: 0.45em 0; }',
       '.vc-now__cinema + .vc-now__cinema { border-top: 0.07em solid rgba(255,255,255,0.08); }',
@@ -1065,17 +1091,7 @@
     }
 
     function scrollDateIntoView(domNode) {
-      if (!domNode || !datesRow[0]) return;
-      var container = datesRow[0];
-      var targetLeft =
-        domNode.offsetLeft - container.clientWidth / 2 + domNode.offsetWidth / 2;
-      if (container.scrollTo) {
-        try {
-          container.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
-          return;
-        } catch (e) {}
-      }
-      container.scrollLeft = Math.max(0, targetLeft);
+      centerInRow(datesRow[0], domNode);
     }
 
     function formatLanguageOptionLabel(code) {
