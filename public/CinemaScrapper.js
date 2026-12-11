@@ -48,31 +48,33 @@
     'Среда', 'Четверг', 'Пятница', 'Суббота'
   ];
 
+  // Dates travel as 'YYYY-MM-DD' strings; calendar maths runs in UTC so DST never shifts a day.
+  function pad2(n) {
+    return ('0' + n).slice(-2);
+  }
+
+  function parseDateStr(yyyyMmDd, addDays) {
+    var parts = yyyyMmDd.split('-');
+    return new Date(Date.UTC(+parts[0], +parts[1] - 1, +parts[2] + (addDays || 0)));
+  }
+
   function getVilniusTodayStr() {
     try {
-      var fmt = new Intl.DateTimeFormat('en-CA', {
+      var formatted = new Intl.DateTimeFormat('en-CA', {
         timeZone: 'Europe/Vilnius',
         year: 'numeric',
         month: '2-digit',
         day: '2-digit'
-      });
-      var formatted = fmt.format(new Date());
+      }).format(new Date());
       if (/^\d{4}-\d{2}-\d{2}$/.test(formatted)) return formatted;
     } catch (e) {}
     var now = new Date();
-    var y = now.getFullYear();
-    var m = ('0' + (now.getMonth() + 1)).slice(-2);
-    var d = ('0' + now.getDate()).slice(-2);
-    return y + '-' + m + '-' + d;
+    return now.getFullYear() + '-' + pad2(now.getMonth() + 1) + '-' + pad2(now.getDate());
   }
 
   function addDaysStr(yyyyMmDd, days) {
-    var parts = yyyyMmDd.split('-');
-    var dt = new Date(Date.UTC(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]) + days));
-    var y = dt.getUTCFullYear();
-    var m = ('0' + (dt.getUTCMonth() + 1)).slice(-2);
-    var d = ('0' + dt.getUTCDate()).slice(-2);
-    return y + '-' + m + '-' + d;
+    var dt = parseDateStr(yyyyMmDd, days);
+    return dt.getUTCFullYear() + '-' + pad2(dt.getUTCMonth() + 1) + '-' + pad2(dt.getUTCDate());
   }
 
   // A session is upcoming if its day is not over and it has not started yet.
@@ -82,22 +84,34 @@
     return isNaN(startMs) || startMs >= nowMs;
   }
 
-  function formatDateCardInfo(yyyyMmDd, todayStr, tomorrowStr) {
-    var parts = yyyyMmDd.split('-');
-    var y = Number(parts[0]);
-    var m = Number(parts[1]) - 1;
-    var d = Number(parts[2]);
-    var dt = new Date(Date.UTC(y, m, d));
+  function formatSlotTime(slot) {
+    return String(slot.time || '').slice(0, 5);
+  }
+
+  // Non-empty keys of `list` in first-seen order.
+  function uniqueValues(list, getKey) {
+    var seen = {};
+    var result = [];
+    for (var i = 0; i < list.length; i++) {
+      var key = getKey(list[i]);
+      if (key && !seen[key]) {
+        seen[key] = true;
+        result.push(key);
+      }
+    }
+    return result;
+  }
+
+  // `top` is "Сегодня" / "Завтра" for the nearest days, otherwise the short weekday.
+  function formatDateInfo(yyyyMmDd, todayStr, tomorrowStr) {
+    var dt = parseDateStr(yyyyMmDd);
     var wd = dt.getUTCDay();
-
-    var topLabel = WEEKDAYS_SHORT_RU[wd];
-    if (yyyyMmDd === todayStr) topLabel = 'Сегодня';
-    else if (yyyyMmDd === tomorrowStr) topLabel = 'Завтра';
-
+    var isNear = yyyyMmDd === todayStr || yyyyMmDd === tomorrowStr;
     return {
-      top: topLabel,
-      dayMonth: d + ' ' + MONTHS_SHORT_RU[m],
-      sub: yyyyMmDd === todayStr || yyyyMmDd === tomorrowStr ? WEEKDAYS_FULL_RU[wd] : ''
+      top: yyyyMmDd === todayStr ? 'Сегодня' : yyyyMmDd === tomorrowStr ? 'Завтра' : WEEKDAYS_SHORT_RU[wd],
+      dayMonth: dt.getUTCDate() + ' ' + MONTHS_SHORT_RU[dt.getUTCMonth()],
+      weekday: WEEKDAYS_FULL_RU[wd],
+      isNear: isNear
     };
   }
 
@@ -219,19 +233,26 @@
     };
   }
 
+  function hasTmdbApi() {
+    return Boolean(Lampa.TMDB && Lampa.TMDB.api && Lampa.TMDB.key);
+  }
+
+  function tmdbApiUrl(path) {
+    var sep = path.indexOf('?') === -1 ? '?' : '&';
+    return Lampa.TMDB.api(path + sep + 'language=ru&api_key=' + Lampa.TMDB.key());
+  }
+
+  function tmdbPosterUrl(posterPath) {
+    return Lampa.TMDB.image('t/p/w342' + posterPath);
+  }
+
   function searchTmdbSingle(network, queryText, callback) {
-    if (!queryText || !Lampa.TMDB || !Lampa.TMDB.api || !Lampa.TMDB.key) {
+    if (!queryText || !hasTmdbApi()) {
       callback([]);
       return;
     }
-    var apiUrl = Lampa.TMDB.api(
-      'search/movie?query=' +
-        encodeURIComponent(queryText) +
-        '&language=ru&api_key=' +
-        Lampa.TMDB.key()
-    );
     network.silent(
-      apiUrl,
+      tmdbApiUrl('search/movie?query=' + encodeURIComponent(queryText)),
       function (json) {
         callback(json && Array.isArray(json.results) ? json.results : []);
       },
@@ -251,18 +272,12 @@
   }
 
   function fetchTmdbDetails(network, match, callback) {
-    if (!match || !match.id || !Lampa.TMDB || !Lampa.TMDB.api || !Lampa.TMDB.key) {
+    if (!match || !match.id || !hasTmdbApi()) {
       callback(false);
       return;
     }
-    var apiUrl = Lampa.TMDB.api(
-      (match.media_type === 'tv' ? 'tv/' : 'movie/') +
-        match.id +
-        '?language=ru&api_key=' +
-        Lampa.TMDB.key()
-    );
     network.silent(
-      apiUrl,
+      tmdbApiUrl((match.media_type === 'tv' ? 'tv/' : 'movie/') + match.id),
       function (json) {
         var list = (json && json.production_countries) || [];
         var countries = [];
@@ -344,8 +359,7 @@
       }
       if (secondaryQuery && secondaryQuery.toLowerCase() !== primaryQuery.toLowerCase()) {
         searchTmdbSingle(network, secondaryQuery, function (results2) {
-          var match2 = pickBestTmdbCandidate(results2, movie);
-          finish(match2 || null);
+          finish(pickBestTmdbCandidate(results2, movie));
         });
       } else {
         finish(null);
@@ -491,7 +505,7 @@
     document.head.appendChild(styleEl);
   }
 
-  function VilniusCinemaComponent(object) {
+  function VilniusCinemaComponent() {
     var network = new Lampa.Reguest();
     var scroll = new Lampa.Scroll({ mask: true, over: true });
     var html = $('<div></div>');
@@ -561,14 +575,9 @@
       Lampa.Controller.collectionSet(scroll.render());
       Lampa.Controller.collectionFocus(target[0], scroll.render());
 
-      if (zone === 'dates') {
-        scrollDateIntoView(target[0]);
-        scroll.update(filtersBox, false);
-      } else if (zone === 'filters') {
-        scroll.update(filtersBox, false);
-      } else {
-        scroll.update(target, false);
-      }
+      if (zone === 'dates') scrollDateIntoView(target[0]);
+      // Filters and dates sit above the list: keep the page scrolled to its top for both.
+      scroll.update(zone === 'movies' ? target : filtersBox, false);
     }
 
     function scrollDateIntoView(domNode) {
@@ -586,7 +595,6 @@
     }
 
     function formatLanguageOptionLabel(code) {
-      if (!code) return 'Все языки';
       if (code === 'UNKNOWN') return 'Не указан [—]';
       var ru = LANG_NAMES_RU[code] || code;
       return ru + ' [' + code + ']';
@@ -605,45 +613,30 @@
         parts.push(duration + ' мин');
       }
 
-      var langs = [];
-      var seenLangs = {};
-      for (var i = 0; i < matchingSlots.length; i++) {
-        var code = matchingSlots[i].language;
-        if (code && !seenLangs[code]) {
-          seenLangs[code] = true;
-          langs.push(code);
-        }
-      }
+      var langs = uniqueValues(matchingSlots, function (slot) {
+        return slot.language;
+      });
       if (!langs.length && Array.isArray(movie.languages)) {
-        for (var j = 0; j < movie.languages.length; j++) {
-          var mc = movie.languages[j];
-          if (mc && !seenLangs[mc]) {
-            seenLangs[mc] = true;
-            langs.push(mc);
-          }
-        }
+        langs = uniqueValues(movie.languages, function (code) {
+          return code;
+        });
       }
 
       parts.push('[' + (langs.length ? langs.join(', ') : '—') + ']');
       return parts.join(' · ');
     }
 
-    function getPosterUrl(movie, tmdbInfo) {
-      if (movie.poster_url) return movie.poster_url;
-      if (tmdbInfo && tmdbInfo.poster_path && Lampa.TMDB) {
-        return Lampa.TMDB.image('t/p/w342' + tmdbInfo.poster_path);
-      }
-      return '';
-    }
-
+    // The scraped poster wins; TMDB's is the first fallback, a text placeholder the last.
     function renderPoster(posterBox, movie, tmdbInfo) {
+      var tmdbUrl = tmdbInfo && tmdbInfo.poster_path && Lampa.TMDB ? tmdbPosterUrl(tmdbInfo.poster_path) : '';
+
       function showFallback() {
         posterBox
           .empty()
           .append($('<div class="vc-card__poster-fallback"></div>').text(movie.title || 'В кино'));
       }
 
-      var url = getPosterUrl(movie, tmdbInfo);
+      var url = movie.poster_url || tmdbUrl;
       if (!url) {
         showFallback();
         return;
@@ -652,8 +645,8 @@
       var img = $('<img class="vc-card__poster" alt="" />');
       img.on('error', function () {
         var src = img.attr('src') || '';
-        if (tmdbInfo && tmdbInfo.poster_path && Lampa.TMDB && src.indexOf('tmdb.org') === -1) {
-          img.attr('src', Lampa.TMDB.image('t/p/w342' + tmdbInfo.poster_path));
+        if (tmdbUrl && src.indexOf('tmdb.org') === -1) {
+          img.attr('src', tmdbUrl);
         } else {
           showFallback();
         }
@@ -698,13 +691,10 @@
       renderPoster(posterBox, movie, tmdbInfo);
 
       if (options.timeSlots && options.timeSlots.length) {
-        // Deduplicate identical hh:mm times while preserving chronological order
-        var seenTimes = {};
-        for (var s = 0; s < options.timeSlots.length; s++) {
-          var tStr = String(options.timeSlots[s].time || '').slice(0, 5);
-          if (!tStr || seenTimes[tStr]) continue;
-          seenTimes[tStr] = true;
-          timesEl.append($('<span class="vc-time-tag"></span>').text(tStr));
+        // One tag per hh:mm, in chronological order.
+        var times = uniqueValues(options.timeSlots, formatSlotTime);
+        for (var s = 0; s < times.length; s++) {
+          timesEl.append($('<span class="vc-time-tag"></span>').text(times[s]));
         }
       } else {
         timesEl.remove();
@@ -742,75 +732,59 @@
       return true;
     }
 
-    function openCinemaSelector() {
-      var items = [
-        {
-          title: 'Все кинотеатры',
-          value: '',
-          selected: state.cinema === ''
+    // The filter buttons, in on-screen order (their index is `filterIdx`).
+    var FILTERS = [
+      {
+        key: 'cinema',
+        label: 'Кинотеатр',
+        allTitle: 'Все кинотеатры',
+        options: function () {
+          return allCinemas;
+        },
+        format: function (cinema) {
+          return cinema;
         }
-      ];
-      for (var i = 0; i < allCinemas.length; i++) {
-        var c = allCinemas[i];
+      },
+      {
+        key: 'lang',
+        label: 'Язык озвучки',
+        allTitle: 'Все языки',
+        options: function () {
+          return allLanguages;
+        },
+        format: formatLanguageOptionLabel
+      }
+    ];
+
+    function openFilterSelector(idx) {
+      var filter = FILTERS[idx];
+      var current = state[filter.key];
+      var values = [''].concat(filter.options());
+      var items = [];
+      for (var i = 0; i < values.length; i++) {
         items.push({
-          title: c,
-          value: c,
-          selected: state.cinema === c
+          title: values[i] ? filter.format(values[i]) : filter.allTitle,
+          value: values[i],
+          selected: current === values[i]
         });
       }
 
-      Lampa.Select.show({
-        title: 'Кинотеатр',
-        items: items,
-        onSelect: function (selected) {
-          state.cinema = selected.value;
-          updateFilterButtonsText();
-          renderMoviesList();
-          zone = 'filters';
-          filterIdx = 0;
-          Lampa.Controller.toggle('content');
-        },
-        onBack: function () {
-          zone = 'filters';
-          filterIdx = 0;
-          Lampa.Controller.toggle('content');
-        }
-      });
-    }
-
-    function openLanguageSelector() {
-      var items = [
-        {
-          title: 'Все языки',
-          value: '',
-          selected: state.lang === ''
-        }
-      ];
-      for (var i = 0; i < allLanguages.length; i++) {
-        var code = allLanguages[i];
-        items.push({
-          title: formatLanguageOptionLabel(code),
-          value: code,
-          selected: state.lang === code
-        });
+      function backToFilter() {
+        zone = 'filters';
+        filterIdx = idx;
+        Lampa.Controller.toggle('content');
       }
 
       Lampa.Select.show({
-        title: 'Язык озвучки',
+        title: filter.label,
         items: items,
         onSelect: function (selected) {
-          state.lang = selected.value;
+          state[filter.key] = selected.value;
           updateFilterButtonsText();
           renderMoviesList();
-          zone = 'filters';
-          filterIdx = 1;
-          Lampa.Controller.toggle('content');
+          backToFilter();
         },
-        onBack: function () {
-          zone = 'filters';
-          filterIdx = 1;
-          Lampa.Controller.toggle('content');
-        }
+        onBack: backToFilter
       });
     }
 
@@ -818,52 +792,35 @@
       filtersBox.empty();
       filterEls = [];
 
-      var cinemaBtn = $(
-        '<div class="vc-filter-btn selector">' +
-          '<span class="vc-filter-btn__label">Кинотеатр:</span>' +
-          '<span class="vc-filter-btn__val"></span>' +
-        '</div>'
-      );
-      var langBtn = $(
-        '<div class="vc-filter-btn selector">' +
-          '<span class="vc-filter-btn__label">Язык озвучки:</span>' +
-          '<span class="vc-filter-btn__val"></span>' +
-        '</div>'
-      );
-
-      cinemaBtn
-        .on('hover:focus hover:hover', function () {
-          zone = 'filters';
-          filterIdx = 0;
-        })
-        .on('hover:enter', function () {
-          openCinemaSelector();
-        });
-
-      langBtn
-        .on('hover:focus hover:hover', function () {
-          zone = 'filters';
-          filterIdx = 1;
-        })
-        .on('hover:enter', function () {
-          openLanguageSelector();
-        });
-
-      filterEls.push(cinemaBtn, langBtn);
-      filtersBox.append(cinemaBtn).append(langBtn);
+      for (var i = 0; i < FILTERS.length; i++) {
+        (function (idx) {
+          var btn = $(
+            '<div class="vc-filter-btn selector">' +
+              '<span class="vc-filter-btn__label"></span>' +
+              '<span class="vc-filter-btn__val"></span>' +
+            '</div>'
+          );
+          btn.find('.vc-filter-btn__label').text(FILTERS[idx].label + ':');
+          btn
+            .on('hover:focus hover:hover', function () {
+              zone = 'filters';
+              filterIdx = idx;
+            })
+            .on('hover:enter', function () {
+              openFilterSelector(idx);
+            });
+          filterEls.push(btn);
+          filtersBox.append(btn);
+        })(i);
+      }
       updateFilterButtonsText();
     }
 
     function updateFilterButtonsText() {
-      if (filterEls[0]) {
-        filterEls[0]
-          .find('.vc-filter-btn__val')
-          .text(state.cinema || 'Все кинотеатры');
-      }
-      if (filterEls[1]) {
-        filterEls[1]
-          .find('.vc-filter-btn__val')
-          .text(state.lang ? formatLanguageOptionLabel(state.lang) : 'Все языки');
+      for (var i = 0; i < filterEls.length; i++) {
+        var filter = FILTERS[i];
+        var value = state[filter.key];
+        filterEls[i].find('.vc-filter-btn__val').text(value ? filter.format(value) : filter.allTitle);
       }
     }
 
@@ -876,7 +833,7 @@
 
       for (var i = 0; i < allDates.length; i++) {
         (function (idx, dStr) {
-          var info = formatDateCardInfo(dStr, todayStr, tomorrowStr);
+          var info = formatDateInfo(dStr, todayStr, tomorrowStr);
           var card = $(
             '<div class="vc-date-card selector">' +
               '<div class="vc-date-card__top"></div>' +
@@ -917,7 +874,7 @@
 
     function openStandardLampaCard(movie) {
       var cache = getCache();
-      var cacheKey = movie.id || normalizeCompareTitle(movie.original_title || movie.title);
+      var cacheKey = getMovieCacheKey(movie);
 
       function pushFull(tmdbMatch) {
         if (tmdbMatch && tmdbMatch.id) {
@@ -1073,12 +1030,11 @@
       }
     }
 
+    // "<b>Сегодня</b>, 11 дек · Пятница" for the nearest days, "<b>Воскресенье</b>, 13 дек" after.
     function formatSessionDayTitle(dStr, todayStr, tomorrowStr) {
-      var info = formatDateCardInfo(dStr, todayStr, tomorrowStr);
-      var parts = dStr.split('-');
-      var wd = WEEKDAYS_FULL_RU[new Date(Date.UTC(+parts[0], +parts[1] - 1, +parts[2])).getUTCDay()];
-      var lead = dStr === todayStr || dStr === tomorrowStr ? info.top : wd;
-      return '<b>' + lead + '</b>, ' + info.dayMonth + (lead !== wd ? ' · ' + wd : '');
+      var info = formatDateInfo(dStr, todayStr, tomorrowStr);
+      var lead = info.isNear ? info.top : info.weekday;
+      return '<b>' + lead + '</b>, ' + info.dayMonth + (info.isNear ? ' · ' + info.weekday : '');
     }
 
     // Long-press modal: poster + details, cinema tabs, sessions grouped by day.
@@ -1245,7 +1201,7 @@
                 '<div class="vc-session__info"></div>' +
               '</div>'
             );
-            btn.find('.vc-session__time').text(String(slot.time || '').slice(0, 5));
+            btn.find('.vc-session__time').text(formatSlotTime(slot));
             btn.find('.vc-session__info').text(info.join(' · ') || ' ');
             btn.on('hover:enter', function () {
               openBooking(slot, btn);
@@ -1302,7 +1258,7 @@
           qr.find('.vc-qr__code').remove();
         }
         Lampa.Modal.open({
-          title: slot.cinema + ' · ' + String(slot.time || '').slice(0, 5),
+          title: slot.cinema + ' · ' + formatSlotTime(slot),
           size: 'small',
           html: qr,
           onBack: function () {
