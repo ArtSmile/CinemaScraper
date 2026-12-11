@@ -61,14 +61,19 @@
     return new Date(Date.UTC(+parts[0], +parts[1] - 1, +parts[2] + (addDays || 0)));
   }
 
+  var vilniusDateFormat = null;
+
   function getVilniusTodayStr() {
     try {
-      var formatted = new Intl.DateTimeFormat('en-CA', {
-        timeZone: 'Europe/Vilnius',
-        year: 'numeric',
-        month: '2-digit',
-        day: '2-digit'
-      }).format(new Date());
+      vilniusDateFormat =
+        vilniusDateFormat ||
+        new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'Europe/Vilnius',
+          year: 'numeric',
+          month: '2-digit',
+          day: '2-digit'
+        });
+      var formatted = vilniusDateFormat.format(new Date());
       if (/^\d{4}-\d{2}-\d{2}$/.test(formatted)) return formatted;
     } catch (e) {}
     var now = new Date();
@@ -85,6 +90,10 @@
     if (!slot.date || slot.date < todayStr) return false;
     var startMs = slot.starts_at ? Date.parse(slot.starts_at) : NaN;
     return isNaN(startMs) || startMs >= nowMs;
+  }
+
+  function compareSlots(a, b) {
+    return (a.date + ' ' + a.time).localeCompare(b.date + ' ' + b.time);
   }
 
   function formatSlotTime(slot) {
@@ -151,10 +160,17 @@
     return {};
   }
 
-  function saveTmdbCache(cacheObj) {
-    try {
-      Lampa.Storage.set(TMDB_CACHE_KEY, cacheObj);
-    } catch (e) {}
+  // Lookups tend to finish in bursts (the first run resolves the whole schedule), so write the
+  // cache once they settle instead of after each one.
+  var cacheSaveTimer = 0;
+
+  function saveTmdbCacheSoon() {
+    clearTimeout(cacheSaveTimer);
+    cacheSaveTimer = setTimeout(function () {
+      try {
+        Lampa.Storage.set(TMDB_CACHE_KEY, getCache());
+      } catch (e) {}
+    }, 1000);
   }
 
   var tmdbCache = null;
@@ -341,14 +357,14 @@
     function finish(result) {
       cache[cacheKey] = result;
       if (!result) {
-        saveTmdbCache(cache);
+        saveTmdbCacheSoon();
         notify(result);
         return;
       }
       // Keep the match even if details fail: the next session will retry them.
       fetchTmdbDetails(result, function (ok) {
         if (!ok) tmdbDetailsFailed[cacheKey] = true;
-        saveTmdbCache(cache);
+        saveTmdbCacheSoon();
         notify(result);
       });
     }
@@ -479,27 +495,39 @@
     return data.id;
   }
 
-  function getUpcomingSlots(tmdbId) {
-    var movies = nowShowing.byTmdbId[tmdbId];
-    if (!movies) return [];
-    var todayStr = getVilniusTodayStr();
-    var nowMs = Date.now();
-    var slots = [];
-    for (var i = 0; i < movies.length; i++) {
-      var showtimes = movies[i].showtimes || [];
-      for (var j = 0; j < showtimes.length; j++) {
-        if (showtimes[j].cinema && isSlotUpcoming(showtimes[j], todayStr, nowMs)) {
-          slots.push(showtimes[j]);
-        }
-      }
-    }
-    return slots.sort(function (a, b) {
-      return (a.date + ' ' + a.time).localeCompare(b.date + ' ' + b.time);
+  // A session someone can still go to: it has a cinema and has not started yet.
+  function isSlotBookable(slot, todayStr, nowMs) {
+    return Boolean(slot.cinema) && isSlotUpcoming(slot, todayStr, nowMs);
+  }
+
+  function hasBookableSlot(movie, todayStr, nowMs) {
+    return (movie.showtimes || []).some(function (slot) {
+      return isSlotBookable(slot, todayStr, nowMs);
     });
   }
 
+  // Bookable sessions of `movies`, in time order.
+  function bookableSlotsOf(movies) {
+    var todayStr = getVilniusTodayStr();
+    var nowMs = Date.now();
+    var slots = [];
+    movies.forEach(function (movie) {
+      (movie.showtimes || []).forEach(function (slot) {
+        if (isSlotBookable(slot, todayStr, nowMs)) slots.push(slot);
+      });
+    });
+    return slots.sort(compareSlots);
+  }
+
+  // Runs for every poster card, so it only checks and never collects.
   function isNowShowing(tmdbId) {
-    return Boolean(nowShowing.byTmdbId[tmdbId]) && getUpcomingSlots(tmdbId).length > 0;
+    var movies = nowShowing.byTmdbId[tmdbId];
+    if (!movies) return false;
+    var todayStr = getVilniusTodayStr();
+    var nowMs = Date.now();
+    return movies.some(function (movie) {
+      return hasBookableSlot(movie, todayStr, nowMs);
+    });
   }
 
   // Calls `done` once the index matches the current schedule (at once when it already does).
@@ -523,9 +551,7 @@
     var todayStr = getVilniusTodayStr();
     var nowMs = Date.now();
     var movies = (data.movies || []).filter(function (movie) {
-      return (movie.showtimes || []).some(function (slot) {
-        return isSlotUpcoming(slot, todayStr, nowMs);
-      });
+      return hasBookableSlot(movie, todayStr, nowMs);
     });
     var byTmdbId = {};
     var pending = movies.length;
@@ -898,7 +924,7 @@
           }
         });
         whenNowShowingReady(function () {
-          ctx.slots = getUpcomingSlots(tmdbId);
+          ctx.slots = bookableSlotsOf(nowShowing.byTmdbId[tmdbId] || []);
           placeNowShowing(ctx);
         });
       } else if (link.vcNowShowing && (e.type === 'build' || e.type === 'complite')) {
@@ -911,14 +937,9 @@
     if (document.getElementById('vilnius-cinema-lampa-styles')) return;
     var css = [
       '.vc-wrap { padding: 0.5em 1.5em 3em 1.5em; }',
-      '.vc-filters { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; gap: 0.8em; margin-bottom: 1.1em; }',
-      '.vc-filter-btn { display: -webkit-inline-box; display: -webkit-inline-flex; display: inline-flex; -webkit-box-align: center; -webkit-align-items: center; align-items: center; background: rgba(255,255,255,0.08); border: 0.12em solid rgba(255,255,255,0.14); border-radius: 0.6em; padding: 0.65em 1.1em; cursor: pointer; -webkit-transition: background 0.15s, border-color 0.15s, -webkit-transform 0.15s; transition: background 0.15s, border-color 0.15s, transform 0.15s; }',
-      '.vc-filter-btn + .vc-filter-btn { margin-left: 0.2em; }',
-      '.vc-filter-btn__label { color: rgba(255,255,255,0.6); font-size: 0.95em; margin-right: 0.45em; }',
-      '.vc-filter-btn__val { color: #fff; font-weight: 700; font-size: 1em; }',
-      '.vc-filter-btn.focus { background: #fff; border-color: #fff; -webkit-transform: scale(1.03); transform: scale(1.03); }',
-      '.vc-filter-btn.focus .vc-filter-btn__label { color: rgba(0,0,0,0.6); }',
-      '.vc-filter-btn.focus .vc-filter-btn__val { color: #000; }',
+      // Lampa's .simple-button has a right margin only; give wrapped rows room too.
+      '.vc-filters { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin-bottom: 0.3em; }',
+      '.vc-filters .simple-button { margin-bottom: 0.8em; }',
 
       '.vc-dates-row { display: -webkit-box; display: -webkit-flex; display: flex; overflow-x: auto; overflow-y: hidden; padding: 0.25em 0.15em 0.65em 0.15em; margin-bottom: 1.1em; scrollbar-width: none; -ms-overflow-style: none; }',
       '.vc-dates-row::-webkit-scrollbar { display: none; }',
@@ -927,9 +948,9 @@
       '.vc-date-card__main { font-size: 1.18em; font-weight: 700; color: #fff; margin-top: 0.18em; white-space: nowrap; }',
       '.vc-date-card.is-active { background: rgba(255,255,255,0.18); border-color: rgba(255,255,255,0.65); }',
       '.vc-date-card.is-active .vc-date-card__top { color: #fff; }',
-      '.vc-date-card.focus { background: #fff !important; border-color: #fff !important; -webkit-transform: scale(1.05); transform: scale(1.05); }',
-      '.vc-date-card.focus .vc-date-card__top { color: rgba(0,0,0,0.65) !important; }',
-      '.vc-date-card.focus .vc-date-card__main { color: #000 !important; }',
+      '.vc-date-card.focus { background: #fff; border-color: #fff; -webkit-transform: scale(1.05); transform: scale(1.05); }',
+      '.vc-date-card.focus .vc-date-card__top { color: rgba(0,0,0,0.65); }',
+      '.vc-date-card.focus .vc-date-card__main { color: #000; }',
 
       '.vc-movies-list { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; -webkit-box-align: stretch; -webkit-align-items: stretch; align-items: stretch; }',
       '.vc-card { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-box-align: stretch; -webkit-align-items: stretch; align-items: stretch; width: 100%; background: rgba(255,255,255,0.05); border: 0.14em solid rgba(255,255,255,0.08); border-radius: 0.85em; padding: 0; overflow: hidden; margin-bottom: 0.95em; cursor: pointer; -webkit-transition: background 0.16s, border-color 0.16s, -webkit-transform 0.16s; transition: background 0.16s, border-color 0.16s, transform 0.16s; box-sizing: border-box; }',
@@ -1011,7 +1032,6 @@
 
     var styleEl = document.createElement('style');
     styleEl.id = 'vilnius-cinema-lampa-styles';
-    styleEl.type = 'text/css';
     styleEl.appendChild(document.createTextNode(css));
     document.head.appendChild(styleEl);
   }
@@ -1085,13 +1105,9 @@
       Lampa.Controller.collectionSet(scroll.render());
       Lampa.Controller.collectionFocus(target[0], scroll.render());
 
-      if (zone === 'dates') scrollDateIntoView(target[0]);
+      if (zone === 'dates') centerInRow(datesRow[0], target[0]);
       // Filters and dates sit above the list: keep the page scrolled to its top for both.
       scroll.update(zone === 'movies' ? target : filtersBox, false);
-    }
-
-    function scrollDateIntoView(domNode) {
-      centerInRow(datesRow[0], domNode);
     }
 
     function formatLanguageOptionLabel(code) {
@@ -1294,13 +1310,9 @@
 
       for (var i = 0; i < FILTERS.length; i++) {
         (function (idx) {
-          var btn = $(
-            '<div class="vc-filter-btn selector">' +
-              '<span class="vc-filter-btn__label"></span>' +
-              '<span class="vc-filter-btn__val"></span>' +
-            '</div>'
-          );
-          btn.find('.vc-filter-btn__label').text(FILTERS[idx].label + ':');
+          // Lampa's own filter button: a label and the current value in a pill.
+          var btn = $('<div class="simple-button simple-button--filter selector"><span></span><div></div></div>');
+          btn.children('span').text(FILTERS[idx].label);
           btn
             .on('hover:focus hover:hover', function () {
               zone = 'filters';
@@ -1320,7 +1332,7 @@
       for (var i = 0; i < filterEls.length; i++) {
         var filter = FILTERS[i];
         var value = state[filter.key];
-        filterEls[i].find('.vc-filter-btn__val').text(value ? filter.format(value) : filter.allTitle);
+        filterEls[i].children('div').text(value ? filter.format(value) : filter.allTitle);
       }
     }
 
@@ -1344,7 +1356,7 @@
             .on('hover:focus hover:hover', function () {
               zone = 'dates';
               dateIdx = idx;
-              scrollDateIntoView(card[0]);
+              centerInRow(datesRow[0], card[0]);
             })
             .on('hover:enter', function () {
               if (state.date === dStr) return;
@@ -1537,27 +1549,19 @@
     function openShowtimesModal(movie) {
       var todayStr = getVilniusTodayStr();
       var tomorrowStr = addDaysStr(todayStr, 1);
-      var nowMs = Date.now();
       var cacheKey = getMovieCacheKey(movie);
 
+      // Sessions come sorted, so each cinema's list stays in time order.
       var byCinema = {};
       var cinemas = [];
-      var showtimes = movie.showtimes || [];
-      for (var i = 0; i < showtimes.length; i++) {
-        var slot = showtimes[i];
-        if (!slot.cinema || !isSlotUpcoming(slot, todayStr, nowMs)) continue;
+      bookableSlotsOf([movie]).forEach(function (slot) {
         if (!byCinema[slot.cinema]) {
           byCinema[slot.cinema] = [];
           cinemas.push(slot.cinema);
         }
         byCinema[slot.cinema].push(slot);
-      }
+      });
       cinemas.sort();
-      for (var c = 0; c < cinemas.length; c++) {
-        byCinema[cinemas[c]].sort(function (a, b) {
-          return (a.date + ' ' + a.time).localeCompare(b.date + ' ' + b.time);
-        });
-      }
 
       var activeCinema = '';
       if (state.cinema && byCinema[state.cinema]) {
@@ -1699,7 +1703,7 @@
       function buildModalHtml() {
         focusTarget = null;
         var info = getCache()[cacheKey] || null;
-        head = createMovieCard(movie, showtimes, info, { className: 'vc-modal__head' });
+        head = createMovieCard(movie, movie.showtimes || [], info, { className: 'vc-modal__head' });
 
         var root = $('<div class="vc-modal"></div>');
         var body = $('<div class="vc-modal__body"></div>');
