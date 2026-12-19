@@ -1,963 +1,7 @@
 {
- "updated_at": "2026-12-18T15:44:15+02:00",
+ "updated_at": "2026-12-19T15:40:09+02:00",
  "source": "apollokinas.lt",
  "entries": [
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Raganosis Rino",
-   "original_title": "Thabo and the Rhino Case",
-   "year": 2024,
-   "duration_minutes": 93,
-   "age_rating": "V",
-   "genres": [
-    "nuotykių",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8063/portrait_medium/Apollo_2592x3840.jpg",
-   "auditorium": "3 salė",
-   "date": "2026-12-18",
-   "time": "10:10",
-   "starts_at": "2026-12-18T10:10:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/426928",
-   "movie_url": "https://www.apollokinas.lt/event/4740"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Arklio Dominyko kelionė į žvaigždes",
-   "original_title": "Arklio Dominyko kelionė į žvaigždes",
-   "year": 2025,
-   "duration_minutes": 70,
-   "age_rating": "V",
-   "genres": [
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8591/portrait_medium/ArklysDominykas_LT_Tsr_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "7 salė",
-   "date": "2026-12-18",
-   "time": "10:10",
-   "starts_at": "2026-12-18T10:10:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/425589",
-   "movie_url": "https://www.apollokinas.lt/event/5269"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Kalėdų Senelio dirbtuvės",
-   "original_title": "Santa's Workshop",
-   "year": 2026,
-   "duration_minutes": 72,
-   "age_rating": "V",
-   "genres": [
-    "komedija",
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8949/portrait_medium/Apollo_2592x3840.jpg",
-   "auditorium": "2 salė",
-   "date": "2026-12-18",
-   "time": "10:10",
-   "starts_at": "2026-12-18T10:10:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/426237",
-   "movie_url": "https://www.apollokinas.lt/event/5600"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Kalėdų Nelaukiant",
-   "original_title": "Kalėdų Nelaukiant",
-   "year": 2026,
-   "duration_minutes": 81,
-   "age_rating": "N-7",
-   "genres": [
-    "komedija"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8892/portrait_medium/KN_2480x3543.jpg",
-   "auditorium": "8 salė",
-   "date": "2026-12-18",
-   "time": "10:10",
-   "starts_at": "2026-12-18T10:10:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/426240",
-   "movie_url": "https://www.apollokinas.lt/event/5546"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
-   "original_title": "Avengers: Doomsday (Infinity Vision)",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "1 salė",
-   "date": "2026-12-18",
-   "time": "10:40",
-   "starts_at": "2026-12-18T10:40:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/423591",
-   "movie_url": "https://www.apollokinas.lt/event/5639"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Ponas Skrudžas ir Kalėdų dvasios",
-   "original_title": "Ebenezer",
-   "year": 2026,
-   "duration_minutes": 116,
-   "age_rating": "N-13",
-   "genres": [
-    "komedija",
-    "drama",
-    "fantastinis"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8857/portrait_medium/Ebenezer_2592x3840.jpg",
-   "auditorium": "6 salė",
-   "date": "2026-12-18",
-   "time": "10:40",
-   "starts_at": "2026-12-18T10:40:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/425540",
-   "movie_url": "https://www.apollokinas.lt/event/5514"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Kalėdų Senelio dirbtuvės",
-   "original_title": "Santa's Workshop",
-   "year": 2026,
-   "duration_minutes": 72,
-   "age_rating": "V",
-   "genres": [
-    "komedija",
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8949/portrait_medium/Apollo_2592x3840.jpg",
-   "auditorium": "5 salė",
-   "date": "2026-12-18",
-   "time": "10:40",
-   "starts_at": "2026-12-18T10:40:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/425542",
-   "movie_url": "https://www.apollokinas.lt/event/5600"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Pamatysi viską",
-   "original_title": "You Can See Everything",
-   "year": 2026,
-   "duration_minutes": 174,
-   "age_rating": "N-13",
-   "genres": [
-    "dokumentinis"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8951/portrait_medium/KPD_YCSE_2592x3840.jpg",
-   "auditorium": "4 salė",
-   "date": "2026-12-18",
-   "time": "11:30",
-   "starts_at": "2026-12-18T11:30:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/426796",
-   "movie_url": "https://www.apollokinas.lt/event/5602"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Negailestinga naktis 2",
-   "original_title": "Violent Night 2",
-   "year": 2026,
-   "duration_minutes": 110,
-   "age_rating": "N-16",
-   "genres": [
-    "komedija",
-    "veiksmo"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8873/portrait_medium/NegailestingaNaktis2-2592x3840.jpg",
-   "auditorium": "7 salė",
-   "date": "2026-12-18",
-   "time": "12:00",
-   "starts_at": "2026-12-18T12:00:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427613",
-   "movie_url": "https://www.apollokinas.lt/event/5524"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Kalėdų Nelaukiant",
-   "original_title": "Kalėdų Nelaukiant",
-   "year": 2026,
-   "duration_minutes": 81,
-   "age_rating": "N-7",
-   "genres": [
-    "komedija"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8892/portrait_medium/KN_2480x3543.jpg",
-   "auditorium": "8 salė",
-   "date": "2026-12-18",
-   "time": "12:10",
-   "starts_at": "2026-12-18T12:10:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427633",
-   "movie_url": "https://www.apollokinas.lt/event/5546"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Kopa. Trečia dalis",
-   "original_title": "Dune: Part Three",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "2 salė",
-   "date": "2026-12-18",
-   "time": "12:10",
-   "starts_at": "2026-12-18T12:10:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/424939",
-   "movie_url": "https://www.apollokinas.lt/event/5383"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "3 salė",
-   "date": "2026-12-18",
-   "time": "12:25",
-   "starts_at": "2026-12-18T12:25:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427666",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Asteriksas: Nubijos karalystė",
-   "original_title": "Asterix: The Kingdom of Nubia",
-   "year": 2026,
-   "duration_minutes": 86,
-   "age_rating": "N-7",
-   "genres": [
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8957/portrait_medium/Asterix_TKON_LT_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "5 salė",
-   "date": "2026-12-18",
-   "time": "12:40",
-   "starts_at": "2026-12-18T12:40:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427683",
-   "movie_url": "https://www.apollokinas.lt/event/5608"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Katinas su skrybėle",
-   "original_title": "Cat in the Hat",
-   "year": 2026,
-   "duration_minutes": 107,
-   "age_rating": "N-7",
-   "genres": [
-    "komedija",
-    "nuotykių",
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8465/portrait_medium/CITH_LT_Marcus_EPstr_2592x3840.jpg",
-   "auditorium": "6 salė",
-   "date": "2026-12-18",
-   "time": "13:30",
-   "starts_at": "2026-12-18T13:30:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427690",
-   "movie_url": "https://www.apollokinas.lt/event/5143"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Aš būsiu Rokis",
-   "original_title": "I Play Rocky",
-   "year": 2026,
-   "duration_minutes": 128,
-   "age_rating": "N-13",
-   "genres": [
-    "drama",
-    "biografinis"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8940/portrait_medium/IPlayRocky_LT_Alt_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "8 salė",
-   "date": "2026-12-18",
-   "time": "14:15",
-   "starts_at": "2026-12-18T14:15:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427712",
-   "movie_url": "https://www.apollokinas.lt/event/5592"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
-   "original_title": "Avengers: Doomsday (Infinity Vision)",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "1 salė",
-   "date": "2026-12-18",
-   "time": "14:20",
-   "starts_at": "2026-12-18T14:20:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/423592",
-   "movie_url": "https://www.apollokinas.lt/event/5639"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Bado žaidynės: aukų dienai auštant",
-   "original_title": "Hunger Games: Sunrise on the Reaping",
-   "year": 2026,
-   "duration_minutes": 158,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "romantinis",
-    "fantastinis"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8592/portrait_medium/HungerGamesSOTR_Arena_LT_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "7 salė",
-   "date": "2026-12-18",
-   "time": "14:40",
-   "starts_at": "2026-12-18T14:40:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427698",
-   "movie_url": "https://www.apollokinas.lt/event/5270"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Asteriksas: Nubijos karalystė",
-   "original_title": "Asterix: The Kingdom of Nubia",
-   "year": 2026,
-   "duration_minutes": 86,
-   "age_rating": "N-7",
-   "genres": [
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8957/portrait_medium/Asterix_TKON_LT_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "5 salė",
-   "date": "2026-12-18",
-   "time": "15:00",
-   "starts_at": "2026-12-18T15:00:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427684",
-   "movie_url": "https://www.apollokinas.lt/event/5608"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "4 salė",
-   "date": "2026-12-18",
-   "time": "15:10",
-   "starts_at": "2026-12-18T15:10:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427673",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Kopa. Trečia dalis",
-   "original_title": "Dune: Part Three",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "2 salė",
-   "date": "2026-12-18",
-   "time": "15:20",
-   "starts_at": "2026-12-18T15:20:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/424938",
-   "movie_url": "https://www.apollokinas.lt/event/5383"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "3 salė",
-   "date": "2026-12-18",
-   "time": "15:40",
-   "starts_at": "2026-12-18T15:40:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427665",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Kopa. Trečia dalis",
-   "original_title": "Dune: Part Three",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "6 salė",
-   "date": "2026-12-18",
-   "time": "16:00",
-   "starts_at": "2026-12-18T16:00:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427692",
-   "movie_url": "https://www.apollokinas.lt/event/5383"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "8 salė",
-   "date": "2026-12-18",
-   "time": "17:10",
-   "starts_at": "2026-12-18T17:10:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427711",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Kopa. Trečia dalis",
-   "original_title": "Dune: Part Three",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "5 salė",
-   "date": "2026-12-18",
-   "time": "17:20",
-   "starts_at": "2026-12-18T17:20:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427682",
-   "movie_url": "https://www.apollokinas.lt/event/5383"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
-   "original_title": "Avengers: Doomsday (Infinity Vision)",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "1 salė",
-   "date": "2026-12-18",
-   "time": "18:00",
-   "starts_at": "2026-12-18T18:00:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/421554",
-   "movie_url": "https://www.apollokinas.lt/event/5639"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Jaunojo uošvio išbandymas",
-   "original_title": "Focker-in-Law",
-   "year": 2026,
-   "duration_minutes": 105,
-   "age_rating": "N-13",
-   "genres": [
-    "komedija"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8757/portrait_medium/JaunojoUosvioIsbandymas_2592x3840.jpg",
-   "auditorium": "7 salė",
-   "date": "2026-12-18",
-   "time": "18:10",
-   "starts_at": "2026-12-18T18:10:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427700",
-   "movie_url": "https://www.apollokinas.lt/event/5440"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "4 salė",
-   "date": "2026-12-18",
-   "time": "18:30",
-   "starts_at": "2026-12-18T18:30:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427674",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Kopa. Trečia dalis",
-   "original_title": "Dune: Part Three",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "2 salė",
-   "date": "2026-12-18",
-   "time": "18:30",
-   "starts_at": "2026-12-18T18:30:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/424287",
-   "movie_url": "https://www.apollokinas.lt/event/5383"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Instruktorius",
-   "original_title": "Instructor",
-   "year": 2026,
-   "duration_minutes": 90,
-   "age_rating": "N-16",
-   "genres": [
-    "komedija"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8891/portrait_medium/EZK_2480x3543.jpg",
-   "auditorium": "3 salė",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "starts_at": "2026-12-18T19:00:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427667",
-   "movie_url": "https://www.apollokinas.lt/event/5545"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "6 salė",
-   "date": "2026-12-18",
-   "time": "19:20",
-   "starts_at": "2026-12-18T19:20:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427691",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Pamatysi viską",
-   "original_title": "You Can See Everything",
-   "year": 2026,
-   "duration_minutes": 174,
-   "age_rating": "N-13",
-   "genres": [
-    "dokumentinis"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8951/portrait_medium/KPD_YCSE_2592x3840.jpg",
-   "auditorium": "8 salė",
-   "date": "2026-12-18",
-   "time": "20:30",
-   "starts_at": "2026-12-18T20:30:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427713",
-   "movie_url": "https://www.apollokinas.lt/event/5602"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Kopa. Trečia dalis",
-   "original_title": "Dune: Part Three",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "5 salė",
-   "date": "2026-12-18",
-   "time": "20:40",
-   "starts_at": "2026-12-18T20:40:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427681",
-   "movie_url": "https://www.apollokinas.lt/event/5383"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "7 salė",
-   "date": "2026-12-18",
-   "time": "20:50",
-   "starts_at": "2026-12-18T20:50:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427699",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "3 salė",
-   "date": "2026-12-18",
-   "time": "21:15",
-   "starts_at": "2026-12-18T21:15:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427664",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Kopa. Trečia dalis",
-   "original_title": "Dune: Part Three",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "1 salė",
-   "date": "2026-12-18",
-   "time": "21:35",
-   "starts_at": "2026-12-18T21:35:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/423593",
-   "movie_url": "https://www.apollokinas.lt/event/5383"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Jaunojo uošvio išbandymas",
-   "original_title": "Focker-in-Law",
-   "year": 2026,
-   "duration_minutes": 105,
-   "age_rating": "N-13",
-   "genres": [
-    "komedija"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8757/portrait_medium/JaunojoUosvioIsbandymas_2592x3840.jpg",
-   "auditorium": "4 salė",
-   "date": "2026-12-18",
-   "time": "21:45",
-   "starts_at": "2026-12-18T21:45:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427675",
-   "movie_url": "https://www.apollokinas.lt/event/5440"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Instruktorius",
-   "original_title": "Instructor",
-   "year": 2026,
-   "duration_minutes": 90,
-   "age_rating": "N-16",
-   "genres": [
-    "komedija"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8891/portrait_medium/EZK_2480x3543.jpg",
-   "auditorium": "2 salė",
-   "date": "2026-12-18",
-   "time": "21:50",
-   "starts_at": "2026-12-18T21:50:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427660",
-   "movie_url": "https://www.apollokinas.lt/event/5545"
-  },
   {
    "cinema": "Apollo Kinas Akropolis",
    "cinema_group": "apollo",
@@ -2177,31 +1221,6 @@
   {
    "cinema": "Apollo Kinas Akropolis",
    "cinema_group": "apollo",
-   "title": "Kalėdų Senelio dirbtuvės",
-   "original_title": "Santa's Workshop",
-   "year": 2026,
-   "duration_minutes": 72,
-   "age_rating": "V",
-   "genres": [
-    "komedija",
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8949/portrait_medium/Apollo_2592x3840.jpg",
-   "auditorium": "7 salė",
-   "date": "2026-12-20",
-   "time": "13:00",
-   "starts_at": "2026-12-20T13:00:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427709",
-   "movie_url": "https://www.apollokinas.lt/event/5600"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
    "title": "Kerų karalystė",
    "original_title": "Hexed",
    "year": 2026,
@@ -2224,6 +1243,31 @@
    "is_dubbed_lt": true,
    "booking_url": "https://www.apollokinas.lt/websales/show/427688",
    "movie_url": "https://www.apollokinas.lt/event/5475"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Kalėdų Senelio dirbtuvės",
+   "original_title": "Santa's Workshop",
+   "year": 2026,
+   "duration_minutes": 72,
+   "age_rating": "V",
+   "genres": [
+    "komedija",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8949/portrait_medium/Apollo_2592x3840.jpg",
+   "auditorium": "7 salė",
+   "date": "2026-12-20",
+   "time": "13:00",
+   "starts_at": "2026-12-20T13:00:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/427709",
+   "movie_url": "https://www.apollokinas.lt/event/5600"
   },
   {
    "cinema": "Apollo Kinas Akropolis",
@@ -3901,33 +2945,6 @@
   {
    "cinema": "Apollo Kinas Akropolis",
    "cinema_group": "apollo",
-   "title": "Ponas Skrudžas ir Kalėdų dvasios",
-   "original_title": "Ebenezer",
-   "year": 2026,
-   "duration_minutes": 116,
-   "age_rating": "N-13",
-   "genres": [
-    "komedija",
-    "drama",
-    "fantastinis"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8857/portrait_medium/Ebenezer_2592x3840.jpg",
-   "auditorium": "8 salė",
-   "date": "2026-12-22",
-   "time": "11:00",
-   "starts_at": "2026-12-22T11:00:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427923",
-   "movie_url": "https://www.apollokinas.lt/event/5514"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
    "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
    "original_title": "Avengers: Doomsday (Infinity Vision)",
    "year": 2026,
@@ -3951,6 +2968,33 @@
    "is_dubbed_lt": false,
    "booking_url": "https://www.apollokinas.lt/websales/show/427624",
    "movie_url": "https://www.apollokinas.lt/event/5639"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Ponas Skrudžas ir Kalėdų dvasios",
+   "original_title": "Ebenezer",
+   "year": 2026,
+   "duration_minutes": 116,
+   "age_rating": "N-13",
+   "genres": [
+    "komedija",
+    "drama",
+    "fantastinis"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8857/portrait_medium/Ebenezer_2592x3840.jpg",
+   "auditorium": "8 salė",
+   "date": "2026-12-22",
+   "time": "11:00",
+   "starts_at": "2026-12-22T11:00:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/427923",
+   "movie_url": "https://www.apollokinas.lt/event/5514"
   },
   {
    "cinema": "Apollo Kinas Akropolis",
@@ -4158,33 +3202,6 @@
   {
    "cinema": "Apollo Kinas Akropolis",
    "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
-   "original_title": "Avengers: Doomsday (Infinity Vision)",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "1 salė",
-   "date": "2026-12-22",
-   "time": "14:30",
-   "starts_at": "2026-12-22T14:30:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427625",
-   "movie_url": "https://www.apollokinas.lt/event/5639"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
    "title": "Bado žaidynės: aukų dienai auštant",
    "original_title": "Hunger Games: Sunrise on the Reaping",
    "year": 2026,
@@ -4208,6 +3225,33 @@
    "is_dubbed_lt": false,
    "booking_url": "https://www.apollokinas.lt/websales/show/427893",
    "movie_url": "https://www.apollokinas.lt/event/5270"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
+   "original_title": "Avengers: Doomsday (Infinity Vision)",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "1 salė",
+   "date": "2026-12-22",
+   "time": "14:30",
+   "starts_at": "2026-12-22T14:30:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/427625",
+   "movie_url": "https://www.apollokinas.lt/event/5639"
   },
   {
    "cinema": "Apollo Kinas Akropolis",
@@ -4988,29 +4032,6 @@
   {
    "cinema": "Apollo Kinas Akropolis",
    "cinema_group": "apollo",
-   "title": "Instruktorius",
-   "original_title": "Instructor",
-   "year": 2026,
-   "duration_minutes": 90,
-   "age_rating": "N-16",
-   "genres": [
-    "komedija"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8891/portrait_medium/EZK_2480x3543.jpg",
-   "auditorium": "7 salė",
-   "date": "2026-12-23",
-   "time": "13:00",
-   "starts_at": "2026-12-23T13:00:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427972",
-   "movie_url": "https://www.apollokinas.lt/event/5545"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
    "title": "Piktieji paukščiai. Filmas 3",
    "original_title": "Angry Birds Movie 3",
    "year": 2026,
@@ -5033,6 +4054,29 @@
    "is_dubbed_lt": true,
    "booking_url": "https://www.apollokinas.lt/websales/show/427875",
    "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Instruktorius",
+   "original_title": "Instructor",
+   "year": 2026,
+   "duration_minutes": 90,
+   "age_rating": "N-16",
+   "genres": [
+    "komedija"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8891/portrait_medium/EZK_2480x3543.jpg",
+   "auditorium": "7 salė",
+   "date": "2026-12-23",
+   "time": "13:00",
+   "starts_at": "2026-12-23T13:00:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/427972",
+   "movie_url": "https://www.apollokinas.lt/event/5545"
   },
   {
    "cinema": "Apollo Kinas Akropolis",
@@ -5630,6 +4674,31 @@
   {
    "cinema": "Apollo Kinas Akropolis",
    "cinema_group": "apollo",
+   "title": "Jaunojo uošvio išbandymas",
+   "original_title": "Focker-in-Law",
+   "year": 2026,
+   "duration_minutes": 105,
+   "age_rating": "N-13",
+   "genres": [
+    "komedija"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8757/portrait_medium/JaunojoUosvioIsbandymas_2592x3840.jpg",
+   "auditorium": "5 salė",
+   "date": "2026-12-23",
+   "time": "21:40",
+   "starts_at": "2026-12-23T21:40:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/427951",
+   "movie_url": "https://www.apollokinas.lt/event/5440"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
    "title": "Pasiklydę begalybėje",
    "original_title": "Above the Below",
    "year": 2026,
@@ -5653,31 +4722,6 @@
    "is_dubbed_lt": false,
    "booking_url": "https://www.apollokinas.lt/websales/show/427961",
    "movie_url": "https://www.apollokinas.lt/event/5490"
-  },
-  {
-   "cinema": "Apollo Kinas Akropolis",
-   "cinema_group": "apollo",
-   "title": "Jaunojo uošvio išbandymas",
-   "original_title": "Focker-in-Law",
-   "year": 2026,
-   "duration_minutes": 105,
-   "age_rating": "N-13",
-   "genres": [
-    "komedija"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8757/portrait_medium/JaunojoUosvioIsbandymas_2592x3840.jpg",
-   "auditorium": "5 salė",
-   "date": "2026-12-23",
-   "time": "21:40",
-   "starts_at": "2026-12-23T21:40:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427951",
-   "movie_url": "https://www.apollokinas.lt/event/5440"
   },
   {
    "cinema": "Apollo Kinas Akropolis",
@@ -6269,6 +5313,191 @@
   {
    "cinema": "Apollo Kinas Akropolis",
    "cinema_group": "apollo",
+   "title": "Piktieji paukščiai. Filmas 3",
+   "original_title": "Angry Birds Movie 3",
+   "year": 2026,
+   "duration_minutes": 98,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8806/portrait_medium/AngryBirds3-2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-26",
+   "time": "10:10",
+   "starts_at": "2026-12-26T10:10:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428107",
+   "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Kalėdų Senelio dirbtuvės",
+   "original_title": "Santa's Workshop",
+   "year": 2026,
+   "duration_minutes": 72,
+   "age_rating": "V",
+   "genres": [
+    "komedija",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8949/portrait_medium/Apollo_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-26",
+   "time": "10:10",
+   "starts_at": "2026-12-26T10:10:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428116",
+   "movie_url": "https://www.apollokinas.lt/event/5600"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
+   "original_title": "Avengers: Doomsday (Infinity Vision)",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "1 salė",
+   "date": "2026-12-26",
+   "time": "10:40",
+   "starts_at": "2026-12-26T10:40:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428099",
+   "movie_url": "https://www.apollokinas.lt/event/5639"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "4 salė",
+   "date": "2026-12-26",
+   "time": "11:50",
+   "starts_at": "2026-12-26T11:50:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428120",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-26",
+   "time": "12:20",
+   "starts_at": "2026-12-26T12:20:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428114",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Piktieji paukščiai. Filmas 3",
+   "original_title": "Angry Birds Movie 3",
+   "year": 2026,
+   "duration_minutes": 98,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8806/portrait_medium/AngryBirds3-2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-26",
+   "time": "12:30",
+   "starts_at": "2026-12-26T12:30:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428108",
+   "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
+   "original_title": "Avengers: Doomsday (Infinity Vision)",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "1 salė",
+   "date": "2026-12-26",
+   "time": "14:10",
+   "starts_at": "2026-12-26T14:10:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428100",
+   "movie_url": "https://www.apollokinas.lt/event/5639"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
    "title": "Džiumandži: didysis pabėgimas",
    "original_title": "Jumanji: Open World",
    "year": 2026,
@@ -6294,6 +5523,113 @@
   {
    "cinema": "Apollo Kinas Akropolis",
    "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "4 salė",
+   "date": "2026-12-26",
+   "time": "15:10",
+   "starts_at": "2026-12-26T15:10:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428121",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Piktieji paukščiai. Filmas 3",
+   "original_title": "Angry Birds Movie 3",
+   "year": 2026,
+   "duration_minutes": 98,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8806/portrait_medium/AngryBirds3-2592x3840.jpg",
+   "auditorium": "5 salė",
+   "date": "2026-12-26",
+   "time": "15:30",
+   "starts_at": "2026-12-26T15:30:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428127",
+   "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-26",
+   "time": "15:40",
+   "starts_at": "2026-12-26T15:40:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428115",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
+   "original_title": "Avengers: Doomsday (Infinity Vision)",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "1 salė",
+   "date": "2026-12-26",
+   "time": "17:40",
+   "starts_at": "2026-12-26T17:40:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428101",
+   "movie_url": "https://www.apollokinas.lt/event/5639"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
    "title": "Džiumandži: didysis pabėgimas",
    "original_title": "Jumanji: Open World",
    "year": 2026,
@@ -6315,6 +5651,589 @@
    "is_dubbed_lt": true,
    "booking_url": "https://www.apollokinas.lt/websales/show/426925",
    "movie_url": "https://www.apollokinas.lt/event/5591"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "5 salė",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "starts_at": "2026-12-26T18:00:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428126",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "4 salė",
+   "date": "2026-12-26",
+   "time": "18:30",
+   "starts_at": "2026-12-26T18:30:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428122",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-26",
+   "time": "20:50",
+   "starts_at": "2026-12-26T20:50:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428106",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "1 salė",
+   "date": "2026-12-26",
+   "time": "21:00",
+   "starts_at": "2026-12-26T21:00:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428098",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Kalėdų Senelio dirbtuvės",
+   "original_title": "Santa's Workshop",
+   "year": 2026,
+   "duration_minutes": 72,
+   "age_rating": "V",
+   "genres": [
+    "komedija",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8949/portrait_medium/Apollo_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-27",
+   "time": "10:10",
+   "starts_at": "2026-12-27T10:10:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428119",
+   "movie_url": "https://www.apollokinas.lt/event/5600"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Piktieji paukščiai. Filmas 3",
+   "original_title": "Angry Birds Movie 3",
+   "year": 2026,
+   "duration_minutes": 98,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8806/portrait_medium/AngryBirds3-2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-27",
+   "time": "10:10",
+   "starts_at": "2026-12-27T10:10:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428110",
+   "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
+   "original_title": "Avengers: Doomsday (Infinity Vision)",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "1 salė",
+   "date": "2026-12-27",
+   "time": "10:40",
+   "starts_at": "2026-12-27T10:40:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428103",
+   "movie_url": "https://www.apollokinas.lt/event/5639"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "4 salė",
+   "date": "2026-12-27",
+   "time": "11:50",
+   "starts_at": "2026-12-27T11:50:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428123",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-27",
+   "time": "12:20",
+   "starts_at": "2026-12-27T12:20:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428117",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Piktieji paukščiai. Filmas 3",
+   "original_title": "Angry Birds Movie 3",
+   "year": 2026,
+   "duration_minutes": 98,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8806/portrait_medium/AngryBirds3-2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-27",
+   "time": "12:40",
+   "starts_at": "2026-12-27T12:40:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428111",
+   "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
+   "original_title": "Avengers: Doomsday (Infinity Vision)",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "1 salė",
+   "date": "2026-12-27",
+   "time": "14:10",
+   "starts_at": "2026-12-27T14:10:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428104",
+   "movie_url": "https://www.apollokinas.lt/event/5639"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Džiumandži: didysis pabėgimas",
+   "original_title": "Jumanji: Open World",
+   "year": 2026,
+   "duration_minutes": 118,
+   "age_rating": "N-13",
+   "genres": [
+    "komedija",
+    "veiksmo",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8939/portrait_medium/Jumanji3_LT_Manhole_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-27",
+   "time": "15:10",
+   "starts_at": "2026-12-27T15:10:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428112",
+   "movie_url": "https://www.apollokinas.lt/event/5591"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "4 salė",
+   "date": "2026-12-27",
+   "time": "15:10",
+   "starts_at": "2026-12-27T15:10:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428124",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Piktieji paukščiai. Filmas 3",
+   "original_title": "Angry Birds Movie 3",
+   "year": 2026,
+   "duration_minutes": 98,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8806/portrait_medium/AngryBirds3-2592x3840.jpg",
+   "auditorium": "6 salė",
+   "date": "2026-12-27",
+   "time": "15:30",
+   "starts_at": "2026-12-27T15:30:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428130",
+   "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-27",
+   "time": "15:40",
+   "starts_at": "2026-12-27T15:40:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428118",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
+   "original_title": "Avengers: Doomsday (Infinity Vision)",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "1 salė",
+   "date": "2026-12-27",
+   "time": "17:40",
+   "starts_at": "2026-12-27T17:40:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428105",
+   "movie_url": "https://www.apollokinas.lt/event/5639"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Džiumandži: didysis pabėgimas",
+   "original_title": "Jumanji: Open World",
+   "year": 2026,
+   "duration_minutes": 118,
+   "age_rating": "N-13",
+   "genres": [
+    "komedija",
+    "veiksmo",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8939/portrait_medium/Jumanji3_LT_Manhole_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "starts_at": "2026-12-27T18:00:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428113",
+   "movie_url": "https://www.apollokinas.lt/event/5591"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "6 salė",
+   "date": "2026-12-27",
+   "time": "18:10",
+   "starts_at": "2026-12-27T18:10:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428129",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "4 salė",
+   "date": "2026-12-27",
+   "time": "18:30",
+   "starts_at": "2026-12-27T18:30:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428125",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Athimanoharam",
+   "original_title": "Athimanoharam",
+   "year": 2026,
+   "duration_minutes": 160,
+   "age_rating": "N-13",
+   "genres": [
+    "drama"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8993/portrait_medium/2592x3840.jpg",
+   "auditorium": "5 salė",
+   "date": "2026-12-27",
+   "time": "20:30",
+   "starts_at": "2026-12-27T20:30:00+02:00",
+   "format": "2D",
+   "language": null,
+   "subtitles": [
+    "EN"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428128",
+   "movie_url": "https://www.apollokinas.lt/event/5641"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-27",
+   "time": "20:50",
+   "starts_at": "2026-12-27T20:50:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428109",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Akropolis",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "1 salė",
+   "date": "2026-12-27",
+   "time": "21:00",
+   "starts_at": "2026-12-27T21:00:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428102",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
   },
   {
    "cinema": "Apollo Kinas Akropolis",
@@ -6523,709 +6442,27 @@
    "movie_url": "https://www.apollokinas.lt/event/5589"
   },
   {
-   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema": "Apollo Kinas Akropolis",
    "cinema_group": "apollo",
-   "title": "Kalėdų Senelio dirbtuvės",
-   "original_title": "Santa's Workshop",
-   "year": 2026,
-   "duration_minutes": 72,
-   "age_rating": "V",
-   "genres": [
-    "komedija",
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8949/portrait_medium/Apollo_2592x3840.jpg",
-   "auditorium": "5 salė",
-   "date": "2026-12-18",
-   "time": "10:30",
-   "starts_at": "2026-12-18T10:30:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/424947",
-   "movie_url": "https://www.apollokinas.lt/event/5600"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Kalėdų Senelio dirbtuvės",
-   "original_title": "Santa's Workshop",
-   "year": 2026,
-   "duration_minutes": 72,
-   "age_rating": "V",
-   "genres": [
-    "komedija",
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8949/portrait_medium/Apollo_2592x3840.jpg",
-   "auditorium": "6 salė",
-   "date": "2026-12-18",
-   "time": "10:30",
-   "starts_at": "2026-12-18T10:30:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/424948",
-   "movie_url": "https://www.apollokinas.lt/event/5600"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Katinas su skrybėle",
-   "original_title": "Cat in the Hat",
-   "year": 2026,
-   "duration_minutes": 107,
-   "age_rating": "N-7",
-   "genres": [
-    "komedija",
-    "nuotykių",
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8465/portrait_medium/CITH_LT_Marcus_EPstr_2592x3840.jpg",
-   "auditorium": "3 salė",
-   "date": "2026-12-18",
-   "time": "10:40",
-   "starts_at": "2026-12-18T10:40:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/425144",
-   "movie_url": "https://www.apollokinas.lt/event/5143"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Ponas Skrudžas ir Kalėdų dvasios",
-   "original_title": "Ebenezer",
-   "year": 2026,
-   "duration_minutes": 116,
-   "age_rating": "N-13",
-   "genres": [
-    "komedija",
-    "drama",
-    "fantastinis"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8857/portrait_medium/Ebenezer_2592x3840.jpg",
-   "auditorium": "4 salė",
-   "date": "2026-12-18",
-   "time": "10:40",
-   "starts_at": "2026-12-18T10:40:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/425148",
-   "movie_url": "https://www.apollokinas.lt/event/5514"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Kalėdų Senelio dirbtuvės",
-   "original_title": "Santa's Workshop",
-   "year": 2026,
-   "duration_minutes": 72,
-   "age_rating": "V",
-   "genres": [
-    "komedija",
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8949/portrait_medium/Apollo_2592x3840.jpg",
-   "auditorium": "2 salė",
-   "date": "2026-12-18",
-   "time": "11:00",
-   "starts_at": "2026-12-18T11:00:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/425544",
-   "movie_url": "https://www.apollokinas.lt/event/5600"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Kopa. Trečia dalis",
-   "original_title": "Dune: Part Three",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "1 Elektrum salė",
-   "date": "2026-12-18",
-   "time": "11:20",
-   "starts_at": "2026-12-18T11:20:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/423610",
-   "movie_url": "https://www.apollokinas.lt/event/5383"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Asteriksas: Nubijos karalystė",
-   "original_title": "Asterix: The Kingdom of Nubia",
-   "year": 2026,
-   "duration_minutes": 86,
-   "age_rating": "N-7",
-   "genres": [
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8957/portrait_medium/Asterix_TKON_LT_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "6 salė",
-   "date": "2026-12-18",
-   "time": "12:40",
-   "starts_at": "2026-12-18T12:40:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427753",
-   "movie_url": "https://www.apollokinas.lt/event/5608"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Kalėdų Senelio dirbtuvės",
-   "original_title": "Santa's Workshop",
-   "year": 2026,
-   "duration_minutes": 72,
-   "age_rating": "V",
-   "genres": [
-    "komedija",
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8949/portrait_medium/Apollo_2592x3840.jpg",
-   "auditorium": "2 salė",
-   "date": "2026-12-18",
-   "time": "12:55",
-   "starts_at": "2026-12-18T12:55:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427722",
-   "movie_url": "https://www.apollokinas.lt/event/5600"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Ponas Skrudžas ir Kalėdų dvasios",
-   "original_title": "Ebenezer",
-   "year": 2026,
-   "duration_minutes": 116,
-   "age_rating": "N-13",
-   "genres": [
-    "komedija",
-    "drama",
-    "fantastinis"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8857/portrait_medium/Ebenezer_2592x3840.jpg",
-   "auditorium": "5 salė",
-   "date": "2026-12-18",
-   "time": "13:00",
-   "starts_at": "2026-12-18T13:00:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/426906",
-   "movie_url": "https://www.apollokinas.lt/event/5514"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Kerų karalystė",
-   "original_title": "Hexed",
-   "year": 2026,
-   "duration_minutes": 111,
-   "age_rating": "N-7",
-   "genres": [
-    "komedija",
-    "nuotykių",
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8810/portrait_medium/Hexed_2592x3840.jpg",
-   "auditorium": "3 salė",
-   "date": "2026-12-18",
-   "time": "13:10",
-   "starts_at": "2026-12-18T13:10:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427723",
-   "movie_url": "https://www.apollokinas.lt/event/5475"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "4 salė",
-   "date": "2026-12-18",
-   "time": "14:00",
-   "starts_at": "2026-12-18T14:00:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427736",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Kopa. Trečia dalis",
-   "original_title": "Dune: Part Three",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "1 Elektrum salė",
-   "date": "2026-12-18",
-   "time": "14:40",
-   "starts_at": "2026-12-18T14:40:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/423609",
-   "movie_url": "https://www.apollokinas.lt/event/5383"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "2 salė",
-   "date": "2026-12-18",
-   "time": "14:50",
-   "starts_at": "2026-12-18T14:50:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/426946",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Asteriksas: Nubijos karalystė",
-   "original_title": "Asterix: The Kingdom of Nubia",
-   "year": 2026,
-   "duration_minutes": 86,
-   "age_rating": "N-7",
-   "genres": [
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8957/portrait_medium/Asterix_TKON_LT_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "6 salė",
-   "date": "2026-12-18",
-   "time": "15:00",
-   "starts_at": "2026-12-18T15:00:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427754",
-   "movie_url": "https://www.apollokinas.lt/event/5608"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Kopa. Trečia dalis",
-   "original_title": "Dune: Part Three",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "5 salė",
-   "date": "2026-12-18",
-   "time": "15:40",
-   "starts_at": "2026-12-18T15:40:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427743",
-   "movie_url": "https://www.apollokinas.lt/event/5383"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Kerų karalystė",
-   "original_title": "Hexed",
-   "year": 2026,
-   "duration_minutes": 111,
-   "age_rating": "N-7",
-   "genres": [
-    "komedija",
-    "nuotykių",
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8810/portrait_medium/Hexed_2592x3840.jpg",
-   "auditorium": "3 salė",
-   "date": "2026-12-18",
-   "time": "15:50",
-   "starts_at": "2026-12-18T15:50:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427724",
-   "movie_url": "https://www.apollokinas.lt/event/5475"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Bado žaidynės: aukų dienai auštant",
-   "original_title": "Hunger Games: Sunrise on the Reaping",
-   "year": 2026,
-   "duration_minutes": 158,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "romantinis",
-    "fantastinis"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8592/portrait_medium/HungerGamesSOTR_Arena_LT_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "6 salė",
-   "date": "2026-12-18",
-   "time": "17:20",
-   "starts_at": "2026-12-18T17:20:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427751",
-   "movie_url": "https://www.apollokinas.lt/event/5270"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Kopa. Trečia dalis",
-   "original_title": "Dune: Part Three",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "1 Elektrum salė",
-   "date": "2026-12-18",
-   "time": "18:00",
-   "starts_at": "2026-12-18T18:00:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/423605",
-   "movie_url": "https://www.apollokinas.lt/event/5383"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "2 salė",
-   "date": "2026-12-18",
-   "time": "18:10",
-   "starts_at": "2026-12-18T18:10:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/424295",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "3 salė",
-   "date": "2026-12-18",
-   "time": "18:30",
-   "starts_at": "2026-12-18T18:30:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/426955",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Jaunojo uošvio išbandymas",
-   "original_title": "Focker-in-Law",
-   "year": 2026,
-   "duration_minutes": 105,
-   "age_rating": "N-13",
-   "genres": [
-    "komedija"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8757/portrait_medium/JaunojoUosvioIsbandymas_2592x3840.jpg",
-   "auditorium": "5 salė",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "starts_at": "2026-12-18T19:00:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427744",
-   "movie_url": "https://www.apollokinas.lt/event/5440"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "4 salė",
-   "date": "2026-12-18",
-   "time": "20:10",
-   "starts_at": "2026-12-18T20:10:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427735",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas",
-   "original_title": "Avengers: Doomsday",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "6 salė",
-   "date": "2026-12-18",
-   "time": "20:50",
-   "starts_at": "2026-12-18T20:50:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427752",
-   "movie_url": "https://www.apollokinas.lt/event/5295"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
-   "original_title": "Avengers: Doomsday (Infinity Vision)",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
-   "auditorium": "1 Elektrum salė",
-   "date": "2026-12-18",
-   "time": "21:10",
-   "starts_at": "2026-12-18T21:10:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/423608",
-   "movie_url": "https://www.apollokinas.lt/event/5639"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Aš būsiu Rokis",
-   "original_title": "I Play Rocky",
-   "year": 2026,
-   "duration_minutes": 128,
-   "age_rating": "N-13",
-   "genres": [
-    "drama",
-    "biografinis"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8940/portrait_medium/IPlayRocky_LT_Alt_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "5 salė",
-   "date": "2026-12-18",
-   "time": "21:30",
-   "starts_at": "2026-12-18T21:30:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427745",
-   "movie_url": "https://www.apollokinas.lt/event/5592"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Kopa. Trečia dalis",
-   "original_title": "Dune: Part Three",
-   "year": 2026,
-   "duration_minutes": 150,
-   "age_rating": "N-13",
-   "genres": [
-    "veiksmo",
-    "mokslinė fantastika",
-    "nuotykių"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
-   "auditorium": "2 salė",
-   "date": "2026-12-18",
-   "time": "21:45",
-   "starts_at": "2026-12-18T21:45:00+02:00",
-   "format": "2D",
-   "language": "EN",
-   "subtitles": [
-    "LT"
-   ],
-   "is_dubbed_lt": false,
-   "booking_url": "https://www.apollokinas.lt/websales/show/424296",
-   "movie_url": "https://www.apollokinas.lt/event/5383"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
-   "title": "Instruktorius",
-   "original_title": "Instructor",
-   "year": 2026,
-   "duration_minutes": 90,
+   "title": "Barakuda",
+   "original_title": "Barracuda",
+   "year": 2027,
+   "duration_minutes": 117,
    "age_rating": "N-16",
    "genres": [
-    "komedija"
+    "drama"
    ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8891/portrait_medium/EZK_2480x3543.jpg",
-   "auditorium": "3 salė",
-   "date": "2026-12-18",
-   "time": "21:50",
-   "starts_at": "2026-12-18T21:50:00+02:00",
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8937/portrait_medium/KPD_Barakuda_2592x3840.jpg",
+   "auditorium": "1 salė",
+   "date": "2027-01-09",
+   "time": "18:00",
+   "starts_at": "2027-01-09T18:00:00+02:00",
    "format": "2D",
    "language": "LT",
    "subtitles": [],
    "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/427725",
-   "movie_url": "https://www.apollokinas.lt/event/5545"
+   "booking_url": "https://www.apollokinas.lt/websales/show/427053",
+   "movie_url": "https://www.apollokinas.lt/event/5589"
   },
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
@@ -9998,32 +9235,6 @@
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
    "cinema_group": "apollo",
-   "title": "Kerų karalystė",
-   "original_title": "Hexed",
-   "year": 2026,
-   "duration_minutes": 111,
-   "age_rating": "N-7",
-   "genres": [
-    "komedija",
-    "nuotykių",
-    "animacinis",
-    "šeimos"
-   ],
-   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8810/portrait_medium/Hexed_2592x3840.jpg",
-   "auditorium": "6 salė",
-   "date": "2026-12-23",
-   "time": "10:20",
-   "starts_at": "2026-12-23T10:20:00+02:00",
-   "format": "2D",
-   "language": "LT",
-   "subtitles": [],
-   "is_dubbed_lt": true,
-   "booking_url": "https://www.apollokinas.lt/websales/show/428063",
-   "movie_url": "https://www.apollokinas.lt/event/5475"
-  },
-  {
-   "cinema": "Apollo Kinas Vilnius Outlet",
-   "cinema_group": "apollo",
    "title": "Piktieji paukščiai. Filmas 3",
    "original_title": "Angry Birds Movie 3",
    "year": 2026,
@@ -10046,6 +9257,32 @@
    "is_dubbed_lt": true,
    "booking_url": "https://www.apollokinas.lt/websales/show/428005",
    "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Kerų karalystė",
+   "original_title": "Hexed",
+   "year": 2026,
+   "duration_minutes": 111,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8810/portrait_medium/Hexed_2592x3840.jpg",
+   "auditorium": "6 salė",
+   "date": "2026-12-23",
+   "time": "10:20",
+   "starts_at": "2026-12-23T10:20:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428063",
+   "movie_url": "https://www.apollokinas.lt/event/5475"
   },
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
@@ -11143,6 +10380,191 @@
     "nuotykių"
    ],
    "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8939/portrait_medium/Jumanji3_LT_Manhole_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-25",
+   "time": "12:10",
+   "starts_at": "2026-12-25T12:10:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428156",
+   "movie_url": "https://www.apollokinas.lt/event/5591"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-25",
+   "time": "12:20",
+   "starts_at": "2026-12-25T12:20:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428142",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Piktieji paukščiai. Filmas 3",
+   "original_title": "Angry Birds Movie 3",
+   "year": 2026,
+   "duration_minutes": 98,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8806/portrait_medium/AngryBirds3-2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2026-12-25",
+   "time": "12:40",
+   "starts_at": "2026-12-25T12:40:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/426921",
+   "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "4 salė",
+   "date": "2026-12-25",
+   "time": "12:50",
+   "starts_at": "2026-12-25T12:50:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428165",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-25",
+   "time": "14:50",
+   "starts_at": "2026-12-25T14:50:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428155",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Piktieji paukščiai. Filmas 3",
+   "original_title": "Angry Birds Movie 3",
+   "year": 2026,
+   "duration_minutes": 98,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8806/portrait_medium/AngryBirds3-2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2026-12-25",
+   "time": "15:20",
+   "starts_at": "2026-12-25T15:20:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/426922",
+   "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-25",
+   "time": "15:40",
+   "starts_at": "2026-12-25T15:40:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428143",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Džiumandži: didysis pabėgimas",
+   "original_title": "Jumanji: Open World",
+   "year": 2026,
+   "duration_minutes": 118,
+   "age_rating": "N-13",
+   "genres": [
+    "komedija",
+    "veiksmo",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8939/portrait_medium/Jumanji3_LT_Manhole_Markus_EPstr_2592x3840.jpg",
    "auditorium": "1 Elektrum salė",
    "date": "2026-12-25",
    "time": "18:00",
@@ -11153,6 +10575,1012 @@
    "is_dubbed_lt": true,
    "booking_url": "https://www.apollokinas.lt/websales/show/426923",
    "movie_url": "https://www.apollokinas.lt/event/5591"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-25",
+   "time": "18:10",
+   "starts_at": "2026-12-25T18:10:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428154",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Džiumandži: didysis pabėgimas",
+   "original_title": "Jumanji: Open World",
+   "year": 2026,
+   "duration_minutes": 118,
+   "age_rating": "N-13",
+   "genres": [
+    "komedija",
+    "veiksmo",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8939/portrait_medium/Jumanji3_LT_Manhole_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-25",
+   "time": "19:00",
+   "starts_at": "2026-12-25T19:00:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428145",
+   "movie_url": "https://www.apollokinas.lt/event/5591"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
+   "original_title": "Avengers: Doomsday (Infinity Vision)",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2026-12-25",
+   "time": "20:50",
+   "starts_at": "2026-12-25T20:50:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428131",
+   "movie_url": "https://www.apollokinas.lt/event/5639"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-25",
+   "time": "21:40",
+   "starts_at": "2026-12-25T21:40:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428144",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Piktieji paukščiai. Filmas 3",
+   "original_title": "Angry Birds Movie 3",
+   "year": 2026,
+   "duration_minutes": 98,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8806/portrait_medium/AngryBirds3-2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2026-12-26",
+   "time": "10:20",
+   "starts_at": "2026-12-26T10:20:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428134",
+   "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Džiumandži: didysis pabėgimas",
+   "original_title": "Jumanji: Open World",
+   "year": 2026,
+   "duration_minutes": 118,
+   "age_rating": "N-13",
+   "genres": [
+    "komedija",
+    "veiksmo",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8939/portrait_medium/Jumanji3_LT_Manhole_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "5 salė",
+   "date": "2026-12-26",
+   "time": "10:40",
+   "starts_at": "2026-12-26T10:40:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428170",
+   "movie_url": "https://www.apollokinas.lt/event/5591"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-26",
+   "time": "11:00",
+   "starts_at": "2026-12-26T11:00:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428158",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-26",
+   "time": "11:10",
+   "starts_at": "2026-12-26T11:10:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428146",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "4 salė",
+   "date": "2026-12-26",
+   "time": "12:10",
+   "starts_at": "2026-12-26T12:10:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428166",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Piktieji paukščiai. Filmas 3",
+   "original_title": "Angry Birds Movie 3",
+   "year": 2026,
+   "duration_minutes": 98,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8806/portrait_medium/AngryBirds3-2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2026-12-26",
+   "time": "12:50",
+   "starts_at": "2026-12-26T12:50:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428132",
+   "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Džiumandži: didysis pabėgimas",
+   "original_title": "Jumanji: Open World",
+   "year": 2026,
+   "duration_minutes": 118,
+   "age_rating": "N-13",
+   "genres": [
+    "komedija",
+    "veiksmo",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8939/portrait_medium/Jumanji3_LT_Manhole_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "5 salė",
+   "date": "2026-12-26",
+   "time": "13:30",
+   "starts_at": "2026-12-26T13:30:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428171",
+   "movie_url": "https://www.apollokinas.lt/event/5591"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-26",
+   "time": "14:20",
+   "starts_at": "2026-12-26T14:20:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428159",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-26",
+   "time": "14:40",
+   "starts_at": "2026-12-26T14:40:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428147",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "4 salė",
+   "date": "2026-12-26",
+   "time": "15:30",
+   "starts_at": "2026-12-26T15:30:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428167",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Piktieji paukščiai. Filmas 3",
+   "original_title": "Angry Birds Movie 3",
+   "year": 2026,
+   "duration_minutes": 98,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8806/portrait_medium/AngryBirds3-2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2026-12-26",
+   "time": "15:30",
+   "starts_at": "2026-12-26T15:30:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428133",
+   "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Džiumandži: didysis pabėgimas",
+   "original_title": "Jumanji: Open World",
+   "year": 2026,
+   "duration_minutes": 118,
+   "age_rating": "N-13",
+   "genres": [
+    "komedija",
+    "veiksmo",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8939/portrait_medium/Jumanji3_LT_Manhole_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-26",
+   "time": "17:40",
+   "starts_at": "2026-12-26T17:40:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428160",
+   "movie_url": "https://www.apollokinas.lt/event/5591"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "starts_at": "2026-12-26T18:00:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428148",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
+   "original_title": "Avengers: Doomsday (Infinity Vision)",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2026-12-26",
+   "time": "18:10",
+   "starts_at": "2026-12-26T18:10:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428136",
+   "movie_url": "https://www.apollokinas.lt/event/5639"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-26",
+   "time": "20:30",
+   "starts_at": "2026-12-26T20:30:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428157",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-26",
+   "time": "21:20",
+   "starts_at": "2026-12-26T21:20:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428149",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
+   "original_title": "Avengers: Doomsday (Infinity Vision)",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2026-12-26",
+   "time": "21:35",
+   "starts_at": "2026-12-26T21:35:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428135",
+   "movie_url": "https://www.apollokinas.lt/event/5639"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Piktieji paukščiai. Filmas 3",
+   "original_title": "Angry Birds Movie 3",
+   "year": 2026,
+   "duration_minutes": 98,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8806/portrait_medium/AngryBirds3-2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2026-12-27",
+   "time": "10:20",
+   "starts_at": "2026-12-27T10:20:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428137",
+   "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Džiumandži: didysis pabėgimas",
+   "original_title": "Jumanji: Open World",
+   "year": 2026,
+   "duration_minutes": 118,
+   "age_rating": "N-13",
+   "genres": [
+    "komedija",
+    "veiksmo",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8939/portrait_medium/Jumanji3_LT_Manhole_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "5 salė",
+   "date": "2026-12-27",
+   "time": "10:40",
+   "starts_at": "2026-12-27T10:40:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428172",
+   "movie_url": "https://www.apollokinas.lt/event/5591"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-27",
+   "time": "11:00",
+   "starts_at": "2026-12-27T11:00:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428161",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-27",
+   "time": "11:10",
+   "starts_at": "2026-12-27T11:10:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428150",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "4 salė",
+   "date": "2026-12-27",
+   "time": "12:10",
+   "starts_at": "2026-12-27T12:10:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428168",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Piktieji paukščiai. Filmas 3",
+   "original_title": "Angry Birds Movie 3",
+   "year": 2026,
+   "duration_minutes": 98,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8806/portrait_medium/AngryBirds3-2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2026-12-27",
+   "time": "12:50",
+   "starts_at": "2026-12-27T12:50:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428138",
+   "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Džiumandži: didysis pabėgimas",
+   "original_title": "Jumanji: Open World",
+   "year": 2026,
+   "duration_minutes": 118,
+   "age_rating": "N-13",
+   "genres": [
+    "komedija",
+    "veiksmo",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8939/portrait_medium/Jumanji3_LT_Manhole_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "5 salė",
+   "date": "2026-12-27",
+   "time": "13:30",
+   "starts_at": "2026-12-27T13:30:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428173",
+   "movie_url": "https://www.apollokinas.lt/event/5591"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-27",
+   "time": "14:20",
+   "starts_at": "2026-12-27T14:20:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428162",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-27",
+   "time": "14:40",
+   "starts_at": "2026-12-27T14:40:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428151",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas",
+   "original_title": "Avengers: Doomsday",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8622/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "4 salė",
+   "date": "2026-12-27",
+   "time": "15:30",
+   "starts_at": "2026-12-27T15:30:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428169",
+   "movie_url": "https://www.apollokinas.lt/event/5295"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Piktieji paukščiai. Filmas 3",
+   "original_title": "Angry Birds Movie 3",
+   "year": 2026,
+   "duration_minutes": 98,
+   "age_rating": "N-7",
+   "genres": [
+    "komedija",
+    "nuotykių",
+    "animacinis",
+    "šeimos"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8806/portrait_medium/AngryBirds3-2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2026-12-27",
+   "time": "15:30",
+   "starts_at": "2026-12-27T15:30:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428139",
+   "movie_url": "https://www.apollokinas.lt/event/5471"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Džiumandži: didysis pabėgimas",
+   "original_title": "Jumanji: Open World",
+   "year": 2026,
+   "duration_minutes": 118,
+   "age_rating": "N-13",
+   "genres": [
+    "komedija",
+    "veiksmo",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8939/portrait_medium/Jumanji3_LT_Manhole_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-27",
+   "time": "17:40",
+   "starts_at": "2026-12-27T17:40:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428164",
+   "movie_url": "https://www.apollokinas.lt/event/5591"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "starts_at": "2026-12-27T18:00:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428152",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
+   "original_title": "Avengers: Doomsday (Infinity Vision)",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2026-12-27",
+   "time": "18:10",
+   "starts_at": "2026-12-27T18:10:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428140",
+   "movie_url": "https://www.apollokinas.lt/event/5639"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "3 salė",
+   "date": "2026-12-27",
+   "time": "20:30",
+   "starts_at": "2026-12-27T20:30:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428163",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Kopa. Trečia dalis",
+   "original_title": "Dune: Part Three",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8718/portrait_medium/Dune3_LT_Standoff_Markus_EPstr_2592x3840.jpg",
+   "auditorium": "2 salė",
+   "date": "2026-12-27",
+   "time": "21:20",
+   "starts_at": "2026-12-27T21:20:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428153",
+   "movie_url": "https://www.apollokinas.lt/event/5383"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Keršytojai. Daktaro Doomo iškilimas (Infinity Vision)",
+   "original_title": "Avengers: Doomsday (Infinity Vision)",
+   "year": 2026,
+   "duration_minutes": 150,
+   "age_rating": "N-13",
+   "genres": [
+    "veiksmo",
+    "mokslinė fantastika",
+    "nuotykių"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8990/portrait_medium/Doomsday-2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2026-12-27",
+   "time": "21:35",
+   "starts_at": "2026-12-27T21:35:00+02:00",
+   "format": "2D",
+   "language": "EN",
+   "subtitles": [
+    "LT"
+   ],
+   "is_dubbed_lt": false,
+   "booking_url": "https://www.apollokinas.lt/websales/show/428141",
+   "movie_url": "https://www.apollokinas.lt/event/5639"
   },
   {
    "cinema": "Apollo Kinas Vilnius Outlet",
@@ -11306,6 +11734,29 @@
    "subtitles": [],
    "is_dubbed_lt": true,
    "booking_url": "https://www.apollokinas.lt/websales/show/427055",
+   "movie_url": "https://www.apollokinas.lt/event/5589"
+  },
+  {
+   "cinema": "Apollo Kinas Vilnius Outlet",
+   "cinema_group": "apollo",
+   "title": "Barakuda",
+   "original_title": "Barracuda",
+   "year": 2027,
+   "duration_minutes": 117,
+   "age_rating": "N-16",
+   "genres": [
+    "drama"
+   ],
+   "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8937/portrait_medium/KPD_Barakuda_2592x3840.jpg",
+   "auditorium": "1 Elektrum salė",
+   "date": "2027-01-09",
+   "time": "18:30",
+   "starts_at": "2027-01-09T18:30:00+02:00",
+   "format": "2D",
+   "language": "LT",
+   "subtitles": [],
+   "is_dubbed_lt": true,
+   "booking_url": "https://www.apollokinas.lt/websales/show/427056",
    "movie_url": "https://www.apollokinas.lt/event/5589"
   }
  ]
