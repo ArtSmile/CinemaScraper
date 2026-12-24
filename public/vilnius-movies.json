@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23T22:43:59+02:00",
+  "updated_at": "2026-12-24T03:30:26+02:00",
   "timezone": "Europe/Vilnius",
-  "date_from": "2026-12-23",
-  "date_to": "2027-01-13",
+  "date_from": "2026-12-24",
+  "date_to": "2027-01-14",
   "horizon_days": 21,
   "stats": {
-    "total_movies": 69,
-    "total_showtimes": 1277,
+    "total_movies": 72,
+    "total_showtimes": 1280,
     "cinemas": {
       "Forum Cinemas Vingis": {
         "source": "forum",
@@ -37,19 +37,19 @@
       "Skalvija": {
         "source": "skalvija",
         "movies": 29,
-        "showtimes": 61,
+        "showtimes": 62,
         "status": "ok"
       },
       "Pasaka Senamiestis": {
         "source": "pasaka",
-        "movies": 33,
-        "showtimes": 126,
+        "movies": 34,
+        "showtimes": 127,
         "status": "ok"
       },
       "Pasaka Paupys": {
         "source": "pasaka",
-        "movies": 26,
-        "showtimes": 97,
+        "movies": 27,
+        "showtimes": 98,
         "status": "ok"
       }
     }
@@ -59,185 +59,11 @@
       "source": "apollo",
       "cinema": "Apollo Kinas (Akropolis & Vilnius Outlet)",
       "level": "warning",
-      "message": "сайты закрыты для GitHub Actions (apollokinas.lt — Apollo Kinas Akropolis: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1019&dt=23.12.2026&nrOfDays=22); Apollo Kinas Vilnius Outlet: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1024&dt=23.12.2026&nrOfDays=22); cinema.lt — HTTP 403 Forbidden (https://cinema.lt/kino-teatro-apollo-kinas-akropolyje-repertuaras)). Показано расписание из кэша от 2026-12-23T15:38:51+02:00 (источник: apollokinas.lt).",
-      "timestamp": "2026-12-23T22:43:59+02:00"
+      "message": "сайты закрыты для GitHub Actions (apollokinas.lt — Apollo Kinas Akropolis: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1019&dt=24.12.2026&nrOfDays=22); Apollo Kinas Vilnius Outlet: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1024&dt=24.12.2026&nrOfDays=22); cinema.lt — HTTP 403 Forbidden (https://cinema.lt/kino-teatro-apollo-kinas-vilnius-outlet-repertuaras)). Показано расписание из кэша от 2026-12-23T15:38:51+02:00 (источник: apollokinas.lt).",
+      "timestamp": "2026-12-24T03:30:26+02:00"
     }
   ],
   "movies": [
-    {
-      "id": "conte-d-hiver",
-      "title": "Žiemos pasaka",
-      "original_title": "Conte d'hiver",
-      "year": 1992,
-      "duration_minutes": 114,
-      "age_rating": "N-13",
-      "genres": [
-        "Drama"
-      ],
-      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/10410b562ae271d5b6a4d3e34d2e7989-467x700.webp",
-      "cinemas": [
-        "Skalvija"
-      ],
-      "languages": [
-        "FR"
-      ],
-      "showtimes": [
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-23",
-          "time": "18:15",
-          "starts_at": "2026-12-23T18:15:00+02:00",
-          "format": "2D",
-          "language": "FR",
-          "subtitles": [
-            "FR",
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3616c88-3f15-4ec0-8f00-fd6309042bb8",
-          "movie_url": "https://skalvija.lt/filmas/conte-dhiver/"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-27",
-          "time": "18:00",
-          "starts_at": "2026-12-27T18:00:00+02:00",
-          "format": "2D",
-          "language": "FR",
-          "subtitles": [
-            "FR",
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3616c9c-f6b1-4d85-a7c3-58b4cdc6a40d",
-          "movie_url": "https://skalvija.lt/filmas/conte-dhiver/"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2027-01-02",
-          "time": "17:40",
-          "starts_at": "2027-01-02T17:40:00+02:00",
-          "format": "2D",
-          "language": "FR",
-          "subtitles": [
-            "FR",
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3616cb4-e91d-42cf-a32c-b35d751ea86e",
-          "movie_url": "https://skalvija.lt/filmas/conte-dhiver/"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2027-01-04",
-          "time": "19:30",
-          "starts_at": "2027-01-04T19:30:00+02:00",
-          "format": "2D",
-          "language": "FR",
-          "subtitles": [
-            "FR",
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3616cce-6ffc-4847-945a-5f323e1cfaca",
-          "movie_url": "https://skalvija.lt/filmas/conte-dhiver/"
-        }
-      ]
-    },
-    {
-      "id": "behemoth",
-      "title": "Behemotas!",
-      "original_title": "Behemoth!",
-      "year": 2026,
-      "duration_minutes": 127,
-      "age_rating": "N-13",
-      "genres": [
-        "Drama"
-      ],
-      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/6cc59c23e9888b790c9aa3beaa54cc28-467x700.webp",
-      "cinemas": [
-        "Skalvija",
-        "Pasaka Senamiestis"
-      ],
-      "languages": [
-        "EN"
-      ],
-      "showtimes": [
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-23",
-          "time": "20:30",
-          "starts_at": "2026-12-23T20:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "EN",
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a36b45fd-7902-4c9e-9a73-2f659b2f5529",
-          "movie_url": "https://skalvija.lt/filmas/behemotas-2/"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-27",
-          "time": "20:50",
-          "starts_at": "2026-12-27T20:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999155/",
-          "movie_url": "https://pasaka.lt/filmas/behemotas"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-03",
-          "time": "20:10",
-          "starts_at": "2027-01-03T20:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999743/",
-          "movie_url": "https://pasaka.lt/filmas/behemotas"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-05",
-          "time": "18:40",
-          "starts_at": "2027-01-05T18:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999780/",
-          "movie_url": "https://pasaka.lt/filmas/behemotas"
-        }
-      ]
-    },
     {
       "id": "asterix-le-royaume-de-nubie",
       "title": "Asteriksas: Nubijos karalystė",
@@ -15751,6 +15577,23 @@
           "is_dubbed_lt": false,
           "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3797747-03b3-4292-94e3-a47f8627ac88",
           "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-14",
+          "time": "16:00",
+          "starts_at": "2027-01-14T16:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "ES",
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a38355a2-149b-42f3-af9a-c9450afd5785",
+          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
         }
       ]
     },
@@ -18169,6 +18012,77 @@
       ]
     },
     {
+      "id": "conte-d-hiver",
+      "title": "Žiemos pasaka",
+      "original_title": "Conte d'hiver",
+      "year": 1992,
+      "duration_minutes": 114,
+      "age_rating": "N-13",
+      "genres": [
+        "Drama"
+      ],
+      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/10410b562ae271d5b6a4d3e34d2e7989-467x700.webp",
+      "cinemas": [
+        "Skalvija"
+      ],
+      "languages": [
+        "FR"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-27",
+          "time": "18:00",
+          "starts_at": "2026-12-27T18:00:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "FR",
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3616c9c-f6b1-4d85-a7c3-58b4cdc6a40d",
+          "movie_url": "https://skalvija.lt/filmas/conte-dhiver/"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-02",
+          "time": "17:40",
+          "starts_at": "2027-01-02T17:40:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "FR",
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3616cb4-e91d-42cf-a32c-b35d751ea86e",
+          "movie_url": "https://skalvija.lt/filmas/conte-dhiver/"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-04",
+          "time": "19:30",
+          "starts_at": "2027-01-04T19:30:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "FR",
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3616cce-6ffc-4847-945a-5f323e1cfaca",
+          "movie_url": "https://skalvija.lt/filmas/conte-dhiver/"
+        }
+      ]
+    },
+    {
       "id": "athimanoharam",
       "title": "Athimanoharam",
       "original_title": "Athimanoharam",
@@ -18199,6 +18113,74 @@
           "is_dubbed_lt": false,
           "booking_url": "https://www.apollokinas.lt/websales/show/428128",
           "movie_url": "https://www.apollokinas.lt/event/5641"
+        }
+      ]
+    },
+    {
+      "id": "behemoth",
+      "title": "Behemotas!",
+      "original_title": "Behemoth!",
+      "year": 2026,
+      "duration_minutes": 124,
+      "age_rating": "N-13",
+      "genres": [
+        "Drama"
+      ],
+      "poster_url": "https://api.pasaka.lt/storage/7279/conversions/behemotas-700x1000-poster.jpg",
+      "cinemas": [
+        "Pasaka Senamiestis"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-27",
+          "time": "20:50",
+          "starts_at": "2026-12-27T20:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999155/",
+          "movie_url": "https://pasaka.lt/filmas/behemotas"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-03",
+          "time": "20:10",
+          "starts_at": "2027-01-03T20:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999743/",
+          "movie_url": "https://pasaka.lt/filmas/behemotas"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-05",
+          "time": "18:40",
+          "starts_at": "2027-01-05T18:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999780/",
+          "movie_url": "https://pasaka.lt/filmas/behemotas"
         }
       ]
     },
@@ -20557,6 +20539,20 @@
           "is_dubbed_lt": true,
           "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a383550d-6c7c-4fed-a28e-08cb71e4c91e",
           "movie_url": "https://skalvija.lt/filmas/barakuda/"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-14",
+          "time": "20:40",
+          "starts_at": "2027-01-14T20:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a38355cf-2768-4059-a879-404baa91ac6a",
+          "movie_url": "https://skalvija.lt/filmas/barakuda/"
         }
       ]
     },
@@ -21133,6 +21129,114 @@
           "is_dubbed_lt": true,
           "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3777af8-b6b0-455e-96fa-52cc2c986911",
           "movie_url": "https://skalvija.lt/filmas/zuvies-diena-2/"
+        }
+      ]
+    },
+    {
+      "id": "wicker",
+      "title": "Šiaudinė meilė",
+      "original_title": "Wicker",
+      "year": 2026,
+      "duration_minutes": 105,
+      "age_rating": "N-16",
+      "genres": [
+        "Romantinė komedija",
+        "Fantastinis"
+      ],
+      "poster_url": "https://api.pasaka.lt/storage/7393/conversions/psk-bohemiski-vakarai-kortele-700x1000-2027-01-14-1-poster.jpg",
+      "cinemas": [
+        "Pasaka Senamiestis"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-14",
+          "time": "18:20",
+          "starts_at": "2027-01-14T18:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999261/",
+          "movie_url": "https://pasaka.lt/filmas/bohemiski-vakarai-siaudine-meile"
+        }
+      ]
+    },
+    {
+      "id": "pusher-ii",
+      "title": "Dyleris II",
+      "original_title": "Pusher II",
+      "year": 2004,
+      "duration_minutes": 100,
+      "age_rating": "N-18",
+      "genres": [
+        "Trileris"
+      ],
+      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/e9e4c16c84837daaeb8ac72550d33bdc-467x700.webp",
+      "cinemas": [
+        "Skalvija"
+      ],
+      "languages": [
+        "DA"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-14",
+          "time": "18:30",
+          "starts_at": "2027-01-14T18:30:00+02:00",
+          "format": "2D",
+          "language": "DA",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3799302-f2b4-4709-8134-10d19badc0d2",
+          "movie_url": "https://skalvija.lt/filmas/pusher-ii/"
+        }
+      ]
+    },
+    {
+      "id": "get-out",
+      "title": "Pradink",
+      "original_title": "Get Out",
+      "year": 2017,
+      "duration_minutes": 104,
+      "age_rating": "N-16",
+      "genres": [
+        "Juodoji komedija",
+        "Siaubo",
+        "Mistinis",
+        "Trileris"
+      ],
+      "poster_url": "https://api.pasaka.lt/storage/7387/conversions/psk-vk12-700x1000-2027-01-14-poster.jpg",
+      "cinemas": [
+        "Pasaka Paupys"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-14",
+          "time": "20:40",
+          "starts_at": "2027-01-14T20:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999259/",
+          "movie_url": "https://pasaka.lt/filmas/vidurnakcio-klyksmai-pradink"
         }
       ]
     }
