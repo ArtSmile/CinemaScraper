@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T22:41:00+02:00",
+  "updated_at": "2026-12-25T03:23:06+02:00",
   "timezone": "Europe/Vilnius",
-  "date_from": "2026-12-24",
-  "date_to": "2027-01-14",
+  "date_from": "2026-12-25",
+  "date_to": "2027-01-15",
   "horizon_days": 21,
   "stats": {
-    "total_movies": 73,
-    "total_showtimes": 1215,
+    "total_movies": 74,
+    "total_showtimes": 1219,
     "cinemas": {
       "Forum Cinemas Vingis": {
         "source": "forum",
@@ -36,8 +36,8 @@
       },
       "Skalvija": {
         "source": "skalvija",
-        "movies": 29,
-        "showtimes": 62,
+        "movies": 31,
+        "showtimes": 65,
         "status": "ok"
       },
       "Pasaka Senamiestis": {
@@ -48,8 +48,8 @@
       },
       "Pasaka Paupys": {
         "source": "pasaka",
-        "movies": 27,
-        "showtimes": 98,
+        "movies": 28,
+        "showtimes": 99,
         "status": "ok"
       }
     }
@@ -59,8 +59,8 @@
       "source": "apollo",
       "cinema": "Apollo Kinas (Akropolis & Vilnius Outlet)",
       "level": "warning",
-      "message": "сайты закрыты для GitHub Actions (apollokinas.lt — Apollo Kinas Akropolis: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1019&dt=24.12.2026&nrOfDays=22); Apollo Kinas Vilnius Outlet: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1024&dt=24.12.2026&nrOfDays=22); cinema.lt — HTTP 403 Forbidden (https://cinema.lt/kino-teatro-apollo-kinas-akropolyje-repertuaras)). Показано расписание из кэша от 2026-12-23T15:38:51+02:00 (источник: apollokinas.lt).",
-      "timestamp": "2026-12-24T22:41:00+02:00"
+      "message": "сайты закрыты для GitHub Actions (apollokinas.lt — Apollo Kinas Akropolis: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1019&dt=25.12.2026&nrOfDays=22); Apollo Kinas Vilnius Outlet: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1024&dt=25.12.2026&nrOfDays=22); cinema.lt — HTTP 403 Forbidden (https://cinema.lt/kino-teatro-apollo-kinas-akropolyje-repertuaras)). Показано расписание из кэша от 2026-12-23T15:38:51+02:00 (источник: apollokinas.lt).",
+      "timestamp": "2026-12-25T03:23:06+02:00"
     }
   ],
   "movies": [
@@ -4726,8 +4726,8 @@
       "age_rating": "N-7",
       "genres": [
         "Comedy",
-        "Adventure",
         "Family",
+        "Adventure",
         "komedija",
         "nuotykių",
         "animacinis",
@@ -4735,7 +4735,7 @@
         "Šeimai",
         "Animacija"
       ],
-      "poster_url": "https://medstore.forumcinemas.lt/AngryBirds32592x3840(Custom).jpg ",
+      "poster_url": "https://medstore.forumcinemas.lt/Piktiejipauksciai31000x1481.jpg",
       "cinemas": [
         "Apollo Kinas Vilnius Outlet",
         "Forum Cinemas Vingis",
@@ -17979,6 +17979,20 @@
           "is_dubbed_lt": false,
           "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3795f79-8595-4d09-9bce-05edd3b0850e",
           "movie_url": "https://skalvija.lt/filmas/debiutas/"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-15",
+          "time": "16:00",
+          "starts_at": "2027-01-15T16:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a38355fa-a501-4a34-af4f-4f4532f6d964",
+          "movie_url": "https://skalvija.lt/filmas/debiutas/"
         }
       ]
     },
@@ -20193,12 +20207,15 @@
       "duration_minutes": 105,
       "age_rating": "N-16",
       "genres": [
+        "Komedija",
         "Romantinė komedija",
         "Fantastinis"
       ],
-      "poster_url": "https://api.pasaka.lt/storage/7393/conversions/psk-bohemiski-vakarai-kortele-700x1000-2027-01-14-1-poster.jpg",
+      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/a43acb409f79bff26d649f1c6b89d64e-467x700.webp",
       "cinemas": [
-        "Pasaka Senamiestis"
+        "Pasaka Senamiestis",
+        "Pasaka Paupys",
+        "Skalvija"
       ],
       "languages": [
         "EN"
@@ -20219,6 +20236,36 @@
           "is_dubbed_lt": false,
           "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999261/",
           "movie_url": "https://pasaka.lt/filmas/bohemiski-vakarai-siaudine-meile"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-15",
+          "time": "18:00",
+          "starts_at": "2027-01-15T18:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/998620/",
+          "movie_url": "https://pasaka.lt/filmas/siaudine-meile"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-15",
+          "time": "20:40",
+          "starts_at": "2027-01-15T20:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a383591e-a98d-4889-9702-40323a8fc9f6",
+          "movie_url": "https://skalvija.lt/filmas/siaudine-meile/"
         }
       ]
     },
@@ -20290,6 +20337,40 @@
           "is_dubbed_lt": false,
           "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999259/",
           "movie_url": "https://pasaka.lt/filmas/vidurnakcio-klyksmai-pradink"
+        }
+      ]
+    },
+    {
+      "id": "3-women",
+      "title": "3 moterys",
+      "original_title": "3 Women",
+      "year": 1977,
+      "duration_minutes": 124,
+      "age_rating": "N-16",
+      "genres": [
+        "Drama"
+      ],
+      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/2c2275427641d5dafc8584dbe604b2b1-467x700.webp",
+      "cinemas": [
+        "Skalvija"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-15",
+          "time": "18:00",
+          "starts_at": "2027-01-15T18:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a37d623f-f5e9-4569-954c-f3be3582600b",
+          "movie_url": "https://skalvija.lt/filmas/3-women/"
         }
       ]
     }
