@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-27T21:50:20+02:00",
+  "updated_at": "2026-12-28T03:12:50+02:00",
   "timezone": "Europe/Vilnius",
-  "date_from": "2026-12-27",
-  "date_to": "2027-01-17",
+  "date_from": "2026-12-28",
+  "date_to": "2027-01-18",
   "horizon_days": 21,
   "stats": {
-    "total_movies": 70,
-    "total_showtimes": 860,
+    "total_movies": 71,
+    "total_showtimes": 856,
     "cinemas": {
       "Forum Cinemas Vingis": {
         "source": "forum",
-        "movies": 23,
-        "showtimes": 164,
+        "movies": 24,
+        "showtimes": 165,
         "status": "ok"
       },
       "Apollo Kinas Akropolis": {
@@ -24,7 +24,7 @@
       "Apollo Kinas Vilnius Outlet": {
         "source": "apollo",
         "movies": 12,
-        "showtimes": 104,
+        "showtimes": 103,
         "status": "ok",
         "cached_at": "2026-12-27T15:43:35+02:00"
       },
@@ -37,7 +37,7 @@
       "Skalvija": {
         "source": "skalvija",
         "movies": 31,
-        "showtimes": 64,
+        "showtimes": 60,
         "status": "ok"
       },
       "Pasaka Senamiestis": {
@@ -59,11 +59,1287 @@
       "source": "apollo",
       "cinema": "Apollo Kinas (Akropolis & Vilnius Outlet)",
       "level": "warning",
-      "message": "сайты закрыты для GitHub Actions (apollokinas.lt — Apollo Kinas Akropolis: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1019&dt=27.12.2026&nrOfDays=22); Apollo Kinas Vilnius Outlet: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1024&dt=27.12.2026&nrOfDays=22); cinema.lt — HTTP 403 Forbidden (https://cinema.lt/kino-teatro-apollo-kinas-akropolyje-repertuaras)). Показано расписание из кэша от 2026-12-27T15:43:35+02:00 (источник: apollokinas.lt).",
-      "timestamp": "2026-12-27T21:50:20+02:00"
+      "message": "сайты закрыты для GitHub Actions (apollokinas.lt — Apollo Kinas Akropolis: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1019&dt=28.12.2026&nrOfDays=22); Apollo Kinas Vilnius Outlet: HTTP 403 Forbidden (https://www.apollokinas.lt/xml/Schedule/?area=1024&dt=28.12.2026&nrOfDays=22); cinema.lt — HTTP 403 Forbidden (https://cinema.lt/kino-teatro-apollo-kinas-akropolyje-repertuaras)). Показано расписание из кэша от 2026-12-27T15:43:35+02:00 (источник: apollokinas.lt).",
+      "timestamp": "2026-12-28T03:12:50+02:00"
     }
   ],
   "movies": [
+    {
+      "id": "jumanji-open-world",
+      "title": "Džiumandži: didysis pabėgimas",
+      "original_title": "Jumanji: Open World",
+      "year": 2026,
+      "duration_minutes": 121,
+      "age_rating": "N-13",
+      "genres": [
+        "Comedy",
+        "Sci-fi",
+        "Action",
+        "Adventure",
+        "komedija",
+        "veiksmo",
+        "nuotykių"
+      ],
+      "poster_url": "https://medstore.forumcinemas.lt/Jumanji3LTManholeFC1000x1481.jpg",
+      "cinemas": [
+        "Vue Vilnius Ozas",
+        "Apollo Kinas Akropolis",
+        "Apollo Kinas Vilnius Outlet",
+        "Forum Cinemas Vingis"
+      ],
+      "languages": [
+        "LT",
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-28",
+          "time": "10:00",
+          "starts_at": "2026-12-28T10:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214949",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "8 salė",
+          "date": "2026-12-28",
+          "time": "10:30",
+          "starts_at": "2026-12-28T10:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428364",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-28",
+          "time": "10:40",
+          "starts_at": "2026-12-28T10:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428500",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-28",
+          "time": "11:20",
+          "starts_at": "2026-12-28T11:20:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=a295d759-7218-495a-914b-8b316ca7b6db&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-28",
+          "time": "12:40",
+          "starts_at": "2026-12-28T12:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428533",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-28",
+          "time": "12:45",
+          "starts_at": "2026-12-28T12:45:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214950",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "8 salė",
+          "date": "2026-12-28",
+          "time": "13:10",
+          "starts_at": "2026-12-28T13:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428365",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-28",
+          "time": "13:30",
+          "starts_at": "2026-12-28T13:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428501",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-28",
+          "time": "14:00",
+          "starts_at": "2026-12-28T14:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=6716621a-e7fd-4b0e-9ad2-e4355565163c&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-28",
+          "time": "14:50",
+          "starts_at": "2026-12-28T14:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=ec9d5a3d-55e0-47a3-9b93-41f6dde68717&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "2 salė",
+          "date": "2026-12-28",
+          "time": "15:10",
+          "starts_at": "2026-12-28T15:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428258",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-28",
+          "time": "15:25",
+          "starts_at": "2026-12-28T15:25:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428534",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-28",
+          "time": "15:30",
+          "starts_at": "2026-12-28T15:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214951",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-28",
+          "time": "16:40",
+          "starts_at": "2026-12-28T16:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=1aece4b3-78da-4f22-949c-5f85e300febd&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-28",
+          "time": "17:15",
+          "starts_at": "2026-12-28T17:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=18caadfe-680d-4270-9e0b-e4c6c530f4a3&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-28",
+          "time": "17:40",
+          "starts_at": "2026-12-28T17:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428454",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "2 salė",
+          "date": "2026-12-28",
+          "time": "18:00",
+          "starts_at": "2026-12-28T18:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428259",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-28",
+          "time": "18:30",
+          "starts_at": "2026-12-28T18:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214952",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-28",
+          "time": "18:55",
+          "starts_at": "2026-12-28T18:55:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428384",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-28",
+          "time": "21:20",
+          "starts_at": "2026-12-28T21:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=e9c9f252-3e77-42f0-85ff-48e49155543d&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-28",
+          "time": "21:40",
+          "starts_at": "2026-12-28T21:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428385",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-29",
+          "time": "10:00",
+          "starts_at": "2026-12-29T10:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214980",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "8 salė",
+          "date": "2026-12-29",
+          "time": "10:30",
+          "starts_at": "2026-12-29T10:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428368",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-29",
+          "time": "10:40",
+          "starts_at": "2026-12-29T10:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428505",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-29",
+          "time": "11:20",
+          "starts_at": "2026-12-29T11:20:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=740d3e05-41cc-4052-be35-49989f2b62d4&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-29",
+          "time": "12:40",
+          "starts_at": "2026-12-29T12:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428538",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-29",
+          "time": "12:45",
+          "starts_at": "2026-12-29T12:45:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214981",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-29",
+          "time": "13:30",
+          "starts_at": "2026-12-29T13:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428506",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-29",
+          "time": "14:00",
+          "starts_at": "2026-12-29T14:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=9e4a5551-f60a-4e72-a49b-5459dc315609&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-29",
+          "time": "14:50",
+          "starts_at": "2026-12-29T14:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=db83fbc4-6d21-4329-87da-c9bd3a552b05&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "2 salė",
+          "date": "2026-12-29",
+          "time": "15:10",
+          "starts_at": "2026-12-29T15:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428262",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-29",
+          "time": "15:25",
+          "starts_at": "2026-12-29T15:25:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428539",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-29",
+          "time": "15:30",
+          "starts_at": "2026-12-29T15:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214982",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-29",
+          "time": "16:40",
+          "starts_at": "2026-12-29T16:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=3403582b-a08a-4543-8ade-099c846b0cdc&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-29",
+          "time": "17:15",
+          "starts_at": "2026-12-29T17:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=326ede56-149d-4189-9179-2af2177a4624&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-29",
+          "time": "17:40",
+          "starts_at": "2026-12-29T17:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428458",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "2 salė",
+          "date": "2026-12-29",
+          "time": "18:00",
+          "starts_at": "2026-12-29T18:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428263",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-29",
+          "time": "18:30",
+          "starts_at": "2026-12-29T18:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214983",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-29",
+          "time": "18:55",
+          "starts_at": "2026-12-29T18:55:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428386",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-29",
+          "time": "20:55",
+          "starts_at": "2026-12-29T20:55:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=a5e340b9-64bc-4241-88a3-bf7dc86ab4d5&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-29",
+          "time": "21:40",
+          "starts_at": "2026-12-29T21:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428387",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-30",
+          "time": "10:00",
+          "starts_at": "2026-12-30T10:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215011",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "8 salė",
+          "date": "2026-12-30",
+          "time": "10:30",
+          "starts_at": "2026-12-30T10:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428372",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-30",
+          "time": "10:40",
+          "starts_at": "2026-12-30T10:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428510",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-30",
+          "time": "11:20",
+          "starts_at": "2026-12-30T11:20:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=1b5fa27e-cb53-47b7-8a24-d4082186256c&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-30",
+          "time": "12:40",
+          "starts_at": "2026-12-30T12:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428543",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-30",
+          "time": "12:45",
+          "starts_at": "2026-12-30T12:45:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215012",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "8 salė",
+          "date": "2026-12-30",
+          "time": "13:15",
+          "starts_at": "2026-12-30T13:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428373",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-30",
+          "time": "13:30",
+          "starts_at": "2026-12-30T13:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428511",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-30",
+          "time": "14:00",
+          "starts_at": "2026-12-30T14:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=edbfc8a9-2c16-4f27-8327-a64996d8eab8&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-30",
+          "time": "14:50",
+          "starts_at": "2026-12-30T14:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=d4d2cbed-01dc-4335-afd5-00efcf1af50e&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "2 salė",
+          "date": "2026-12-30",
+          "time": "15:10",
+          "starts_at": "2026-12-30T15:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428266",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-30",
+          "time": "15:25",
+          "starts_at": "2026-12-30T15:25:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428544",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-30",
+          "time": "15:30",
+          "starts_at": "2026-12-30T15:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215013",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-30",
+          "time": "16:40",
+          "starts_at": "2026-12-30T16:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=57bb13af-e3ed-4865-976b-cc71fd7c839e&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-30",
+          "time": "17:15",
+          "starts_at": "2026-12-30T17:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=589b117f-a6b2-46e2-a046-be485000f741&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-30",
+          "time": "17:40",
+          "starts_at": "2026-12-30T17:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428462",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "2 salė",
+          "date": "2026-12-30",
+          "time": "18:00",
+          "starts_at": "2026-12-30T18:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428267",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-30",
+          "time": "18:30",
+          "starts_at": "2026-12-30T18:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215014",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-30",
+          "time": "18:55",
+          "starts_at": "2026-12-30T18:55:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428388",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-30",
+          "time": "20:55",
+          "starts_at": "2026-12-30T20:55:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=99d3c074-fa26-4fd3-b81e-e6f1217a617b&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "3 salė",
+          "date": "2026-12-30",
+          "time": "21:40",
+          "starts_at": "2026-12-30T21:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428389",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "8 salė",
+          "date": "2026-12-31",
+          "time": "10:30",
+          "starts_at": "2026-12-31T10:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428376",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-31",
+          "time": "10:40",
+          "starts_at": "2026-12-31T10:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428513",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-31",
+          "time": "11:20",
+          "starts_at": "2026-12-31T11:20:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=01895ffb-e429-455b-881a-b9b1e06c1c97&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-31",
+          "time": "11:30",
+          "starts_at": "2026-12-31T11:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215040",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-31",
+          "time": "12:40",
+          "starts_at": "2026-12-31T12:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428546",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "8 salė",
+          "date": "2026-12-31",
+          "time": "13:10",
+          "starts_at": "2026-12-31T13:10:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428377",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "5 salė",
+          "date": "2026-12-31",
+          "time": "13:20",
+          "starts_at": "2026-12-31T13:20:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428514",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-31",
+          "time": "14:00",
+          "starts_at": "2026-12-31T14:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=886df1d6-bcdd-40a8-b0d3-f29a542e43e0&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-31",
+          "time": "14:30",
+          "starts_at": "2026-12-31T14:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215041",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-31",
+          "time": "14:50",
+          "starts_at": "2026-12-31T14:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=2df17953-dc5a-465e-a4af-ed82a8051f93&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "2 salė",
+          "date": "2026-12-31",
+          "time": "15:10",
+          "starts_at": "2026-12-31T15:10:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428270",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-31",
+          "time": "15:25",
+          "starts_at": "2026-12-31T15:25:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428547",
+          "movie_url": "https://www.apollokinas.lt/event/5591"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-31",
+          "time": "16:40",
+          "starts_at": "2026-12-31T16:40:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=d95e1f9c-a2bd-4e79-8e00-5b926e2ce278&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-31",
+          "time": "17:15",
+          "starts_at": "2026-12-31T17:15:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=aa332eb2-9904-4184-9a75-834e10dd3237&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2026-12-31",
+          "time": "17:30",
+          "starts_at": "2026-12-31T17:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215042",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2027-01-01",
+          "time": "12:45",
+          "starts_at": "2027-01-01T12:45:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215141",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2027-01-01",
+          "time": "15:30",
+          "starts_at": "2027-01-01T15:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215142",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2027-01-02",
+          "time": "10:00",
+          "starts_at": "2027-01-02T10:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215169",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2027-01-02",
+          "time": "12:45",
+          "starts_at": "2027-01-02T12:45:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215170",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2027-01-02",
+          "time": "15:30",
+          "starts_at": "2027-01-02T15:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215171",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2027-01-03",
+          "time": "10:00",
+          "starts_at": "2027-01-03T10:00:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215201",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2027-01-03",
+          "time": "12:45",
+          "starts_at": "2027-01-03T12:45:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215202",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        },
+        {
+          "cinema": "Vue Vilnius Ozas",
+          "cinema_group": "vue",
+          "auditorium": "3 salė",
+          "date": "2027-01-03",
+          "time": "15:30",
+          "starts_at": "2027-01-03T15:30:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215203",
+          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
+        }
+      ]
+    },
     {
       "id": "angry-birds-movie-3",
       "title": "Piktieji paukščiai 3",
@@ -84,33 +1360,19 @@
       ],
       "poster_url": "https://medstore.forumcinemas.lt/AngryBirds32592x3840(Custom).jpg ",
       "cinemas": [
-        "Skalvija",
         "Apollo Kinas Akropolis",
         "Apollo Kinas Vilnius Outlet",
         "Forum Cinemas Vingis",
         "Vue Vilnius Ozas",
         "Pasaka Paupys",
-        "Pasaka Senamiestis"
+        "Pasaka Senamiestis",
+        "Skalvija"
       ],
       "languages": [
         "LT",
         "EN"
       ],
       "showtimes": [
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-27",
-          "time": "11:15",
-          "starts_at": "2026-12-27T11:15:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a353566b-69a4-46a0-91f9-1b40aadb3dbf",
-          "movie_url": "https://skalvija.lt/filmas/piktieji-pauksciai-3/"
-        },
         {
           "cinema": "Apollo Kinas Akropolis",
           "cinema_group": "apollo",
@@ -1622,2285 +2884,6 @@
           "is_dubbed_lt": true,
           "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999834/",
           "movie_url": "https://pasaka.lt/filmas/5-euru-diena-piktieji-pauksciai-filmas-3-dubliuotas"
-        }
-      ]
-    },
-    {
-      "id": "wild-horse-nine",
-      "title": "Wild Horse Nine",
-      "original_title": "Wild Horse Nine",
-      "year": 2026,
-      "duration_minutes": 118,
-      "age_rating": "N-16",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Thriller",
-        "Komedija",
-        "Juodoji komedija",
-        "Veiksmo",
-        "Trileris",
-        "Kriminalinis"
-      ],
-      "poster_url": "https://medstore.forumcinemas.lt/LaukinisArklysDevyni1000x1481(Custom).jpg",
-      "cinemas": [
-        "Skalvija",
-        "Forum Cinemas Vingis",
-        "Pasaka Senamiestis"
-      ],
-      "languages": [
-        "EN"
-      ],
-      "showtimes": [
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-27",
-          "time": "13:10",
-          "starts_at": "2026-12-27T13:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a36b4645-70cf-4bbc-aa9f-62e3868ade4a",
-          "movie_url": "https://skalvija.lt/filmas/laukinis-arklys-devyni/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-28",
-          "time": "20:30",
-          "starts_at": "2026-12-28T20:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=89be1fdf-951b-4a48-a0aa-8be8f99cd7be&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-28",
-          "time": "20:50",
-          "starts_at": "2026-12-28T20:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999189/",
-          "movie_url": "https://pasaka.lt/filmas/laukinis-arklys-devyni"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-30",
-          "time": "20:30",
-          "starts_at": "2026-12-30T20:30:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=4d683fc2-5ec6-49d5-9fe8-aee474bd9fed&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-30",
-          "time": "21:00",
-          "starts_at": "2026-12-30T21:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999225/",
-          "movie_url": "https://pasaka.lt/filmas/laukinis-arklys-devyni"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-02",
-          "time": "13:00",
-          "starts_at": "2027-01-02T13:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999712/",
-          "movie_url": "https://pasaka.lt/filmas/laukinis-arklys-devyni"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-05",
-          "time": "21:20",
-          "starts_at": "2027-01-05T21:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999835/",
-          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-laukinis-arklys-devyni"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2027-01-08",
-          "time": "16:00",
-          "starts_at": "2027-01-08T16:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3795f4f-236e-4f37-a03a-8f779b723985",
-          "movie_url": "https://skalvija.lt/filmas/laukinis-arklys-devyni/"
-        }
-      ]
-    },
-    {
-      "id": "el-ser-querido",
-      "title": "Mylimas žmogus",
-      "original_title": "El ser querido",
-      "year": 2026,
-      "duration_minutes": 136,
-      "age_rating": "N-13",
-      "genres": [
-        "Drama"
-      ],
-      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/cc38b165c22087f700fd668980cd38a8-467x700.webp",
-      "cinemas": [
-        "Skalvija",
-        "Pasaka Paupys",
-        "Pasaka Senamiestis"
-      ],
-      "languages": [
-        "ES",
-        "EN"
-      ],
-      "showtimes": [
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-27",
-          "time": "15:30",
-          "starts_at": "2026-12-27T15:30:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "ES",
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a367ab99-57ae-4161-9912-ed0b938d073b",
-          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-28",
-          "time": "18:00",
-          "starts_at": "2026-12-28T18:00:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "ES",
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a367abb5-eb2d-4d72-92ea-39760a8b1bf3",
-          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-28",
-          "time": "20:30",
-          "starts_at": "2026-12-28T20:30:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999202/",
-          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-29",
-          "time": "20:00",
-          "starts_at": "2026-12-29T20:00:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999205/",
-          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-30",
-          "time": "17:40",
-          "starts_at": "2026-12-30T17:40:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999218/",
-          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-30",
-          "time": "20:30",
-          "starts_at": "2026-12-30T20:30:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "ES",
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a36b4967-8b92-42e3-9c31-720355acdfea",
-          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-31",
-          "time": "15:30",
-          "starts_at": "2026-12-31T15:30:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999243/",
-          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-31",
-          "time": "17:20",
-          "starts_at": "2026-12-31T17:20:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999234/",
-          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-31",
-          "time": "19:50",
-          "starts_at": "2026-12-31T19:50:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999238/",
-          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-01",
-          "time": "19:40",
-          "starts_at": "2027-01-01T19:40:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999705/",
-          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2027-01-02",
-          "time": "13:10",
-          "starts_at": "2027-01-02T13:10:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "ES",
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a36b4c9d-c374-4c23-b843-07fe7d3b0322",
-          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-02",
-          "time": "17:40",
-          "starts_at": "2027-01-02T17:40:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999713/",
-          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-03",
-          "time": "19:50",
-          "starts_at": "2027-01-03T19:50:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999758/",
-          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-03",
-          "time": "20:50",
-          "starts_at": "2027-01-03T20:50:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999739/",
-          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-04",
-          "time": "15:00",
-          "starts_at": "2027-01-04T15:00:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995219/",
-          "movie_url": "https://pasaka.lt/filmas/seansai-su-mazyliais-mylimas-zmogus"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-05",
-          "time": "14:40",
-          "starts_at": "2027-01-05T14:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999840/",
-          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-mylimas-zmogus"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-06",
-          "time": "18:00",
-          "starts_at": "2027-01-06T18:00:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999838/",
-          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-mylimas-zmogus"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-07",
-          "time": "20:20",
-          "starts_at": "2027-01-07T20:20:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999798/",
-          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2027-01-11",
-          "time": "17:30",
-          "starts_at": "2027-01-11T17:30:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "ES",
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3797747-03b3-4292-94e3-a47f8627ac88",
-          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2027-01-14",
-          "time": "16:00",
-          "starts_at": "2027-01-14T16:00:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "ES",
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a38355a2-149b-42f3-af9a-c9450afd5785",
-          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
-        }
-      ]
-    },
-    {
-      "id": "conte-d-hiver",
-      "title": "Žiemos pasaka",
-      "original_title": "Conte d'hiver",
-      "year": 1992,
-      "duration_minutes": 114,
-      "age_rating": "N-13",
-      "genres": [
-        "Drama"
-      ],
-      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/10410b562ae271d5b6a4d3e34d2e7989-467x700.webp",
-      "cinemas": [
-        "Skalvija"
-      ],
-      "languages": [
-        "FR"
-      ],
-      "showtimes": [
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-27",
-          "time": "18:00",
-          "starts_at": "2026-12-27T18:00:00+02:00",
-          "format": "2D",
-          "language": "FR",
-          "subtitles": [
-            "FR",
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3616c9c-f6b1-4d85-a7c3-58b4cdc6a40d",
-          "movie_url": "https://skalvija.lt/filmas/conte-dhiver/"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2027-01-02",
-          "time": "17:40",
-          "starts_at": "2027-01-02T17:40:00+02:00",
-          "format": "2D",
-          "language": "FR",
-          "subtitles": [
-            "FR",
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3616cb4-e91d-42cf-a32c-b35d751ea86e",
-          "movie_url": "https://skalvija.lt/filmas/conte-dhiver/"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2027-01-04",
-          "time": "19:30",
-          "starts_at": "2027-01-04T19:30:00+02:00",
-          "format": "2D",
-          "language": "FR",
-          "subtitles": [
-            "FR",
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3616cce-6ffc-4847-945a-5f323e1cfaca",
-          "movie_url": "https://skalvija.lt/filmas/conte-dhiver/"
-        }
-      ]
-    },
-    {
-      "id": "amarga-navidad",
-      "title": "Karčios šventės",
-      "original_title": "Amarga Navidad",
-      "year": 2026,
-      "duration_minutes": 111,
-      "age_rating": "N-13",
-      "genres": [
-        "Komedija",
-        "Tragikomedija"
-      ],
-      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/0d65a1ae6bcc499df26c56dc8027e97a-467x700.webp",
-      "cinemas": [
-        "Skalvija",
-        "Pasaka Paupys",
-        "Pasaka Senamiestis"
-      ],
-      "languages": [
-        "ES"
-      ],
-      "showtimes": [
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-27",
-          "time": "20:30",
-          "starts_at": "2026-12-27T20:30:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a37778f2-0193-4c9b-9bbf-40f84bf32cf1",
-          "movie_url": "https://skalvija.lt/filmas/karcios-sventes/"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-28",
-          "time": "18:00",
-          "starts_at": "2026-12-28T18:00:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999201/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-29",
-          "time": "18:00",
-          "starts_at": "2026-12-29T18:00:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999213/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-29",
-          "time": "19:40",
-          "starts_at": "2026-12-29T19:40:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999209/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-30",
-          "time": "18:40",
-          "starts_at": "2026-12-30T18:40:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999230/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-30",
-          "time": "21:00",
-          "starts_at": "2026-12-30T21:00:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999223/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Skalvija",
-          "cinema_group": "skalvija",
-          "auditorium": null,
-          "date": "2026-12-31",
-          "time": "15:50",
-          "starts_at": "2026-12-31T15:50:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a367ab2d-edc3-4944-bdd4-5f290752c47a",
-          "movie_url": "https://skalvija.lt/filmas/karcios-sventes/"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2026-12-31",
-          "time": "17:40",
-          "starts_at": "2026-12-31T17:40:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999241/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-01",
-          "time": "14:50",
-          "starts_at": "2027-01-01T14:50:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999715/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-01",
-          "time": "17:20",
-          "starts_at": "2027-01-01T17:20:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999721/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-01",
-          "time": "17:20",
-          "starts_at": "2027-01-01T17:20:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999716/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-02",
-          "time": "19:00",
-          "starts_at": "2027-01-02T19:00:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999724/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-02",
-          "time": "19:40",
-          "starts_at": "2027-01-02T19:40:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999718/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-03",
-          "time": "14:40",
-          "starts_at": "2027-01-03T14:40:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999755/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-03",
-          "time": "18:20",
-          "starts_at": "2027-01-03T18:20:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999737/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-04",
-          "time": "18:30",
-          "starts_at": "2027-01-04T18:30:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999759/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-05",
-          "time": "21:00",
-          "starts_at": "2027-01-05T21:00:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999844/",
-          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-06",
-          "time": "20:50",
-          "starts_at": "2027-01-06T20:50:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999839/",
-          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Senamiestis",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-07",
-          "time": "20:40",
-          "starts_at": "2027-01-07T20:40:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999792/",
-          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
-        },
-        {
-          "cinema": "Pasaka Paupys",
-          "cinema_group": "pasaka",
-          "auditorium": null,
-          "date": "2027-01-11",
-          "time": "15:00",
-          "starts_at": "2027-01-11T15:00:00+02:00",
-          "format": "2D",
-          "language": "ES",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995220/",
-          "movie_url": "https://pasaka.lt/filmas/seansai-su-mazyliais-karcios-sventes"
-        }
-      ]
-    },
-    {
-      "id": "instructor",
-      "title": "Instruktorius",
-      "original_title": "Instructor",
-      "year": 2026,
-      "duration_minutes": 90,
-      "age_rating": "N-16",
-      "genres": [
-        "komedija"
-      ],
-      "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8891/portrait_medium/EZK_2480x3543.jpg",
-      "cinemas": [
-        "Apollo Kinas Vilnius Outlet",
-        "Apollo Kinas Akropolis"
-      ],
-      "languages": [
-        "LT"
-      ],
-      "showtimes": [
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "4 salė",
-          "date": "2026-12-27",
-          "time": "21:55",
-          "starts_at": "2026-12-27T21:55:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428472",
-          "movie_url": "https://www.apollokinas.lt/event/5545"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-28",
-          "time": "21:50",
-          "starts_at": "2026-12-28T21:50:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428401",
-          "movie_url": "https://www.apollokinas.lt/event/5545"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "4 salė",
-          "date": "2026-12-29",
-          "time": "21:50",
-          "starts_at": "2026-12-29T21:50:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428392",
-          "movie_url": "https://www.apollokinas.lt/event/5545"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "4 salė",
-          "date": "2026-12-29",
-          "time": "21:55",
-          "starts_at": "2026-12-29T21:55:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428480",
-          "movie_url": "https://www.apollokinas.lt/event/5545"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "4 salė",
-          "date": "2026-12-30",
-          "time": "21:50",
-          "starts_at": "2026-12-30T21:50:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428394",
-          "movie_url": "https://www.apollokinas.lt/event/5545"
-        }
-      ]
-    },
-    {
-      "id": "jumanji-open-world",
-      "title": "Džiumandži: didysis pabėgimas",
-      "original_title": "Jumanji: Open World",
-      "year": 2026,
-      "duration_minutes": 121,
-      "age_rating": "N-13",
-      "genres": [
-        "Comedy",
-        "Sci-fi",
-        "Action",
-        "Adventure",
-        "komedija",
-        "veiksmo",
-        "nuotykių"
-      ],
-      "poster_url": "https://medstore.forumcinemas.lt/Jumanji3LTManholeFC1000x1481.jpg",
-      "cinemas": [
-        "Vue Vilnius Ozas",
-        "Apollo Kinas Akropolis",
-        "Apollo Kinas Vilnius Outlet",
-        "Forum Cinemas Vingis"
-      ],
-      "languages": [
-        "LT",
-        "EN"
-      ],
-      "showtimes": [
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-28",
-          "time": "10:00",
-          "starts_at": "2026-12-28T10:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214949",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "8 salė",
-          "date": "2026-12-28",
-          "time": "10:30",
-          "starts_at": "2026-12-28T10:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428364",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-28",
-          "time": "10:40",
-          "starts_at": "2026-12-28T10:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428500",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-28",
-          "time": "11:20",
-          "starts_at": "2026-12-28T11:20:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=a295d759-7218-495a-914b-8b316ca7b6db&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-28",
-          "time": "12:40",
-          "starts_at": "2026-12-28T12:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428533",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-28",
-          "time": "12:45",
-          "starts_at": "2026-12-28T12:45:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214950",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "8 salė",
-          "date": "2026-12-28",
-          "time": "13:10",
-          "starts_at": "2026-12-28T13:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428365",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-28",
-          "time": "13:30",
-          "starts_at": "2026-12-28T13:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428501",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-28",
-          "time": "14:00",
-          "starts_at": "2026-12-28T14:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=6716621a-e7fd-4b0e-9ad2-e4355565163c&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-28",
-          "time": "14:50",
-          "starts_at": "2026-12-28T14:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=ec9d5a3d-55e0-47a3-9b93-41f6dde68717&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "2 salė",
-          "date": "2026-12-28",
-          "time": "15:10",
-          "starts_at": "2026-12-28T15:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428258",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-28",
-          "time": "15:25",
-          "starts_at": "2026-12-28T15:25:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428534",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-28",
-          "time": "15:30",
-          "starts_at": "2026-12-28T15:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214951",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-28",
-          "time": "16:40",
-          "starts_at": "2026-12-28T16:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=1aece4b3-78da-4f22-949c-5f85e300febd&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-28",
-          "time": "17:15",
-          "starts_at": "2026-12-28T17:15:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=18caadfe-680d-4270-9e0b-e4c6c530f4a3&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-28",
-          "time": "17:40",
-          "starts_at": "2026-12-28T17:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428454",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "2 salė",
-          "date": "2026-12-28",
-          "time": "18:00",
-          "starts_at": "2026-12-28T18:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428259",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-28",
-          "time": "18:30",
-          "starts_at": "2026-12-28T18:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214952",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-28",
-          "time": "18:55",
-          "starts_at": "2026-12-28T18:55:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428384",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-28",
-          "time": "21:20",
-          "starts_at": "2026-12-28T21:20:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=e9c9f252-3e77-42f0-85ff-48e49155543d&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-28",
-          "time": "21:40",
-          "starts_at": "2026-12-28T21:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428385",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-29",
-          "time": "10:00",
-          "starts_at": "2026-12-29T10:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214980",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "8 salė",
-          "date": "2026-12-29",
-          "time": "10:30",
-          "starts_at": "2026-12-29T10:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428368",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-29",
-          "time": "10:40",
-          "starts_at": "2026-12-29T10:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428505",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-29",
-          "time": "11:20",
-          "starts_at": "2026-12-29T11:20:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=740d3e05-41cc-4052-be35-49989f2b62d4&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-29",
-          "time": "12:40",
-          "starts_at": "2026-12-29T12:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428538",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-29",
-          "time": "12:45",
-          "starts_at": "2026-12-29T12:45:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214981",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-29",
-          "time": "13:30",
-          "starts_at": "2026-12-29T13:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428506",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-29",
-          "time": "14:00",
-          "starts_at": "2026-12-29T14:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=9e4a5551-f60a-4e72-a49b-5459dc315609&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-29",
-          "time": "14:50",
-          "starts_at": "2026-12-29T14:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=db83fbc4-6d21-4329-87da-c9bd3a552b05&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "2 salė",
-          "date": "2026-12-29",
-          "time": "15:10",
-          "starts_at": "2026-12-29T15:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428262",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-29",
-          "time": "15:25",
-          "starts_at": "2026-12-29T15:25:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428539",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-29",
-          "time": "15:30",
-          "starts_at": "2026-12-29T15:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214982",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-29",
-          "time": "16:40",
-          "starts_at": "2026-12-29T16:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=3403582b-a08a-4543-8ade-099c846b0cdc&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-29",
-          "time": "17:15",
-          "starts_at": "2026-12-29T17:15:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=326ede56-149d-4189-9179-2af2177a4624&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-29",
-          "time": "17:40",
-          "starts_at": "2026-12-29T17:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428458",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "2 salė",
-          "date": "2026-12-29",
-          "time": "18:00",
-          "starts_at": "2026-12-29T18:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428263",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-29",
-          "time": "18:30",
-          "starts_at": "2026-12-29T18:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/214983",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-29",
-          "time": "18:55",
-          "starts_at": "2026-12-29T18:55:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428386",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-29",
-          "time": "20:55",
-          "starts_at": "2026-12-29T20:55:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=a5e340b9-64bc-4241-88a3-bf7dc86ab4d5&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-29",
-          "time": "21:40",
-          "starts_at": "2026-12-29T21:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428387",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-30",
-          "time": "10:00",
-          "starts_at": "2026-12-30T10:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215011",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "8 salė",
-          "date": "2026-12-30",
-          "time": "10:30",
-          "starts_at": "2026-12-30T10:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428372",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-30",
-          "time": "10:40",
-          "starts_at": "2026-12-30T10:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428510",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-30",
-          "time": "11:20",
-          "starts_at": "2026-12-30T11:20:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=1b5fa27e-cb53-47b7-8a24-d4082186256c&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-30",
-          "time": "12:40",
-          "starts_at": "2026-12-30T12:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428543",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-30",
-          "time": "12:45",
-          "starts_at": "2026-12-30T12:45:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215012",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "8 salė",
-          "date": "2026-12-30",
-          "time": "13:15",
-          "starts_at": "2026-12-30T13:15:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428373",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-30",
-          "time": "13:30",
-          "starts_at": "2026-12-30T13:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428511",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-30",
-          "time": "14:00",
-          "starts_at": "2026-12-30T14:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=edbfc8a9-2c16-4f27-8327-a64996d8eab8&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-30",
-          "time": "14:50",
-          "starts_at": "2026-12-30T14:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=d4d2cbed-01dc-4335-afd5-00efcf1af50e&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "2 salė",
-          "date": "2026-12-30",
-          "time": "15:10",
-          "starts_at": "2026-12-30T15:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428266",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-30",
-          "time": "15:25",
-          "starts_at": "2026-12-30T15:25:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428544",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-30",
-          "time": "15:30",
-          "starts_at": "2026-12-30T15:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215013",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-30",
-          "time": "16:40",
-          "starts_at": "2026-12-30T16:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=57bb13af-e3ed-4865-976b-cc71fd7c839e&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-30",
-          "time": "17:15",
-          "starts_at": "2026-12-30T17:15:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=589b117f-a6b2-46e2-a046-be485000f741&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-30",
-          "time": "17:40",
-          "starts_at": "2026-12-30T17:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428462",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "2 salė",
-          "date": "2026-12-30",
-          "time": "18:00",
-          "starts_at": "2026-12-30T18:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428267",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-30",
-          "time": "18:30",
-          "starts_at": "2026-12-30T18:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215014",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-30",
-          "time": "18:55",
-          "starts_at": "2026-12-30T18:55:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428388",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-30",
-          "time": "20:55",
-          "starts_at": "2026-12-30T20:55:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=99d3c074-fa26-4fd3-b81e-e6f1217a617b&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "3 salė",
-          "date": "2026-12-30",
-          "time": "21:40",
-          "starts_at": "2026-12-30T21:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428389",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "8 salė",
-          "date": "2026-12-31",
-          "time": "10:30",
-          "starts_at": "2026-12-31T10:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428376",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-31",
-          "time": "10:40",
-          "starts_at": "2026-12-31T10:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428513",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-31",
-          "time": "11:20",
-          "starts_at": "2026-12-31T11:20:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=01895ffb-e429-455b-881a-b9b1e06c1c97&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-31",
-          "time": "11:30",
-          "starts_at": "2026-12-31T11:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215040",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-31",
-          "time": "12:40",
-          "starts_at": "2026-12-31T12:40:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428546",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "8 salė",
-          "date": "2026-12-31",
-          "time": "13:10",
-          "starts_at": "2026-12-31T13:10:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428377",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "5 salė",
-          "date": "2026-12-31",
-          "time": "13:20",
-          "starts_at": "2026-12-31T13:20:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428514",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-31",
-          "time": "14:00",
-          "starts_at": "2026-12-31T14:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=886df1d6-bcdd-40a8-b0d3-f29a542e43e0&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-31",
-          "time": "14:30",
-          "starts_at": "2026-12-31T14:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215041",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-31",
-          "time": "14:50",
-          "starts_at": "2026-12-31T14:50:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=2df17953-dc5a-465e-a4af-ed82a8051f93&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
-        },
-        {
-          "cinema": "Apollo Kinas Akropolis",
-          "cinema_group": "apollo",
-          "auditorium": "2 salė",
-          "date": "2026-12-31",
-          "time": "15:10",
-          "starts_at": "2026-12-31T15:10:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428270",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Apollo Kinas Vilnius Outlet",
-          "cinema_group": "apollo",
-          "auditorium": "6 salė",
-          "date": "2026-12-31",
-          "time": "15:25",
-          "starts_at": "2026-12-31T15:25:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://www.apollokinas.lt/websales/show/428547",
-          "movie_url": "https://www.apollokinas.lt/event/5591"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-31",
-          "time": "16:40",
-          "starts_at": "2026-12-31T16:40:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=d95e1f9c-a2bd-4e79-8e00-5b926e2ce278&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world-dubbed/"
-        },
-        {
-          "cinema": "Forum Cinemas Vingis",
-          "cinema_group": "forum",
-          "auditorium": null,
-          "date": "2026-12-31",
-          "time": "17:15",
-          "starts_at": "2026-12-31T17:15:00+02:00",
-          "format": "2D",
-          "language": "EN",
-          "subtitles": [
-            "LT"
-          ],
-          "is_dubbed_lt": false,
-          "booking_url": "https://forumcinemas.lt/lt/screen/?id=aa332eb2-9904-4184-9a75-834e10dd3237&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
-          "movie_url": "https://forumcinemas.lt/lt/movie/jumanji-open-world/"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2026-12-31",
-          "time": "17:30",
-          "starts_at": "2026-12-31T17:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215042",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2027-01-01",
-          "time": "12:45",
-          "starts_at": "2027-01-01T12:45:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215141",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2027-01-01",
-          "time": "15:30",
-          "starts_at": "2027-01-01T15:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215142",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2027-01-02",
-          "time": "10:00",
-          "starts_at": "2027-01-02T10:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215169",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2027-01-02",
-          "time": "12:45",
-          "starts_at": "2027-01-02T12:45:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215170",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2027-01-02",
-          "time": "15:30",
-          "starts_at": "2027-01-02T15:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215171",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2027-01-03",
-          "time": "10:00",
-          "starts_at": "2027-01-03T10:00:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215201",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2027-01-03",
-          "time": "12:45",
-          "starts_at": "2027-01-03T12:45:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215202",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
-        },
-        {
-          "cinema": "Vue Vilnius Ozas",
-          "cinema_group": "vue",
-          "auditorium": "3 salė",
-          "date": "2027-01-03",
-          "time": "15:30",
-          "starts_at": "2027-01-03T15:30:00+02:00",
-          "format": "2D",
-          "language": "LT",
-          "subtitles": [],
-          "is_dubbed_lt": true,
-          "booking_url": "https://vuekinas.lt/pirkti-bilieta/santrauka/1001/4366/215203",
-          "movie_url": "https://vuekinas.lt/filmai/dziumandzi-didysis-pabegimas-jumanji-open-world"
         }
       ]
     },
@@ -10831,6 +9814,680 @@
       ]
     },
     {
+      "id": "amarga-navidad",
+      "title": "Karčios šventės",
+      "original_title": "Amarga Navidad",
+      "year": 2026,
+      "duration_minutes": 111,
+      "age_rating": "N-13",
+      "genres": [
+        "Komedija",
+        "Tragikomedija"
+      ],
+      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/0d65a1ae6bcc499df26c56dc8027e97a-467x700.webp",
+      "cinemas": [
+        "Pasaka Paupys",
+        "Pasaka Senamiestis",
+        "Skalvija"
+      ],
+      "languages": [
+        "ES"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-28",
+          "time": "18:00",
+          "starts_at": "2026-12-28T18:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999201/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-29",
+          "time": "18:00",
+          "starts_at": "2026-12-29T18:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999213/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-29",
+          "time": "19:40",
+          "starts_at": "2026-12-29T19:40:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999209/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-30",
+          "time": "18:40",
+          "starts_at": "2026-12-30T18:40:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999230/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-30",
+          "time": "21:00",
+          "starts_at": "2026-12-30T21:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999223/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-31",
+          "time": "15:50",
+          "starts_at": "2026-12-31T15:50:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a367ab2d-edc3-4944-bdd4-5f290752c47a",
+          "movie_url": "https://skalvija.lt/filmas/karcios-sventes/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-31",
+          "time": "17:40",
+          "starts_at": "2026-12-31T17:40:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999241/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-01",
+          "time": "14:50",
+          "starts_at": "2027-01-01T14:50:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999715/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-01",
+          "time": "17:20",
+          "starts_at": "2027-01-01T17:20:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999721/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-01",
+          "time": "17:20",
+          "starts_at": "2027-01-01T17:20:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999716/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-02",
+          "time": "19:00",
+          "starts_at": "2027-01-02T19:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999724/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-02",
+          "time": "19:40",
+          "starts_at": "2027-01-02T19:40:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999718/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-03",
+          "time": "14:40",
+          "starts_at": "2027-01-03T14:40:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999755/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-03",
+          "time": "18:20",
+          "starts_at": "2027-01-03T18:20:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999737/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-04",
+          "time": "18:30",
+          "starts_at": "2027-01-04T18:30:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999759/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-05",
+          "time": "21:00",
+          "starts_at": "2027-01-05T21:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999844/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-06",
+          "time": "20:50",
+          "starts_at": "2027-01-06T20:50:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999839/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-07",
+          "time": "20:40",
+          "starts_at": "2027-01-07T20:40:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999792/",
+          "movie_url": "https://pasaka.lt/filmas/karcios-sventes"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-11",
+          "time": "15:00",
+          "starts_at": "2027-01-11T15:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995220/",
+          "movie_url": "https://pasaka.lt/filmas/seansai-su-mazyliais-karcios-sventes"
+        }
+      ]
+    },
+    {
+      "id": "el-ser-querido",
+      "title": "Mylimas žmogus",
+      "original_title": "El ser querido",
+      "year": 2026,
+      "duration_minutes": 136,
+      "age_rating": "N-13",
+      "genres": [
+        "Drama"
+      ],
+      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/cc38b165c22087f700fd668980cd38a8-467x700.webp",
+      "cinemas": [
+        "Skalvija",
+        "Pasaka Paupys",
+        "Pasaka Senamiestis"
+      ],
+      "languages": [
+        "ES",
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-28",
+          "time": "18:00",
+          "starts_at": "2026-12-28T18:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "ES",
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a367abb5-eb2d-4d72-92ea-39760a8b1bf3",
+          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-28",
+          "time": "20:30",
+          "starts_at": "2026-12-28T20:30:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999202/",
+          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-29",
+          "time": "20:00",
+          "starts_at": "2026-12-29T20:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999205/",
+          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-30",
+          "time": "17:40",
+          "starts_at": "2026-12-30T17:40:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999218/",
+          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2026-12-30",
+          "time": "20:30",
+          "starts_at": "2026-12-30T20:30:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "ES",
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a36b4967-8b92-42e3-9c31-720355acdfea",
+          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-31",
+          "time": "15:30",
+          "starts_at": "2026-12-31T15:30:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999243/",
+          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-31",
+          "time": "17:20",
+          "starts_at": "2026-12-31T17:20:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999234/",
+          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-31",
+          "time": "19:50",
+          "starts_at": "2026-12-31T19:50:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999238/",
+          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-01",
+          "time": "19:40",
+          "starts_at": "2027-01-01T19:40:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999705/",
+          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-02",
+          "time": "13:10",
+          "starts_at": "2027-01-02T13:10:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "ES",
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a36b4c9d-c374-4c23-b843-07fe7d3b0322",
+          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-02",
+          "time": "17:40",
+          "starts_at": "2027-01-02T17:40:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999713/",
+          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-03",
+          "time": "19:50",
+          "starts_at": "2027-01-03T19:50:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999758/",
+          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-03",
+          "time": "20:50",
+          "starts_at": "2027-01-03T20:50:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999739/",
+          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-04",
+          "time": "15:00",
+          "starts_at": "2027-01-04T15:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/995219/",
+          "movie_url": "https://pasaka.lt/filmas/seansai-su-mazyliais-mylimas-zmogus"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-05",
+          "time": "14:40",
+          "starts_at": "2027-01-05T14:40:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999840/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-mylimas-zmogus"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-06",
+          "time": "18:00",
+          "starts_at": "2027-01-06T18:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999838/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-mylimas-zmogus"
+        },
+        {
+          "cinema": "Pasaka Paupys",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-07",
+          "time": "20:20",
+          "starts_at": "2027-01-07T20:20:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999798/",
+          "movie_url": "https://pasaka.lt/filmas/mylimas-zmogus"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-11",
+          "time": "17:30",
+          "starts_at": "2027-01-11T17:30:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "ES",
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3797747-03b3-4292-94e3-a47f8627ac88",
+          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-14",
+          "time": "16:00",
+          "starts_at": "2027-01-14T16:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "ES",
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a38355a2-149b-42f3-af9a-c9450afd5785",
+          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-18",
+          "time": "15:00",
+          "starts_at": "2027-01-18T15:00:00+02:00",
+          "format": "2D",
+          "language": "ES",
+          "subtitles": [
+            "ES",
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3777a9c-0929-4ce6-b15a-944f1f4a7993",
+          "movie_url": "https://skalvija.lt/filmas/mylimas-zmogus-1/"
+        }
+      ]
+    },
+    {
       "id": "camembert",
       "title": "Šeimyniniai žaidimai",
       "original_title": "Camembert",
@@ -11083,6 +10740,145 @@
           "is_dubbed_lt": false,
           "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999711/",
           "movie_url": "https://pasaka.lt/filmas/vargdieniai"
+        }
+      ]
+    },
+    {
+      "id": "wild-horse-nine",
+      "title": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "year": 2026,
+      "duration_minutes": 118,
+      "age_rating": "N-16",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Thriller",
+        "Komedija",
+        "Juodoji komedija",
+        "Veiksmo",
+        "Trileris",
+        "Kriminalinis"
+      ],
+      "poster_url": "https://medstore.forumcinemas.lt/LaukinisArklysDevyni1000x1481(Custom).jpg",
+      "cinemas": [
+        "Forum Cinemas Vingis",
+        "Pasaka Senamiestis",
+        "Skalvija"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-28",
+          "time": "20:30",
+          "starts_at": "2026-12-28T20:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=89be1fdf-951b-4a48-a0aa-8be8f99cd7be&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-28",
+          "time": "20:50",
+          "starts_at": "2026-12-28T20:50:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999189/",
+          "movie_url": "https://pasaka.lt/filmas/laukinis-arklys-devyni"
+        },
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2026-12-30",
+          "time": "20:30",
+          "starts_at": "2026-12-30T20:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=4d683fc2-5ec6-49d5-9fe8-aee474bd9fed&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/wild-horse-nine/"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2026-12-30",
+          "time": "21:00",
+          "starts_at": "2026-12-30T21:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999225/",
+          "movie_url": "https://pasaka.lt/filmas/laukinis-arklys-devyni"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-02",
+          "time": "13:00",
+          "starts_at": "2027-01-02T13:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999712/",
+          "movie_url": "https://pasaka.lt/filmas/laukinis-arklys-devyni"
+        },
+        {
+          "cinema": "Pasaka Senamiestis",
+          "cinema_group": "pasaka",
+          "auditorium": null,
+          "date": "2027-01-05",
+          "time": "21:20",
+          "starts_at": "2027-01-05T21:20:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999835/",
+          "movie_url": "https://pasaka.lt/filmas/5-euru-diena-laukinis-arklys-devyni"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-08",
+          "time": "16:00",
+          "starts_at": "2027-01-08T16:00:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3795f4f-236e-4f37-a03a-8f779b723985",
+          "movie_url": "https://skalvija.lt/filmas/laukinis-arklys-devyni/"
         }
       ]
     },
@@ -11405,6 +11201,83 @@
           "is_dubbed_lt": false,
           "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999231/",
           "movie_url": "https://pasaka.lt/filmas/didysis-eteris"
+        }
+      ]
+    },
+    {
+      "id": "instructor",
+      "title": "Instruktorius",
+      "original_title": "Instructor",
+      "year": 2026,
+      "duration_minutes": 90,
+      "age_rating": "N-16",
+      "genres": [
+        "komedija"
+      ],
+      "poster_url": "https://mcswebsites.blob.core.windows.net/1050/Event_8891/portrait_medium/EZK_2480x3543.jpg",
+      "cinemas": [
+        "Apollo Kinas Akropolis",
+        "Apollo Kinas Vilnius Outlet"
+      ],
+      "languages": [
+        "LT"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "6 salė",
+          "date": "2026-12-28",
+          "time": "21:50",
+          "starts_at": "2026-12-28T21:50:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428401",
+          "movie_url": "https://www.apollokinas.lt/event/5545"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "4 salė",
+          "date": "2026-12-29",
+          "time": "21:50",
+          "starts_at": "2026-12-29T21:50:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428392",
+          "movie_url": "https://www.apollokinas.lt/event/5545"
+        },
+        {
+          "cinema": "Apollo Kinas Vilnius Outlet",
+          "cinema_group": "apollo",
+          "auditorium": "4 salė",
+          "date": "2026-12-29",
+          "time": "21:55",
+          "starts_at": "2026-12-29T21:55:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428480",
+          "movie_url": "https://www.apollokinas.lt/event/5545"
+        },
+        {
+          "cinema": "Apollo Kinas Akropolis",
+          "cinema_group": "apollo",
+          "auditorium": "4 salė",
+          "date": "2026-12-30",
+          "time": "21:50",
+          "starts_at": "2026-12-30T21:50:00+02:00",
+          "format": "2D",
+          "language": "LT",
+          "subtitles": [],
+          "is_dubbed_lt": true,
+          "booking_url": "https://www.apollokinas.lt/websales/show/428394",
+          "movie_url": "https://www.apollokinas.lt/event/5545"
         }
       ]
     },
@@ -13279,6 +13152,60 @@
       ]
     },
     {
+      "id": "conte-d-hiver",
+      "title": "Žiemos pasaka",
+      "original_title": "Conte d'hiver",
+      "year": 1992,
+      "duration_minutes": 114,
+      "age_rating": "N-13",
+      "genres": [
+        "Drama"
+      ],
+      "poster_url": "https://skalvija.lt/wp-content/uploads/fliko-api/10410b562ae271d5b6a4d3e34d2e7989-467x700.webp",
+      "cinemas": [
+        "Skalvija"
+      ],
+      "languages": [
+        "FR"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-02",
+          "time": "17:40",
+          "starts_at": "2027-01-02T17:40:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "FR",
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3616cb4-e91d-42cf-a32c-b35d751ea86e",
+          "movie_url": "https://skalvija.lt/filmas/conte-dhiver/"
+        },
+        {
+          "cinema": "Skalvija",
+          "cinema_group": "skalvija",
+          "auditorium": null,
+          "date": "2027-01-04",
+          "time": "19:30",
+          "starts_at": "2027-01-04T19:30:00+02:00",
+          "format": "2D",
+          "language": "FR",
+          "subtitles": [
+            "FR",
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://bilietai.skalvija.lt/kasa/seansas/a3616cce-6ffc-4847-945a-5f323e1cfaca",
+          "movie_url": "https://skalvija.lt/filmas/conte-dhiver/"
+        }
+      ]
+    },
+    {
       "id": "the-apartment",
       "title": "Butas",
       "original_title": "The Apartment",
@@ -14799,6 +14726,45 @@
           "is_dubbed_lt": false,
           "booking_url": "https://bilietai.kinopasaka.lt/websales/show/999807/",
           "movie_url": "https://pasaka.lt/filmas/popkornai-ir-popkultura-rokis"
+        }
+      ]
+    },
+    {
+      "id": "django-unchained",
+      "title": "Django Unchained",
+      "original_title": "Django Unchained",
+      "year": 2026,
+      "duration_minutes": 165,
+      "age_rating": "N-16",
+      "genres": [
+        "Action",
+        "Western",
+        "Comedy",
+        "Adventure"
+      ],
+      "poster_url": "https://medstore.forumcinemas.lt/Django2592x3840(Custom).jpg",
+      "cinemas": [
+        "Forum Cinemas Vingis"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "showtimes": [
+        {
+          "cinema": "Forum Cinemas Vingis",
+          "cinema_group": "forum",
+          "auditorium": null,
+          "date": "2027-01-18",
+          "time": "18:30",
+          "starts_at": "2027-01-18T18:30:00+02:00",
+          "format": "2D",
+          "language": "EN",
+          "subtitles": [
+            "LT"
+          ],
+          "is_dubbed_lt": false,
+          "booking_url": "https://forumcinemas.lt/lt/screen/?id=08379468-e262-4eba-9377-969c70e8f05c&cid=f933f355-2e6b-466f-9b97-e267ecd8e266",
+          "movie_url": "https://forumcinemas.lt/lt/movie/django-unchained/"
         }
       ]
     }
